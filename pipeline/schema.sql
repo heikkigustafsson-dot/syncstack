@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS integrations (
     name TEXT NOT NULL,
     version TEXT,
     description TEXT,
-    readme TEXT NOT NULL,
+    readme TEXT,
     npm_url TEXT,
     repo_url TEXT,
     homepage_url TEXT,

@@ -20,7 +20,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from pipeline.categories import CATEGORIES, CategorySlug, is_valid_category
-from pipeline.db import db_session, init_db, link_integration_tool, upsert_tool
+from pipeline.db import db_session, get_connection, init_db, link_integration_tool, upsert_tool
 
 logger = logging.getLogger(__name__)
 
@@ -177,6 +177,7 @@ def save_enrichment_result(
             UPDATE integrations
             SET status = 'rejected',
                 rejection_reason = ?,
+                readme = NULL,
                 enriched_at = datetime('now'),
                 updated_at = datetime('now')
             WHERE id = ?
@@ -256,6 +257,7 @@ def save_enrichment_result(
         UPDATE integrations
         SET status = 'published',
             rejection_reason = NULL,
+            readme = NULL,
             enriched_at = datetime('now'),
             updated_at = datetime('now')
         WHERE id = ?
@@ -333,7 +335,21 @@ def run_enrich(
             stats.errors += 1
             logger.exception("Failed to enrich %s: %s", package_name, exc)
 
+    if stats.published > 0 or stats.rejected > 0:
+        vacuum_database(db_path)
+
     return stats
+
+
+def vacuum_database(db_path: Path | str | None = None) -> None:
+    """Compact the SQLite database file to reclaim space freed by cleared READMEs."""
+    logger.info("Running VACUUM to compact SQLite database")
+    conn = get_connection(db_path)
+    try:
+        conn.isolation_level = None
+        conn.execute("VACUUM;")
+    finally:
+        conn.close()
 
 
 def parse_args() -> argparse.Namespace:

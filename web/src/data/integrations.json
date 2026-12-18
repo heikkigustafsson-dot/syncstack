@@ -1,0 +1,873 @@
+[
+  {
+    "id": 1,
+    "source_id": "npm:@apify/n8n-nodes-apify",
+    "slug": "apify",
+    "platform": "n8n",
+    "package_name": "@apify/n8n-nodes-apify",
+    "name": "Apify",
+    "version": "0.10.2",
+    "description": "n8n nodes for Apify",
+    "npm_url": "https://www.npmjs.com/package/@apify/n8n-nodes-apify",
+    "repo_url": "https://github.com/apify/n8n-nodes-apify",
+    "homepage_url": "https://github.com/apify/n8n-nodes-apify",
+    "author": "Apify Team",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n-nodes",
+      "n8n",
+      "apify",
+      "apify-node",
+      "apify-nodes"
+    ],
+    "weekly_downloads": 19616,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Apify Integration for n8n | Run Actors & Web Scraping",
+    "meta_description": "Connect Apify with n8n to run web scrapers, execute Actors, extract structured data, and trigger workflows upon task completion.",
+    "category_slug": "data-scraping",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 15,
+    "summary": "The Apify n8n integration enables you to run web scraping Actors, extract structured data from websites, execute Actor tasks, and trigger workflows automatically when runs finish. It is designed for developers and automation builders looking to incorporate advanced web scraping and data extraction into their n8n pipelines.",
+    "prerequisites": [
+      "An Apify account and API token",
+      "An active n8n instance (self-hosted or n8n Cloud)",
+      "Publicly accessible webhook URL configured if using self-hosted triggers"
+    ],
+    "setup_steps": [
+      "Install the community node package '@apify/n8n-nodes-apify' via n8n Settings > Community Nodes or search for it in n8n Cloud.",
+      "Generate an API token in the Apify Console under Integrations.",
+      "Add the Apify node to your n8n workflow and create a new credential entry using your Apify API key.",
+      "Select your desired operation (such as Run Actor, Get Dataset Items, or Web Fetch) and configure parameters.",
+      "Save and execute your workflow to test the Apify connection."
+    ],
+    "use_cases": [
+      "Extract structured lead data from a directory website and store it in a CRM or Google Sheets.",
+      "Monitor a competitor website for price changes and trigger alerts via email or Slack.",
+      "Run automated web scraping jobs on a schedule and feed the output dataset into AI models for summarization.",
+      "Trigger an n8n workflow automatically the moment an Apify Actor run finishes executing."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, robust error handling, and complex workflow looping alongside native community nodes for Apify.",
+      "make": "Make offers a visual node-based editor with built-in Apify modules, but can become costly at high execution volumes compared to self-hosted n8n.",
+      "zapier": "Zapier offers quick and simple trigger-action setups for Apify, but lacks the advanced data transformation flexibility and self-hosting options of n8n."
+    },
+    "tools": [
+      {
+        "slug": "apify",
+        "name": "Apify"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:38",
+    "enriched_at": "2026-12-18 06:49:51"
+  },
+  {
+    "id": 8,
+    "source_id": "npm:@probo/n8n-nodes-probo",
+    "slug": "probo",
+    "platform": "n8n",
+    "package_name": "@probo/n8n-nodes-probo",
+    "name": "Probo",
+    "version": "0.288.0",
+    "description": "n8n nodes for integrating with the Probo compliance platform API",
+    "npm_url": "https://www.npmjs.com/package/@probo/n8n-nodes-probo",
+    "repo_url": "https://github.com/getprobo/probo",
+    "homepage_url": "https://github.com/getprobo/probo#README",
+    "author": "Probo Inc",
+    "license": "MIT",
+    "keywords": [
+      "n8n",
+      "n8n-nodes",
+      "probo",
+      "compliance",
+      "soc2",
+      "automation",
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 2874,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Probo n8n Integration: Compliance Automation & Workflows",
+    "meta_description": "Automate compliance workflows, manage controls, risks, vendors, and documents using the official Probo n8n community node package and GraphQL API.",
+    "category_slug": "devops-cloud",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The @probo/n8n-nodes-probo package provides native action and trigger nodes to integrate n8n workflows with the Probo compliance platform. It allows security and operations teams to automate tasks, manage SOC 2 and security controls, track vendors, handle documents, and respond to platform webhook events.",
+    "prerequisites": [
+      "A self-hosted n8n instance version 1.0 or higher with community nodes enabled",
+      "A Probo account with an active organization and OAuth access token",
+      "Admin or Owner permissions on n8n to install community packages"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your self-hosted n8n instance and click Install.",
+      "Enter the npm package name: @probo/n8n-nodes-probo and confirm the risk notice.",
+      "Generate a Probo OAuth token from your Probo console user menu under OAuth tokens.",
+      "Create a new Probo API credential in n8n, inputting your Probo Server URL and OAuth Access Token.",
+      "Add a Probo or Probo Trigger node to your workflow and begin configuring operations or webhooks."
+    ],
+    "use_cases": [
+      "Trigger real-time Slack notifications when a compliance document version is published in Probo.",
+      "Send automated updates or reminders when an obligation, control, or user role changes status.",
+      "Run scheduled workflows to pull open compliance tasks and compile daily or weekly team digests.",
+      "Execute custom GraphQL queries and mutations against the Probo platform API for advanced auditing."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosted automation capabilities with full access to custom community nodes, direct GraphQL execution support, and flexible payload handling via JavaScript/JSON.",
+      "make": "Make offers visual scenario building with pre-built modules, but relies on standard HTTP request blocks for custom GraphQL APIs unless an official app module is maintained.",
+      "zapier": "Zapier offers simpler user-facing integrations for mainstream apps, but lacks advanced self-hosting controls, flexible data transformation scripts, and deep GraphQL developer ergonomics."
+    },
+    "tools": [
+      {
+        "slug": "linear",
+        "name": "Linear"
+      },
+      {
+        "slug": "probo",
+        "name": "Probo"
+      },
+      {
+        "slug": "slack",
+        "name": "Slack"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:46",
+    "enriched_at": "2026-12-18 06:49:54"
+  },
+  {
+    "id": 11,
+    "source_id": "npm:n8n-nodes-zupost",
+    "slug": "zupost",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-zupost",
+    "name": "Zupost",
+    "version": "0.2.0",
+    "description": "n8n nodes for Zupost: send emails and manage campaigns, contacts, topics, automations and webhooks",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-zupost",
+    "repo_url": "https://github.com/zupost/n8n-node",
+    "homepage_url": "https://zupost.com",
+    "author": "The Zu Company and contributors",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "zupost",
+      "email",
+      "transactional",
+      "campaign",
+      "newsletter",
+      "contacts"
+    ],
+    "weekly_downloads": 2423,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Zupost n8n Integration: Email, Campaigns & Automation",
+    "meta_description": "Connect Zupost to n8n. Send transactional emails, manage campaigns, contacts, topics, automations, and webhooks with official API v2 nodes.",
+    "category_slug": "marketing-social",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-zupost package adds robust Zupost integration to n8n, supporting both action nodes and webhook triggers. Users can send transactional emails, manage email marketing campaigns, handle contacts and suppressions, control automations, and use the node as an AI agent tool.",
+    "prerequisites": [
+      "An active Zupost account and project",
+      "A Zupost project API key from Project Settings",
+      "A self-hosted or cloud-hosted n8n instance"
+    ],
+    "setup_steps": [
+      "Go to Settings > Community Nodes in your n8n instance and select Install.",
+      "Enter n8n-nodes-zupost in the search field and confirm installation.",
+      "Create a project API key in your Zupost dashboard under Project Settings.",
+      "In n8n, create a new Zupost API credential and paste your API key.",
+      "Add a Zupost or Zupost Trigger node to your workflow and select your newly created credential."
+    ],
+    "use_cases": [
+      "Send automated transactional emails using HTML, Markdown, or templates with dynamic variables when a user triggers an event.",
+      "Automatically create or update contact profiles and manage topic subscriptions after a website signup.",
+      "Trigger n8n workflows dynamically based on Zupost webhook events such as email bounces, unsubscriptions, or complaints.",
+      "Manage and execute marketing campaigns, control automated drip sequences, and handle suppressions directly from your workflows."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, complex branching logic, and custom node support including AI agent tool use for Zupost actions.",
+      "make": "Make offers a visual workflow builder with pre-built modules, though advanced logic or self-hosting options may be more limited compared to n8n.",
+      "zapier": "Zapier is very beginner-friendly for basic linear integrations, but can become costly at high volumes of transactional email triggers and multi-step campaigns."
+    },
+    "tools": [
+      {
+        "slug": "zupost",
+        "name": "Zupost"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:47",
+    "enriched_at": "2026-12-18 06:49:57"
+  },
+  {
+    "id": 5,
+    "source_id": "npm:n8n-nodes-powerbi",
+    "slug": "powerbi",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-powerbi",
+    "name": "Powerbi",
+    "version": "2.4.1",
+    "description": "n8n nodes for integration with Power BI APIs",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-powerbi",
+    "repo_url": "https://github.com/And-Rochaa/n8n-nodes-powerbi",
+    "homepage_url": "https://github.com/And-Rochaa/n8n-nodes-powerbi",
+    "author": "Anderson Rocha",
+    "license": "MIT",
+    "keywords": [
+      "n8n",
+      "n8n-nodes",
+      "n8n-community-node-package",
+      "power-bi",
+      "powerbi",
+      "microsoft",
+      "analytics",
+      "reporting"
+    ],
+    "weekly_downloads": 1949,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n Power BI Integration - Connect & Automate Reports | SyncStack",
+    "meta_description": "Integrate Microsoft Power BI into n8n workflows. Manage workspaces, refresh datasets, execute DAX queries, and export reports securely with OAuth2.",
+    "category_slug": "productivity-docs",
+    "difficulty": "advanced",
+    "estimated_time_minutes": 30,
+    "summary": "The n8n-nodes-powerbi integration provides complete, native access to Microsoft Power BI REST APIs inside n8n. It enables developers and automation engineers to manage workspaces, refresh datasets, execute DAX queries, and handle gateways through OAuth2 or Service Principal authentication.",
+    "prerequisites": [
+      "A self-hosted or cloud n8n instance",
+      "A Microsoft Power BI account (Pro or Premium capacity recommended)",
+      "A registered application in Microsoft Entra ID (Azure AD) with appropriate API permissions",
+      "Configured Client ID, Client Secret, and Tenant ID"
+    ],
+    "setup_steps": [
+      "Register a new application in Microsoft Entra ID and configure the redirect URI for your n8n instance.",
+      "Add required Power BI API permissions (such as Dataset.ReadWrite.All or Workspace.Read.All) to the registered application.",
+      "Create a client secret in Microsoft Entra ID and copy its value immediately.",
+      "In n8n, add the Power BI node to your workflow and create a new Power BI OAuth2 API credential.",
+      "Enter your Client ID, Client Secret, and update the Access Token URL with your specific Tenant ID.",
+      "Select the desired resource, operation, and configure parameters to execute your automated workflow."
+    ],
+    "use_cases": [
+      "Automatically trigger Power BI dataset refreshes upon completion of an ETL data pipeline.",
+      "Execute programmatic DAX queries against datasets to fetch analytics metrics into other business systems.",
+      "Manage workspace reports, dashboards, and export reports into various document formats on a schedule.",
+      "Integrate Power BI operations into n8n AI agent toolsets to answer questions using natural language."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows for fully self-hosted, scalable workflows with advanced custom logic, support for AI agent tooling, and granular credential handling using Microsoft Entra ID.",
+      "make": "Make provides visual scenarios for Power BI integration, but often involves rigid operation caps and lacks self-hosted enterprise security options.",
+      "zapier": "Zapier offers simple triggers and actions for popular tools, but is limited for complex multi-step BI orchestration, DAX queries, and heavy data automation."
+    },
+    "tools": [
+      {
+        "slug": "microsoft-entra-id",
+        "name": "Microsoft Entra ID"
+      },
+      {
+        "slug": "microsoft-power-bi",
+        "name": "Microsoft Power BI"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:42",
+    "enriched_at": "2026-12-18 06:49:59"
+  },
+  {
+    "id": 19,
+    "source_id": "npm:n8n-nodes-vercel-ai-sdk-universal-temp",
+    "slug": "vercel-ai-sdk-universal-temp",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-vercel-ai-sdk-universal-temp",
+    "name": "Vercel AI Sdk Universal Temp",
+    "version": "0.3.104",
+    "description": "Universal AI SDK n8n nodes integration",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-vercel-ai-sdk-universal-temp",
+    "repo_url": null,
+    "homepage_url": null,
+    "author": "etircopyh",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 1694,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Vercel AI SDK Universal Integration for n8n | SyncStack",
+    "meta_description": "Connect Google Gemini, OpenAI, DeepSeek, Groq, and OpenRouter in n8n using the Vercel AI SDK. Build advanced AI workflows, RAG, and audio processing.",
+    "category_slug": "ai-agents",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-vercel-ai-sdk-universal package provides a unified interface powered by the Vercel AI SDK to integrate multiple leading AI providers into n8n workflows. It supports text generation, structured object outputs, embeddings for RAG, image generation, speech synthesis, and audio transcription across providers like OpenAI, Google Gemini, DeepSeek, and Groq.",
+    "prerequisites": [
+      "An active self-hosted or cloud n8n instance",
+      "API credentials for at least one supported AI provider (OpenAI, Google Gemini, Groq, DeepSeek, OpenRouter, or MiniMax)"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings > Community Nodes.",
+      "Click on Install and enter package name: n8n-nodes-vercel-ai-sdk-universal.",
+      "Configure your desired AI provider credentials inside n8n using your API keys.",
+      "Add one of the Universal AI nodes (Universal AI, Embedding, Image Gen, Speech, or Transcription) to your workflow and select your provider."
+    ],
+    "use_cases": [
+      "Switching between different LLM providers like OpenAI and DeepSeek dynamically within the same workflow logic.",
+      "Building advanced RAG pipelines by generating vector embeddings with task-type optimizations.",
+      "Creating automated multimodal applications that process text, images, PDFs, and video streams.",
+      "Automating multi-language text-to-speech generation and audio transcription using Whisper and specialized voice models."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting and full data privacy while executing complex multi-provider AI logic using custom community packages like the Vercel AI SDK integration.",
+      "make": "Make provides standard native modules for individual AI providers but lacks a unified multi-provider abstraction layer comparable to the Vercel AI SDK.",
+      "zapier": "Zapier offers simple, predefined actions for popular AI tools like OpenAI, but struggles with advanced streaming, complex schema enforcement, and multi-provider universal switching."
+    },
+    "tools": [
+      {
+        "slug": "deepseek",
+        "name": "DeepSeek"
+      },
+      {
+        "slug": "google-gemini",
+        "name": "Google Gemini"
+      },
+      {
+        "slug": "groq",
+        "name": "Groq"
+      },
+      {
+        "slug": "minimax",
+        "name": "MiniMax"
+      },
+      {
+        "slug": "openai",
+        "name": "OpenAI"
+      },
+      {
+        "slug": "openrouter",
+        "name": "OpenRouter"
+      },
+      {
+        "slug": "vercel-ai-sdk",
+        "name": "Vercel AI SDK"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:55",
+    "enriched_at": "2026-12-18 09:39:20"
+  },
+  {
+    "id": 22,
+    "source_id": "npm:n8n-nodes-gemini-search",
+    "slug": "gemini-search",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-gemini-search",
+    "name": "Gemini Search",
+    "version": "1.2.2",
+    "description": "n8n nodes to interact with Google Gemini API for search and content generation",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-gemini-search",
+    "repo_url": "https://github.com/rufarorev/n8n-nodes-gemini-search",
+    "homepage_url": "https://n8n.io",
+    "author": "Rufaro Mugabe",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "gemini",
+      "google",
+      "ai",
+      "search",
+      "n8n-nodes",
+      "n8n-nodes-gemini-search",
+      "gemini-search",
+      "gemini-search-node",
+      "gemini-search-tool",
+      "gemini-search-api",
+      "generation"
+    ],
+    "weekly_downloads": 1070,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Google Gemini Search & AI Integration for n8n",
+    "meta_description": "Connect Google Gemini AI models to n8n for intelligent web searches, URL context analysis, content generation, and AI agent tools.",
+    "category_slug": "ai-agents",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The n8n-nodes-gemini-search package empowers n8n workflows with Google Gemini AI capabilities, enabling advanced web searches, URL-specific research, organization-focused queries, and text generation. It includes progressive UI support, dynamic model loading from Gemini API, and can be integrated into n8n AI Agents as a tool.",
+    "prerequisites": [
+      "A running n8n instance (Cloud or Self-hosted)",
+      "A Google Gemini API key from Google AI Studio",
+      "Optional: Enable N8N_COMMUNITY_PACKAGES_ALLOW_TOOL_USAGE=true if using the node inside n8n AI Agents"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n instance.",
+      "Select Install and enter n8n-nodes-gemini-search as the npm package name.",
+      "Obtain your API key from Google AI Studio.",
+      "Add a Gemini Search or Gemini Search Tool node to your n8n workflow and configure your API credentials.",
+      "Select your preferred Gemini model, set your prompt or query, and execute the workflow."
+    ],
+    "use_cases": [
+      "Perform automated web searches and retrieve summarized insights using Gemini models.",
+      "Conduct targeted research and analysis on specific documentation URLs or websites.",
+      "Generate high-quality AI content, articles, or responses directly within your automation pipelines.",
+      "Power n8n AI Agents with customized web and URL context search tools."
+    ],
+    "platform_comparison": {
+      "n8n": "Offers complete self-hosting capabilities, custom community nodes with advanced toggle settings and progressive UI, and flexible integration into complex local or cloud workflows.",
+      "make": "Provides standard modules for Google Gemini, but custom tool setups and granular web context configurations often require more complex HTTP module setups.",
+      "zapier": "Provides straightforward pre-built actions for Google Gemini and basic AI tasks, but lacks the flexibility of granular open-source community nodes and self-hosted execution control."
+    },
+    "tools": [
+      {
+        "slug": "google-ai-studio",
+        "name": "Google AI Studio"
+      },
+      {
+        "slug": "google-gemini-api",
+        "name": "Google Gemini API"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:58",
+    "enriched_at": "2026-12-18 09:39:23"
+  },
+  {
+    "id": 14,
+    "source_id": "npm:n8n-nodes-bedrive",
+    "slug": "bedrive",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-bedrive",
+    "name": "Bedrive",
+    "version": "1.5.1",
+    "description": "n8n nodes for Bedrive integration",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-bedrive",
+    "repo_url": "https://github.com/rfitzpat/n8n-nodes-bedrive",
+    "homepage_url": "https://github.com/rfitzpat/n8n-nodes-bedrive#readme",
+    "author": "Robert Fitzpatrick",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "bedrive",
+      "cloud storage"
+    ],
+    "weekly_downloads": 754,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Bedrive n8n Integration | Connect Cloud Storage in n8n",
+    "meta_description": "Integrate Bedrive cloud storage with n8n. Automate file uploads, downloads, folder management, and file listing securely in your workflows.",
+    "category_slug": "productivity-docs",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-bedrive package allows n8n users to seamlessly interact with Bedrive cloud storage instances. It supports core file management operations including uploading, downloading, listing, deleting files, and creating new folders directly inside your automated workflows.",
+    "prerequisites": [
+      "An active self-hosted or cloud n8n instance",
+      "A running Bedrive instance with API access enabled",
+      "Bedrive API credentials"
+    ],
+    "setup_steps": [
+      "Install the n8n-nodes-bedrive package from the n8n community nodes directory.",
+      "Navigate to n8n credentials and add a new Bedrive credential using your instance API details.",
+      "Add the Bedrive node to your workflow canvas.",
+      "Select the desired operation such as upload, download, list, delete, or create folder.",
+      "Configure the resource parameters and execute a test run."
+    ],
+    "use_cases": [
+      "Automatically upload email attachments from incoming support tickets directly into Bedrive cloud storage folders.",
+      "Sync files from third-party storage providers to your self-hosted Bedrive instance on a schedule.",
+      "List and organize project files or clean up older assets automatically using n8n workflows.",
+      "Generate download links or retrieve specific document contents for further AI or CRM processing."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows fully self-hosted, scalable cloud storage workflows with transparent execution costs and deep customization options for handling large file payloads.",
+      "make": "Make provides visual scenario building but may require custom HTTP API modules if native Bedrive connectors are missing or restricted by task limits.",
+      "zapier": "Zapier offers straightforward automation for popular cloud drives, but niche self-hosted storage platforms like Bedrive often lack native first-class support, requiring custom webhook code."
+    },
+    "tools": [
+      {
+        "slug": "bedrive",
+        "name": "Bedrive"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:50",
+    "enriched_at": "2026-12-18 09:39:27"
+  },
+  {
+    "id": 4,
+    "source_id": "npm:n8n-nodes-deepseek",
+    "slug": "deepseek",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-deepseek",
+    "name": "Deepseek",
+    "version": "1.0.6",
+    "description": "A user-friendly DeepSeek AI node, similar to OpenAI, designed to enhance your workflow. npm link: https://www.npmjs.com/package/n8n-nodes-deepseek",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-deepseek",
+    "repo_url": "https://github.com/rubickecho/n8n-deepseek",
+    "homepage_url": "https://www.npmjs.com/package/n8n-nodes-deepseek",
+    "author": "rubickecho",
+    "license": "MIT",
+    "keywords": [
+      "deepseek",
+      "n8n-community-node-package",
+      "n8n-nodes-deepseek",
+      "n8n-nodes",
+      "n8n",
+      "n8n.io",
+      "n8n.io-nodes"
+    ],
+    "weekly_downloads": 708,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n DeepSeek Integration - Connect DeepSeek AI Models",
+    "meta_description": "Integrate DeepSeek AI large language models into your n8n workflows. Automate text generation, chat prompts, and intelligent data processing securely.",
+    "category_slug": "ai-agents",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The n8n-nodes-deepseek community package allows you to seamlessly integrate DeepSeek's advanced AI language models into your n8n workflows. Built similar to standard OpenAI nodes, it enables developers and automation specialists to send prompts, build conversational agents, and handle automated text generation using DeepSeek API credentials.",
+    "prerequisites": [
+      "A running self-hosted or cloud n8n instance",
+      "A DeepSeek account with an active API key"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n instance.",
+      "Search for and install 'n8n-nodes-deepseek'.",
+      "Create a new DeepSeek credential inside n8n and paste your DeepSeek API key.",
+      "Add the DeepSeek node to your workflow, select your model, configure your prompt messages, and execute."
+    ],
+    "use_cases": [
+      "Automate AI-driven content generation and copywriting workflows using DeepSeek models.",
+      "Build custom customer service chat agents that leverage DeepSeek for intelligent replies.",
+      "Perform automated text analysis, categorization, and data extraction from unstructured inputs.",
+      "Process automated language translation or linguistic research tasks inside scheduled workflows."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, allowing you to run AI workflows locally or securely on private cloud infrastructure with full data privacy control.",
+      "make": "Make offers visual scenario building for DeepSeek via generic HTTP modules, but lacks a dedicated native node compared to n8n's community package ecosystem.",
+      "zapier": "Zapier allows connecting to DeepSeek via Webhooks or custom actions, but often incurs higher per-task pricing for high-volume LLM workloads."
+    },
+    "tools": [
+      {
+        "slug": "deepseek",
+        "name": "DeepSeek"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:41",
+    "enriched_at": "2026-12-18 09:39:29"
+  },
+  {
+    "id": 33,
+    "source_id": "npm:@crowdin/n8n-nodes-crowdin",
+    "slug": "crowdin",
+    "platform": "n8n",
+    "package_name": "@crowdin/n8n-nodes-crowdin",
+    "name": "Crowdin",
+    "version": "0.35.0",
+    "description": "n8n nodes for Crowdin - a cloud-based localization management platform",
+    "npm_url": "https://www.npmjs.com/package/@crowdin/n8n-nodes-crowdin",
+    "repo_url": "https://github.com/crowdin/n8n-nodes-crowdin",
+    "homepage_url": "https://github.com/crowdin/n8n-nodes-crowdin#readme",
+    "author": "Crowdin",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "Crowdin",
+      "localization",
+      "translation",
+      "crowdin",
+      "crowdin api",
+      "crowdin node",
+      "crowdin n8n",
+      "crowdin n8n node",
+      "localization management",
+      "localization management node",
+      "localization management n8n",
+      "localization management n8n node",
+      "translation management",
+      "translation management node",
+      "translation management n8n",
+      "translation management n8n node",
+      "i18n",
+      "l10n",
+      "internationalization",
+      "crowdin enterprise",
+      "translation automation"
+    ],
+    "weekly_downloads": 691,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Crowdin Integration for n8n | Automate Localization",
+    "meta_description": "Connect Crowdin and Crowdin Enterprise to n8n. Automate localization workflows, translation tasks, file synchronization, and AI translations.",
+    "category_slug": "productivity-docs",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The Crowdin integration package for n8n provides comprehensive action and trigger nodes for both standard Crowdin and Crowdin Enterprise. It enables developers and localization teams to automate translation workflows, manage source files and strings, trigger events based on project status, and integrate with AI agents.",
+    "prerequisites": [
+      "A self-hosted or cloud n8n instance (version 1.0.0 or higher)",
+      "A Crowdin or Crowdin Enterprise account",
+      "OAuth2 credentials or a Personal Access Token generated from Crowdin settings"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings > Community Nodes.",
+      "Click Install and enter '@crowdin/n8n-nodes-crowdin'.",
+      "Generate a Personal Access Token or configure OAuth2 credentials in your Crowdin account under API or OAuth apps settings.",
+      "Add a Crowdin action or trigger node to your n8n canvas and select the appropriate credential type.",
+      "Paste your access token or complete the OAuth authentication flow and start building your localization workflows."
+    ],
+    "use_cases": [
+      "Automatically build and download project translations when a file or project is fully translated in Crowdin.",
+      "Sync translation issues or comments between Crowdin and issue trackers like JIRA or Linear.",
+      "Trigger AI-powered translation bots in Slack or Microsoft Teams when localization events occur.",
+      "Automate source file updates and translation memory maintenance as part of your CI/CD pipeline."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting for complete data privacy and security compliance, custom code execution, and advanced branching logic with transparent pricing based on workflow executions.",
+      "make": "Make offers a visual modular interface with robust error handling, though complex multi-step branching can become visually crowded compared to n8n's node graph.",
+      "zapier": "Zapier is extremely easy to set up for basiclinear automations, but can become prohibitively expensive at scale and lacks the deep self-hosting capabilities of n8n."
+    },
+    "tools": [
+      {
+        "slug": "crowdin",
+        "name": "Crowdin"
+      },
+      {
+        "slug": "crowdin-enterprise",
+        "name": "Crowdin Enterprise"
+      },
+      {
+        "slug": "jira",
+        "name": "JIRA"
+      },
+      {
+        "slug": "linear",
+        "name": "Linear"
+      },
+      {
+        "slug": "microsoft-teams",
+        "name": "Microsoft Teams"
+      },
+      {
+        "slug": "slack",
+        "name": "Slack"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:09",
+    "enriched_at": "2026-12-18 09:39:32"
+  },
+  {
+    "id": 3,
+    "source_id": "npm:@bufferapp/n8n-nodes-buffer",
+    "slug": "bufferapp-buffer",
+    "platform": "n8n",
+    "package_name": "@bufferapp/n8n-nodes-buffer",
+    "name": "Bufferapp Buffer",
+    "version": "3.8.6",
+    "description": "n8n nodes for Buffer - Create and manage ideas and posts in your Buffer account",
+    "npm_url": "https://www.npmjs.com/package/@bufferapp/n8n-nodes-buffer",
+    "repo_url": "https://github.com/bufferapp/buffer-n8n",
+    "homepage_url": "https://github.com/bufferapp/buffer-n8n",
+    "author": "Joe Birch",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 657,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Buffer Integration for n8n | Automate Social Media Posts",
+    "meta_description": "Connect Buffer to n8n. Create ideas, schedule social media posts, attach media, and manage campaigns across X, Instagram, LinkedIn, and more.",
+    "category_slug": "marketing-social",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 15,
+    "summary": "The official n8n community node for Buffer enables users to seamlessly manage social media marketing workflows by creating content ideas, publishing posts, and scheduling updates across multiple connected social channels directly from n8n.",
+    "prerequisites": [
+      "A self-hosted or cloud-hosted n8n instance",
+      "A Buffer account with connected social channels",
+      "A Buffer API key generated from the Buffer Developer Portal"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings > Community Nodes.",
+      "Click 'Install' and enter the package name: @bufferapp/n8n-nodes-buffer.",
+      "Obtain your Buffer API key from the Buffer Developer Portal.",
+      "Add a Buffer node to your n8n workflow and create a new credentials entry using your API key.",
+      "Select your Buffer organization and configure your desired operation, such as creating an idea or publishing a post."
+    ],
+    "use_cases": [
+      "Automatically generate and push content ideas to Buffer from an AI writer or RSS feed.",
+      "Schedule social media announcements across X, LinkedIn, and Facebook immediately upon publishing a new blog post.",
+      "Queue up marketing campaigns containing images or videos using flexible scheduling options.",
+      "Sync content calendars from Airtable or Google Sheets directly into Buffer as scheduled social posts."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers self-hosting capabilities, complete data ownership, and advanced logic handling without strict task-tier limits, making it ideal for high-volume or sensitive marketing automation.",
+      "make": "Make provides visual scenario building for Buffer workflows, but can become costly quickly depending on operation volume and complex data mapping.",
+      "zapier": "Zapier features quick out-of-the-box templates for Buffer integration, but custom logic, media handling, and complex multi-step branches carry high subscription costs."
+    },
+    "tools": [
+      {
+        "slug": "buffer",
+        "name": "Buffer"
+      },
+      {
+        "slug": "facebook",
+        "name": "Facebook"
+      },
+      {
+        "slug": "instagram",
+        "name": "Instagram"
+      },
+      {
+        "slug": "linkedin",
+        "name": "LinkedIn"
+      },
+      {
+        "slug": "tiktok",
+        "name": "TikTok"
+      },
+      {
+        "slug": "x",
+        "name": "X"
+      },
+      {
+        "slug": "youtube",
+        "name": "YouTube"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:40",
+    "enriched_at": "2026-12-18 09:39:36"
+  },
+  {
+    "id": 15,
+    "source_id": "npm:n8n-nodes-instagram-token",
+    "slug": "instagram-token",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-instagram-token",
+    "name": "Instagram Token",
+    "version": "2.4.2",
+    "description": "N8N nodes for Instagram API integration with access token authentication",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-instagram-token",
+    "repo_url": "https://github.com/r-milioli/n8n-nodes-insta-accessToken",
+    "homepage_url": "https://github.com/r-milioli/n8n-nodes-insta-accessToken#readme",
+    "author": "Robson Milioli",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "instagram",
+      "messaging",
+      "instagram-api",
+      "social-media",
+      "content-management",
+      "access-token",
+      "automatic-refresh",
+      "token-management"
+    ],
+    "weekly_downloads": 580,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n Instagram Token Integration | Community Node",
+    "meta_description": "Automate Instagram messaging, comments, and posts in n8n with advanced access token management, auto-refresh, and interactive templates.",
+    "category_slug": "messaging-chat",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-instagram-token package provides professional community nodes for integrating Instagram's Messaging and Graph APIs into n8n workflows. It features robust access token management with automatic refreshing and smart fallbacks, comprehensive messaging support, comment moderation, and webhook event triggers.",
+    "prerequisites": [
+      "n8n (v1.0.0 or higher)",
+      "Instagram Business Account with Messaging API access",
+      "Facebook App with Instagram Basic Display API",
+      "Instagram Access Token"
+    ],
+    "setup_steps": [
+      "Go to Settings > Community Nodes in your self-hosted n8n instance.",
+      "Click Install a community node and enter n8n-nodes-instagram-token.",
+      "Create an Instagram Access Token API credential in n8n and input your long-lived access token.",
+      "Configure auto-refresh token settings and threshold preferences.",
+      "Add the Instagram node to your workflow, select your resource and operation, and execute."
+    ],
+    "use_cases": [
+      "Automating direct responses and private replies to customer comments on Instagram posts",
+      "Sending automated text, image, audio, or video messages through Instagram Direct",
+      "Publishing scheduled single images, carousels, reels, and temporary stories",
+      "Triggering n8n workflows from incoming direct messages, postbacks, and user opt-in events"
+    ],
+    "platform_comparison": {
+      "n8n": "Allows self-hosted execution, completely customizable node code, advanced token lifecycle management, and no execution limits beyond server capacity.",
+      "make": "Provides standard Instagram modules with pre-built scenarios, but relies heavily on hosted operation pricing tiers and standard OAuth token re-authorizations.",
+      "zapier": "Offers rigid pre-made Instagram triggers and actions with straightforward setup, but lacks granular customization and can become expensive at high message volumes."
+    },
+    "tools": [
+      {
+        "slug": "facebook-graph-api",
+        "name": "Facebook Graph API"
+      },
+      {
+        "slug": "instagram",
+        "name": "Instagram"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:51",
+    "enriched_at": "2026-12-18 09:39:42"
+  },
+  {
+    "id": 41,
+    "source_id": "npm:n8n-nodes-sqlite3",
+    "slug": "sqlite3",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-sqlite3",
+    "name": "Sqlite3",
+    "version": "1.1.1",
+    "description": "Custom n8n nodes for interacting with SQLite3 databases through SQL queries",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-sqlite3",
+    "repo_url": "https://github.com/DangerBlack/n8n-node-sqlite3",
+    "homepage_url": "https://github.com/DangerBlack/n8n-node-sqlite3#readme",
+    "author": "DangerBlack",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "sqlite3",
+      "n8n"
+    ],
+    "weekly_downloads": 428,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n SQLite3 Integration: Query and Manage Databases",
+    "meta_description": "Connect SQLite3 databases in n8n workflows. Select, insert, update, delete, run raw SQL, and use SQLite as an AI agent tool securely.",
+    "category_slug": "productivity-docs",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-sqlite3 community package enables seamless integration with SQLite3 databases directly inside n8n workflows. It supports structured operations like Select, Insert, Update, Delete, and Upsert, as well as arbitrary raw SQL execution and AI Agent tool integration.",
+    "prerequisites": [
+      "A self-hosted or desktop n8n instance supporting community nodes",
+      "Access to the filesystem to specify a path for the SQLite database file",
+      "Basic knowledge of SQL queries and relational databases"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings > Community Nodes.",
+      "Install the package using the name n8n-nodes-sqlite3.",
+      "Create a new SQLite Database credential in n8n and point it to the absolute file path of your SQLite database file.",
+      "Add a SQLite3 node to your workflow, select your credential, and choose an operation like Select, Insert, or Execute SQL."
+    ],
+    "use_cases": [
+      "Store incoming webhook payloads and workflow audit logs locally in a lightweight database file.",
+      "Query customer records from an embedded SQLite database to enrich data in automated pipelines.",
+      "Perform automated upserts and database synchronization tasks across various SaaS applications.",
+      "Empower an n8n AI Agent with an SQLite tool to dynamically query records and perform database operations autonomously."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting community nodes with direct filesystem access via better-sqlite3, making local file database interactions highly performant, secure, and cost-free.",
+      "make": "Make (Integromat) generally requires external cloud-hosted database providers (like PostgreSQL or MySQL) or custom HTTP webhooks to interact with relational databases, lacking native local SQLite file support.",
+      "zapier": "Zapier offers limited native database storage (Zapier Tables) but does not provide direct file-based SQLite3 connectivity for custom local files or advanced raw SQL execution."
+    },
+    "tools": [
+      {
+        "slug": "sqlite3",
+        "name": "SQLite3"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:20",
+    "enriched_at": "2026-12-18 09:39:51"
+  }
+]

@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, SITE_NAME } from '../lib/data';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Terms of Use', url: '/terms' },
+];
+---
+
+<BaseLayout
+  title="Terms of Use"
+  description="Terms of Use governing access to SyncStack directory listings, setup guides, and outbound links."
+  canonicalPath="/terms"
+  breadcrumbs={breadcrumbs}
+>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="bg-white border border-zinc-200 rounded-xl p-6 sm:p-10 space-y-6">
+      <header class="border-b border-zinc-200 pb-5">
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900">Terms of Use</h1>
+        <p class="mt-1 text-xs font-mono text-zinc-500">Last updated: December 2026</p>
+      </header>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">1. Acceptance of Terms</h2>
+        <p>
+          By accessing or using {SITE_NAME}, you agree to be bound by these Terms of Use. If you do not agree with these terms, please discontinue use of the site.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">2. Informational Purpose Only</h2>
+        <p>
+          All content published on {SITE_NAME} — including setup guides, package health indicators, and platform comparisons — is provided for general technical and educational purposes only. You are solely responsible for evaluating, testing, and securing any software package or workflow integration you install.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">3. Third-Party Packages &amp; Services</h2>
+        <p>
+          {SITE_NAME} indexes and summarizes third-party packages hosted on public registries such as npm and GitHub. We do not host, control, or guarantee the availability, security, or licensing compliance of third-party packages or linked external services.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">4. Limitation of Liability</h2>
+        <p>
+          {SITE_NAME} is provided on an "as is" and "as available" basis without warranties of any kind, express or implied. To the fullest extent permitted by applicable law, {SITE_NAME} shall not be liable for any direct, indirect, incidental, or consequential damages arising from your use of the site or any third-party integration referenced herein.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">5. Changes to These Terms</h2>
+        <p>
+          We may update these Terms of Use periodically to reflect changes in our directory or applicable regulations. Continued use of {SITE_NAME} after updates constitutes acceptance of the revised terms.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed pt-2 border-t border-zinc-100">
+        <h2 class="text-base font-semibold text-zinc-900">6. Contact</h2>
+        <p>
+          Questions regarding these terms may be sent to{' '}
+          <a href={`mailto:${CONTACT_EMAIL}`} class="text-teal-600 hover:text-teal-700 font-mono">
+            {CONTACT_EMAIL}
+          </a>.
+        </p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

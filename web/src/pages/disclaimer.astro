@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, SITE_NAME } from '../lib/data';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Disclaimer', url: '/disclaimer' },
+];
+---
+
+<BaseLayout
+  title="Disclaimer"
+  description="Independent directory notice, trademark ownership statement, and affiliate disclosure for SyncStack."
+  canonicalPath="/disclaimer"
+  breadcrumbs={breadcrumbs}
+>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="bg-white border border-zinc-200 rounded-xl p-6 sm:p-10 space-y-6">
+      <header class="border-b border-zinc-200 pb-5">
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900">Disclaimer</h1>
+        <p class="mt-1 text-xs font-mono text-zinc-500">Last updated: December 2026</p>
+      </header>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">1. Independent Directory</h2>
+        <p>
+          {SITE_NAME} is an independent technical directory and informational resource for workflow automation integrations and community node packages. {SITE_NAME} is not affiliated with, endorsed by, sponsored by, or officially connected to n8n GmbH, Make (Celonis SE), Zapier Inc., npm, Inc., GitHub, or any third-party software vendor listed in this directory.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">2. Trademarks &amp; Intellectual Property</h2>
+        <p>
+          All product names, company names, service names, logos, and trademarks referenced on {SITE_NAME} are the property of their respective owners. Their use on this website is strictly for identification, technical documentation, and comparative reference purposes and does not imply endorsement or partnership.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">3. Affiliate &amp; Sponsored Links</h2>
+        <p>
+          Some outbound links on {SITE_NAME} — specifically redirect routes under <code class="px-1 py-0.5 bg-zinc-100 rounded text-xs">/go/</code> marked with <code class="px-1 py-0.5 bg-zinc-100 rounded text-xs">rel="sponsored noopener"</code> — are affiliate links to cloud hosting providers, automation platforms, or B2B tools. When you click these links and sign up or make a purchase, {SITE_NAME} may earn a referral commission at no additional cost to you. Affiliate relationships do not influence package health scores or objective npm registry statistics.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">4. No Warranty</h2>
+        <p>
+          Integration metadata, setup instructions, and package health indicators are compiled automatically from public registries and documentation. Always review the official npm package source code, license, and security posture before deploying third-party community nodes into production environments.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed pt-2 border-t border-zinc-100">
+        <h2 class="text-base font-semibold text-zinc-900">5. Contact</h2>
+        <p>
+          For corrections, trademark inquiries, or takedown requests, email{' '}
+          <a href={`mailto:${CONTACT_EMAIL}`} class="text-teal-600 hover:text-teal-700 font-mono">
+            {CONTACT_EMAIL}
+          </a>.
+        </p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,679 @@
+---
+import {
+  ArrowRight,
+  Check,
+  CheckCircle2,
+  ChevronRight,
+  Clock,
+  Copy,
+  Download,
+  ExternalLink,
+  Layers,
+  MinusCircle,
+  Scale,
+  Server,
+  Sparkles,
+  Terminal,
+  Zap,
+} from 'lucide-astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import IntegrationCard from '../../../components/IntegrationCard.astro';
+import {
+  type BreadcrumbItem,
+  type Integration,
+  SITE_URL,
+  formatDifficulty,
+  formatDownloads,
+  getCategoryBySlug,
+  getDifficultyBadgeClass,
+  getIntegrations,
+  getMonogram,
+  getPackageHealth,
+  getPrerequisiteB2BLinks,
+  getProsAndCons,
+  getRelatedIntegrations,
+} from '../../../lib/data';
+
+export function getStaticPaths() {
+  const integrations = getIntegrations();
+  return integrations.map((integration) => ({
+    params: {
+      platform: integration.platform,
+      slug: integration.slug,
+    },
+    props: { integration },
+  }));
+}
+
+interface Props {
+  integration: Integration;
+}
+
+const { integration } = Astro.props;
+const category = getCategoryBySlug(integration.category_slug);
+const monogram = getMonogram(integration.name);
+const health = getPackageHealth(integration);
+const { pros, cons } = getProsAndCons(integration);
+const prerequisiteLinks = getPrerequisiteB2BLinks(integration);
+const b2bUseCases = integration.use_cases.slice(0, 3);
+const relatedIntegrations = getRelatedIntegrations(integration, 6);
+
+const canonicalPath = `/integrations/${integration.platform}/${integration.slug}`;
+const installCmd = `npm install ${integration.package_name}`;
+
+const breadcrumbs: BreadcrumbItem[] = [
+  { name: 'Home', url: '/' },
+  ...(category ? [{ name: category.name, url: `/category/${category.slug}` }] : []),
+  { name: integration.name, url: canonicalPath },
+];
+
+const softwareJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: `${integration.name} (${integration.platform})`,
+  applicationCategory: 'DeveloperApplication',
+  operatingSystem: 'Cross-platform (Node.js / Docker)',
+  softwareVersion: integration.version || undefined,
+  description: integration.meta_description || integration.summary,
+  url: `${SITE_URL}${canonicalPath}`,
+  license: integration.license || undefined,
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'USD',
+  },
+};
+
+const howToJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: `How to set up ${integration.name} in ${integration.platform}`,
+  description: integration.meta_description || integration.summary,
+  totalTime: `PT${integration.estimated_time_minutes}M`,
+  supply: integration.prerequisites.map((item) => ({
+    '@type': 'HowToSupply',
+    name: item,
+  })),
+  step: integration.setup_steps.map((text, index) => ({
+    '@type': 'HowToStep',
+    position: index + 1,
+    name: `Step ${index + 1}`,
+    text,
+  })),
+};
+
+const comparisonRows = [
+  {
+    key: 'n8n',
+    name: 'n8n',
+    badge: 'Best for Self-Hosted & Developers',
+    badgeClass: 'bg-teal-50 text-teal-700 border-teal-200',
+    summary:
+      integration.platform_comparison.n8n ||
+      'Full control over self-hosted workflows, custom community nodes, and predictable compute costs.',
+    ctaLabel: 'Start with n8n Cloud',
+    ctaHref: '/go/n8n-cloud',
+  },
+  {
+    key: 'make',
+    name: 'Make',
+    badge: 'Best for Visual No-Code Teams',
+    badgeClass: 'bg-zinc-100 text-zinc-700 border-zinc-200',
+    summary:
+      integration.platform_comparison.make ||
+      'Visual scenario builder with managed hosting and pre-built app modules for non-engineering teams.',
+    ctaLabel: 'Try Make.com Free',
+    ctaHref: '/go/make',
+  },
+  {
+    key: 'zapier',
+    name: 'Zapier',
+    badge: 'Best for Quick Linear Zaps',
+    badgeClass: 'bg-zinc-100 text-zinc-700 border-zinc-200',
+    summary:
+      integration.platform_comparison.zapier ||
+      'Fastest setup for simple trigger-action automations across mainstream SaaS tools.',
+    ctaLabel: 'Explore Zapier',
+    ctaHref: '/go/zapier',
+  },
+];
+---
+
+<BaseLayout
+  title={integration.seo_title || `${integration.name} ${integration.platform} Integration`}
+  description={integration.meta_description || integration.summary}
+  canonicalPath={canonicalPath}
+  breadcrumbs={breadcrumbs}
+  jsonLd={[softwareJsonLd, howToJsonLd]}
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+    {/* 1. Breadcrumb */}
+    <nav aria-label="Breadcrumb" class="mb-6">
+      <ol class="flex items-center flex-wrap gap-1.5 text-xs text-zinc-500">
+        <li>
+          <a href="/" class="hover:text-teal-600 transition-colors">Home</a>
+        </li>
+        {category && (
+          <>
+            <li aria-hidden="true"><ChevronRight class="w-3.5 h-3.5 text-zinc-400" /></li>
+            <li>
+              <a href={`/category/${category.slug}`} class="hover:text-teal-600 transition-colors">
+                {category.name}
+              </a>
+            </li>
+          </>
+        )}
+        <li aria-hidden="true"><ChevronRight class="w-3.5 h-3.5 text-zinc-400" /></li>
+        <li class="text-zinc-900 font-medium truncate" aria-current="page">
+          {integration.name}
+        </li>
+      </ol>
+    </nav>
+
+    {/* 2-Column Desktop Layout: 68% Main / 32% Sticky Sidebar */}
+    <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,68fr)_minmax(0,32fr)] gap-8 items-start">
+      <article class="space-y-8 min-w-0">
+        {/* 2. Hero + Meta Badges + Health Indicator */}
+        <section class="bg-white border border-zinc-200 rounded-xl p-6 sm:p-7">
+          <div class="flex items-start justify-between gap-4 flex-wrap">
+            <div class="flex items-start gap-4 min-w-0">
+              <div
+                class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-zinc-900 text-white font-mono text-lg font-semibold flex items-center justify-center shrink-0"
+                aria-hidden="true"
+              >
+                {monogram}
+              </div>
+              <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="inline-flex items-center px-2.5 py-0.5 text-xs font-mono font-medium rounded-full bg-zinc-100 text-zinc-800 border border-zinc-200">
+                    {integration.platform}
+                  </span>
+                  {category && (
+                    <a
+                      href={`/category/${category.slug}`}
+                      class="inline-flex items-center px-2.5 py-0.5 text-xs font-medium rounded-full bg-teal-50 text-teal-700 border border-teal-200 hover:bg-teal-100 transition-colors"
+                    >
+                      {category.name}
+                    </a>
+                  )}
+                  <span
+                    class={`inline-flex items-center gap-1.5 px-2.5 py-0.5 text-xs font-medium rounded-full border ${health.badgeClass}`}
+                    title={health.detail}
+                  >
+                    <span class={`w-1.5 h-1.5 rounded-full ${health.dotClass}`}></span>
+                    Health: {health.status}
+                  </span>
+                </div>
+
+                <h1 class="mt-2.5 text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900">
+                  {integration.seo_title || `${integration.name} Integration for ${integration.platform}`}
+                </h1>
+                <p class="mt-1.5 text-sm font-mono text-zinc-500 break-all">
+                  {integration.package_name}
+                  {integration.version && <span class="ml-2 text-zinc-400">v{integration.version}</span>}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-5 border-t border-zinc-100 flex flex-wrap items-center gap-3 text-xs">
+            <span class={`inline-flex items-center px-2.5 py-1 rounded-md border font-medium ${getDifficultyBadgeClass(integration.difficulty)}`}>
+              Difficulty: {formatDifficulty(integration.difficulty)}
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-zinc-50 border border-zinc-200 text-zinc-700">
+              <Clock class="w-3.5 h-3.5 text-zinc-400" aria-hidden="true" />
+              Est. setup: {integration.estimated_time_minutes} min
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-zinc-50 border border-zinc-200 text-zinc-700 font-mono">
+              <Download class="w-3.5 h-3.5 text-zinc-400" aria-hidden="true" />
+              {formatDownloads(integration.weekly_downloads)} weekly downloads
+            </span>
+            {integration.license && (
+              <span class="inline-flex items-center px-2.5 py-1 rounded-md bg-zinc-50 border border-zinc-200 text-zinc-600 font-mono">
+                {integration.license}
+              </span>
+            )}
+          </div>
+        </section>
+
+        {/* 3. Copy-to-Clipboard Install Box */}
+        <section aria-labelledby="install-heading" class="bg-white border border-zinc-200 rounded-xl p-6">
+          <div class="flex items-center justify-between gap-3 mb-3">
+            <div class="flex items-center gap-2">
+              <Terminal class="w-4 h-4 text-teal-600" aria-hidden="true" />
+              <h2 id="install-heading" class="text-base font-semibold text-zinc-900">
+                Install Community Node
+              </h2>
+            </div>
+            <span class="text-xs text-zinc-500">n8n GUI or CLI</span>
+          </div>
+
+          <div class="bg-zinc-950 text-zinc-100 rounded-lg p-4 flex items-center justify-between gap-3 border border-zinc-800">
+            <code class="text-sm font-mono text-zinc-100 overflow-x-auto whitespace-nowrap">
+              <span class="text-teal-400 select-none">$ </span>{installCmd}
+            </code>
+            <button
+              type="button"
+              data-copy-text={installCmd}
+              class="copy-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xs font-medium text-zinc-100 transition-colors shrink-0"
+            >
+              <Copy class="w-3.5 h-3.5 copy-icon" aria-hidden="true" />
+              <Check class="w-3.5 h-3.5 text-teal-400 hidden check-icon" aria-hidden="true" />
+              <span class="copy-label">Copy</span>
+            </button>
+          </div>
+
+          <div class="mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-zinc-600">
+            <p>
+              In n8n UI: <strong class="font-medium text-zinc-800">Settings &rarr; Community Nodes &rarr; Install</strong> and paste{' '}
+              <code class="px-1.5 py-0.5 rounded bg-zinc-100 text-zinc-900 border border-zinc-200">
+                {integration.package_name}
+              </code>
+            </p>
+            <button
+              type="button"
+              data-copy-text={integration.package_name}
+              class="copy-btn inline-flex items-center gap-1 text-teal-600 hover:text-teal-700 font-medium shrink-0 self-start sm:self-auto"
+            >
+              <Copy class="w-3.5 h-3.5 copy-icon" aria-hidden="true" />
+              <Check class="w-3.5 h-3.5 hidden check-icon" aria-hidden="true" />
+              <span class="copy-label">Copy package name</span>
+            </button>
+          </div>
+        </section>
+
+        {/* 4. Quick Answer / Overview + Pros & Cons (GEO-friendly) */}
+        <section aria-labelledby="overview-heading" class="bg-white border border-zinc-200 rounded-xl p-6 space-y-5">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <Sparkles class="w-4 h-4 text-teal-600" aria-hidden="true" />
+              <h2 id="overview-heading" class="text-base font-semibold text-zinc-900">
+                Quick Answer &amp; Overview
+              </h2>
+            </div>
+            <p class="text-sm sm:text-[15px] text-zinc-700 leading-relaxed">
+              {integration.summary}
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="rounded-lg bg-zinc-50 border border-zinc-200 p-4">
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-emerald-700 flex items-center gap-1.5 mb-2.5">
+                <CheckCircle2 class="w-4 h-4" aria-hidden="true" />
+                Pros
+              </h3>
+              <ul class="space-y-2 text-sm text-zinc-700">
+                {pros.map((pro) => (
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span>
+                    <span>{pro}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div class="rounded-lg bg-zinc-50 border border-zinc-200 p-4">
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-zinc-700 flex items-center gap-1.5 mb-2.5">
+                <MinusCircle class="w-4 h-4 text-zinc-500" aria-hidden="true" />
+                Trade-offs &amp; Considerations
+              </h3>
+              <ul class="space-y-2 text-sm text-zinc-700">
+                {cons.map((con) => (
+                  <li class="flex items-start gap-2">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-zinc-400 shrink-0"></span>
+                    <span>{con}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* 5. Prerequisites with B2B Links */}
+        <section aria-labelledby="prereq-heading" class="bg-white border border-zinc-200 rounded-xl p-6">
+          <h2 id="prereq-heading" class="text-base font-semibold text-zinc-900 mb-3">
+            Prerequisites
+          </h2>
+          <ul class="space-y-2.5 text-sm text-zinc-700">
+            {integration.prerequisites.map((req) => (
+              <li class="flex items-start gap-2.5">
+                <CheckCircle2 class="w-4 h-4 text-teal-600 mt-0.5 shrink-0" aria-hidden="true" />
+                <span>{req}</span>
+              </li>
+            ))}
+          </ul>
+
+          <div class="mt-5 pt-4 border-t border-zinc-100">
+            <p class="text-xs font-medium uppercase tracking-wider text-zinc-500 mb-2.5">
+              Recommended B2B Stack &amp; Accounts
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              {prerequisiteLinks.map((link) => (
+                <a
+                  href={link.href}
+                  rel="sponsored noopener"
+                  target="_blank"
+                  class="group flex flex-col justify-between p-3 rounded-lg bg-zinc-50 hover:bg-teal-50/50 border border-zinc-200 hover:border-teal-600/40 transition-colors"
+                >
+                  <span class="text-xs font-semibold text-teal-600 group-hover:text-teal-700 flex items-center justify-between gap-1">
+                    {link.label}
+                    <ExternalLink class="w-3 h-3 shrink-0" aria-hidden="true" />
+                  </span>
+                  <span class="mt-1 text-[11px] text-zinc-600 leading-snug">{link.note}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 6. Numbered Setup Steps */}
+        <section aria-labelledby="setup-heading" class="bg-white border border-zinc-200 rounded-xl p-6">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h2 id="setup-heading" class="text-base font-semibold text-zinc-900">
+              Step-by-Step Setup Guide
+            </h2>
+            <span class="text-xs font-mono text-zinc-500">
+              ~{integration.estimated_time_minutes} min
+            </span>
+          </div>
+
+          <ol class="space-y-4">
+            {integration.setup_steps.map((step, idx) => (
+              <li class="flex items-start gap-3.5">
+                <span class="w-7 h-7 rounded-full bg-zinc-900 text-white font-mono text-xs font-semibold flex items-center justify-center shrink-0 mt-0.5">
+                  {idx + 1}
+                </span>
+                <div class="flex-1 pt-0.5">
+                  <p class="text-sm text-zinc-700 leading-relaxed">{step}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        {/* 7. 3 B2B Use Cases */}
+        <section aria-labelledby="usecases-heading" class="bg-white border border-zinc-200 rounded-xl p-6">
+          <div class="flex items-center gap-2 mb-4">
+            <Zap class="w-4 h-4 text-teal-600" aria-hidden="true" />
+            <h2 id="usecases-heading" class="text-base font-semibold text-zinc-900">
+              Top B2B Automation Use Cases
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {b2bUseCases.map((useCase, idx) => (
+              <div class="rounded-lg bg-zinc-50 border border-zinc-200 p-4 flex flex-col">
+                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-teal-700 mb-2">
+                  Use Case 0{idx + 1}
+                </span>
+                <p class="text-sm text-zinc-700 leading-relaxed">{useCase}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* 8. 3-Column Platform Comparison with 'Best for...' badges */}
+        <section aria-labelledby="comparison-heading" class="bg-white border border-zinc-200 rounded-xl p-6">
+          <div class="flex items-center gap-2 mb-4">
+            <Scale class="w-4 h-4 text-teal-600" aria-hidden="true" />
+            <h2 id="comparison-heading" class="text-base font-semibold text-zinc-900">
+              Platform Comparison: n8n vs Make vs Zapier
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {comparisonRows.map((col) => (
+              <div class="rounded-lg border border-zinc-200 bg-zinc-50/70 p-4 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="text-base font-semibold text-zinc-900">{col.name}</h3>
+                  </div>
+                  <span class={`mt-2 inline-flex items-center px-2 py-0.5 text-[11px] font-medium rounded-md border ${col.badgeClass}`}>
+                    {col.badge}
+                  </span>
+                  <p class="mt-3 text-sm text-zinc-700 leading-relaxed">
+                    {col.summary}
+                  </p>
+                </div>
+
+                <a
+                  href={col.ctaHref}
+                  rel="sponsored noopener"
+                  target="_blank"
+                  class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-teal-600 hover:text-teal-700 transition-colors"
+                >
+                  {col.ctaLabel}
+                  <ArrowRight class="w-3.5 h-3.5" aria-hidden="true" />
+                </a>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* 9. 4–6 Related Automations */}
+        {relatedIntegrations.length > 0 && (
+          <section aria-labelledby="related-heading" class="pt-2">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <h2 id="related-heading" class="text-lg font-bold tracking-tight text-zinc-900">
+                Related Automations
+              </h2>
+              {category && (
+                <a
+                  href={`/category/${category.slug}`}
+                  class="text-xs font-medium text-teal-600 hover:text-teal-700 transition-colors"
+                >
+                  View all in {category.name} &rarr;
+                </a>
+              )}
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {relatedIntegrations.map((rel) => (
+                <IntegrationCard integration={rel} />
+              ))}
+            </div>
+          </section>
+        )}
+      </article>
+
+      {/* Sticky Sidebar (32%) */}
+      <aside class="lg:sticky lg:top-24 space-y-5">
+        {/* Hosting / Cloud CTA */}
+        <div class="bg-white border border-zinc-200 rounded-xl p-5 shadow-sm">
+          <div class="flex items-center gap-2 text-teal-600 mb-2">
+            <Server class="w-4 h-4" aria-hidden="true" />
+            <span class="text-xs font-semibold uppercase tracking-wider">Hosting &amp; Cloud</span>
+          </div>
+          <h2 class="text-base font-semibold text-zinc-900">
+            Run {integration.name} in Production
+          </h2>
+          <p class="mt-1.5 text-sm text-zinc-600 leading-relaxed">
+            Launch managed n8n Cloud in minutes or self-host unlimited workflows on a dedicated VPS with Docker.
+          </p>
+          <div class="mt-4 space-y-2.5">
+            <a
+              href="/go/n8n-cloud"
+              rel="sponsored noopener"
+              target="_blank"
+              class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-sm font-medium transition-colors"
+            >
+              Try n8n Cloud
+              <ExternalLink class="w-4 h-4" aria-hidden="true" />
+            </a>
+            <a
+              href="/go/hetzner"
+              rel="sponsored noopener"
+              target="_blank"
+              class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-white text-sm font-medium transition-colors"
+            >
+              Self-Host on Hetzner VPS
+              <ExternalLink class="w-4 h-4" aria-hidden="true" />
+            </a>
+          </div>
+          <p class="mt-2.5 text-[11px] text-zinc-400">
+            Affiliate links &middot; Supports SyncStack at no extra cost.
+          </p>
+        </div>
+
+        {/* Make.com No-Code CTA */}
+        <div class="bg-white border border-zinc-200 rounded-xl p-5">
+          <div class="flex items-center gap-2 text-zinc-700 mb-2">
+            <Layers class="w-4 h-4 text-teal-600" aria-hidden="true" />
+            <span class="text-xs font-semibold uppercase tracking-wider">No-Code Alternative</span>
+          </div>
+          <h2 class="text-base font-semibold text-zinc-900">
+            Prefer a Visual No-Code Builder?
+          </h2>
+          <p class="mt-1.5 text-sm text-zinc-600 leading-relaxed">
+            Build multi-step automations on Make.com with zero server setup, visual data mapping, and 1,800+ native apps.
+          </p>
+          <a
+            href="/go/make"
+            rel="sponsored noopener"
+            target="_blank"
+            class="mt-4 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-sm font-medium transition-colors"
+          >
+            Start Free on Make.com
+            <ExternalLink class="w-4 h-4" aria-hidden="true" />
+          </a>
+        </div>
+
+        {/* Quick Facts */}
+        <div class="bg-white border border-zinc-200 rounded-xl p-5">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-3.5">
+            Quick Facts
+          </h2>
+          <dl class="divide-y divide-zinc-100 text-sm">
+            <div class="py-2 flex items-center justify-between gap-2">
+              <dt class="text-zinc-500">Platform</dt>
+              <dd class="font-mono font-medium text-zinc-900">{integration.platform}</dd>
+            </div>
+            <div class="py-2 flex items-center justify-between gap-2">
+              <dt class="text-zinc-500">Package</dt>
+              <dd class="font-mono text-xs text-zinc-900 truncate max-w-[180px]" title={integration.package_name}>
+                {integration.package_name}
+              </dd>
+            </div>
+            {integration.version && (
+              <div class="py-2 flex items-center justify-between gap-2">
+                <dt class="text-zinc-500">Version</dt>
+                <dd class="font-mono text-zinc-900">v{integration.version}</dd>
+              </div>
+            )}
+            <div class="py-2 flex items-center justify-between gap-2">
+              <dt class="text-zinc-500">Health</dt>
+              <dd>
+                <span class={`inline-flex items-center gap-1.5 px-2 py-0.5 text-xs font-medium rounded-full border ${health.badgeClass}`}>
+                  <span class={`w-1.5 h-1.5 rounded-full ${health.dotClass}`}></span>
+                  {health.status}
+                </span>
+              </dd>
+            </div>
+            <div class="py-2 flex items-center justify-between gap-2">
+              <dt class="text-zinc-500">Difficulty</dt>
+              <dd class="font-medium text-zinc-900">{formatDifficulty(integration.difficulty)}</dd>
+            </div>
+            <div class="py-2 flex items-center justify-between gap-2">
+              <dt class="text-zinc-500">Est. Setup</dt>
+              <dd class="font-mono text-zinc-900">{integration.estimated_time_minutes} min</dd>
+            </div>
+            <div class="py-2 flex items-center justify-between gap-2">
+              <dt class="text-zinc-500">Weekly DLs</dt>
+              <dd class="font-mono text-zinc-900">{formatDownloads(integration.weekly_downloads)}</dd>
+            </div>
+            {integration.license && (
+              <div class="py-2 flex items-center justify-between gap-2">
+                <dt class="text-zinc-500">License</dt>
+                <dd class="font-mono text-zinc-900">{integration.license}</dd>
+              </div>
+            )}
+            {integration.author && (
+              <div class="py-2 flex items-center justify-between gap-2">
+                <dt class="text-zinc-500">Maintainer</dt>
+                <dd class="text-zinc-900 truncate max-w-[170px]" title={integration.author}>
+                  {integration.author}
+                </dd>
+              </div>
+            )}
+          </dl>
+
+          {integration.tools.length > 0 && (
+            <div class="mt-4 pt-3.5 border-t border-zinc-100">
+              <p class="text-xs font-medium text-zinc-500 mb-2">Connected Tools</p>
+              <div class="flex flex-wrap gap-1.5">
+                {integration.tools.map((tool) => (
+                  <span class="px-2 py-0.5 text-xs rounded-md bg-zinc-100 text-zinc-700 border border-zinc-200">
+                    {tool.name}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div class="mt-4 pt-3.5 border-t border-zinc-100 flex flex-wrap gap-3 text-xs font-medium">
+            {integration.npm_url && (
+              <a
+                href={integration.npm_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1 text-teal-600 hover:text-teal-700"
+              >
+                npm Registry
+                <ExternalLink class="w-3 h-3" aria-hidden="true" />
+              </a>
+            )}
+            {integration.repo_url && (
+              <a
+                href={integration.repo_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1 text-teal-600 hover:text-teal-700"
+              >
+                Source Repo
+                <ExternalLink class="w-3 h-3" aria-hidden="true" />
+              </a>
+            )}
+            {integration.homepage_url && integration.homepage_url !== integration.repo_url && (
+              <a
+                href={integration.homepage_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1 text-teal-600 hover:text-teal-700"
+              >
+                Homepage
+                <ExternalLink class="w-3 h-3" aria-hidden="true" />
+              </a>
+            )}
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script is:inline>
+    (() => {
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const text = btn.getAttribute('data-copy-text') || '';
+          try {
+            await navigator.clipboard.writeText(text);
+            const label = btn.querySelector('.copy-label');
+            const copyIcon = btn.querySelector('.copy-icon');
+            const checkIcon = btn.querySelector('.check-icon');
+            const prev = label ? label.textContent : '';
+            if (label) label.textContent = 'Copied!';
+            copyIcon?.classList.add('hidden');
+            checkIcon?.classList.remove('hidden');
+            setTimeout(() => {
+              if (label) label.textContent = prev;
+              copyIcon?.classList.remove('hidden');
+              checkIcon?.classList.add('hidden');
+            }, 1800);
+          } catch {
+            // Clipboard API unavailable
+          }
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

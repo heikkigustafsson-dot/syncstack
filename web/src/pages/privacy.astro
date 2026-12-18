@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, SITE_NAME } from '../lib/data';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Privacy Policy', url: '/privacy' },
+];
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  description="SyncStack privacy policy: cookie-free Cloudflare Web Analytics, zero tracking cookies, and no personal data collection."
+  canonicalPath="/privacy"
+  breadcrumbs={breadcrumbs}
+>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="bg-white border border-zinc-200 rounded-xl p-6 sm:p-10 space-y-6">
+      <header class="border-b border-zinc-200 pb-5">
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900">Privacy Policy</h1>
+        <p class="mt-1 text-xs font-mono text-zinc-500">Last updated: December 2026</p>
+      </header>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">1. Privacy-First Approach</h2>
+        <p>
+          {SITE_NAME} is built as a static, privacy-respecting technical directory. We do not require user accounts, do not run behavioral ad trackers, and do not set tracking cookies on your device.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">2. Cookie-Free Analytics</h2>
+        <p>
+          We use <strong>Cloudflare Web Analytics</strong> to measure aggregate traffic, page views, and Core Web Vitals. Cloudflare Web Analytics does not use client-side state (such as cookies or <code class="px-1 py-0.5 bg-zinc-100 rounded text-xs">localStorage</code>) to track individual visitors, does not fingerprint browsers, and does not collect personally identifiable information (PII).
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">3. Locally Hosted Assets &amp; Fonts</h2>
+        <p>
+          All web fonts (Inter Variable and JetBrains Mono) and static assets are self-hosted alongside this site. Your browser does not make requests to Google Fonts or third-party font CDNs when browsing {SITE_NAME}.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed">
+        <h2 class="text-base font-semibold text-zinc-900">4. External &amp; Affiliate Links</h2>
+        <p>
+          When you follow an external link or an outbound affiliate redirect (<code class="px-1 py-0.5 bg-zinc-100 rounded text-xs">/go/*</code>), you leave {SITE_NAME} and are subject to the destination website's own privacy policy and cookie practices.
+        </p>
+      </section>
+
+      <section class="space-y-2.5 text-sm text-zinc-700 leading-relaxed pt-2 border-t border-zinc-100">
+        <h2 class="text-base font-semibold text-zinc-900">5. Contact</h2>
+        <p>
+          If you have any privacy questions, contact us at{' '}
+          <a href={`mailto:${CONTACT_EMAIL}`} class="text-teal-600 hover:text-teal-700 font-mono">
+            {CONTACT_EMAIL}
+          </a>.
+        </p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

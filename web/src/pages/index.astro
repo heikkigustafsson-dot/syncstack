@@ -1,0 +1,163 @@
+---
+import { ArrowRight, CheckCircle2, Search, Terminal } from 'lucide-astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CategoryIcon from '../components/CategoryIcon.astro';
+import IntegrationCard from '../components/IntegrationCard.astro';
+import {
+  SITE_NAME,
+  SITE_URL,
+  formatDownloads,
+  getCategories,
+  getIntegrations,
+} from '../lib/data';
+
+const categories = getCategories();
+const integrations = getIntegrations();
+const popularIntegrations = [...integrations]
+  .sort((a, b) => b.weekly_downloads - a.weekly_downloads)
+  .slice(0, 12);
+
+const totalWeeklyDownloads = integrations.reduce((sum, item) => sum + item.weekly_downloads, 0);
+
+const websiteJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_NAME,
+  url: SITE_URL,
+  description:
+    'Technical directory of verified workflow automation integrations, setup guides, and platform comparisons across n8n, Make, and Zapier.',
+};
+---
+
+<BaseLayout
+  title="SyncStack — Workflow Automation Integrations & Setup Guides"
+  description="Browse verified n8n community nodes and workflow automation integrations with setup steps, package health indicators, B2B use cases, and n8n vs Make vs Zapier comparisons."
+  canonicalPath="/"
+  jsonLd={websiteJsonLd}
+>
+  <section class="bg-white border-b border-zinc-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-700 text-xs font-medium mb-5">
+          <CheckCircle2 class="w-3.5 h-3.5" aria-hidden="true" />
+          <span>Verified npm packages &amp; structured setup guides</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-zinc-900 leading-tight">
+          Workflow automation integrations, documented for builders.
+        </h1>
+
+        <p class="mt-4 text-base sm:text-lg text-zinc-600 leading-relaxed">
+          Discover production-ready community nodes, copy-paste installation commands, package health signals, and side-by-side platform comparisons across n8n, Make, and Zapier.
+        </p>
+
+        <div class="mt-7 flex flex-wrap items-center gap-3">
+          <a
+            href="#popular"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-sm font-medium transition-colors"
+          >
+            Browse Popular Integrations
+            <ArrowRight class="w-4 h-4" aria-hidden="true" />
+          </a>
+
+          <button
+            type="button"
+            onclick="document.getElementById('quick-search-trigger')?.click()"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-white text-sm font-medium transition-colors"
+          >
+            <Search class="w-4 h-4" aria-hidden="true" />
+            Quick Search
+            <kbd class="ml-1 px-1.5 py-0.5 text-[11px] bg-zinc-800 border border-zinc-700 rounded text-zinc-300">/</kbd>
+          </button>
+        </div>
+
+        <dl class="mt-10 pt-8 border-t border-zinc-200 grid grid-cols-3 gap-6 max-w-lg">
+          <div>
+            <dt class="text-xs text-zinc-500 uppercase tracking-wider">Integrations</dt>
+            <dd class="mt-1 text-2xl font-bold font-mono text-zinc-900">{integrations.length}</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-zinc-500 uppercase tracking-wider">Categories</dt>
+            <dd class="mt-1 text-2xl font-bold font-mono text-zinc-900">{categories.length}</dd>
+          </div>
+          <div>
+            <dt class="text-xs text-zinc-500 uppercase tracking-wider">Weekly npm DLs</dt>
+            <dd class="mt-1 text-2xl font-bold font-mono text-zinc-900">{formatDownloads(totalWeeklyDownloads)}</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14">
+    <div class="flex items-end justify-between gap-4 mb-6">
+      <div>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-zinc-900">
+          Browse by Category
+        </h2>
+        <p class="mt-1 text-sm text-zinc-600">
+          Fixed 10-category taxonomy covering AI agents, CRM, messaging, scraping, DevOps, and finance.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+      {categories.map((cat) => (
+        <a
+          href={`/category/${cat.slug}`}
+          class="group flex flex-col justify-between bg-white border border-zinc-200 hover:border-teal-600/50 rounded-xl p-4 transition-all hover:shadow-sm"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="w-9 h-9 rounded-lg bg-teal-50 text-teal-600 group-hover:bg-teal-600 group-hover:text-white flex items-center justify-center transition-colors">
+                <CategoryIcon name={cat.icon} class="w-4 h-4" />
+              </span>
+              <span class="text-xs font-mono px-2 py-0.5 rounded-full bg-zinc-100 text-zinc-600 border border-zinc-200">
+                {cat.integration_count}
+              </span>
+            </div>
+            <h3 class="mt-3 text-sm font-semibold text-zinc-900 group-hover:text-teal-600 transition-colors">
+              {cat.name}
+            </h3>
+            <p class="mt-1 text-xs text-zinc-600 line-clamp-2 leading-relaxed">
+              {cat.description}
+            </p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-zinc-100 flex items-center justify-between text-xs text-teal-600 font-medium">
+            <span>Explore</span>
+            <ArrowRight class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section id="popular" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+      <div>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-zinc-900">
+          Popular Integrations
+        </h2>
+        <p class="mt-1 text-sm text-zinc-600">
+          Ranked by weekly npm downloads with real-time package health indicators (Active, Aging, Stale).
+        </p>
+      </div>
+      <div class="inline-flex items-center gap-2 text-xs text-zinc-500">
+        <Terminal class="w-3.5 h-3.5 text-zinc-400" aria-hidden="true" />
+        <span>Updated daily via automated registry pipeline</span>
+      </div>
+    </div>
+
+    {popularIntegrations.length > 0 ? (
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        {popularIntegrations.map((integration) => (
+          <IntegrationCard integration={integration} />
+        ))}
+      </div>
+    ) : (
+      <div class="bg-white border border-zinc-200 rounded-xl p-10 text-center text-sm text-zinc-500">
+        No integrations have been published yet. Run the enrichment pipeline to populate the directory.
+      </div>
+    )}
+  </section>
+</BaseLayout>

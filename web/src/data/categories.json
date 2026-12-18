@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "ai-agents",
+    "name": "AI & Agents",
+    "description": "LLMs, autonomous agents, vector databases, speech, and generative AI integrations.",
+    "icon": "bot",
+    "integration_count": 3,
+    "total_weekly_downloads": 3472
+  },
+  {
+    "slug": "crm-sales",
+    "name": "CRM & Sales",
+    "description": "Customer relationship management, lead enrichment, outreach, and sales pipeline tools.",
+    "icon": "briefcase",
+    "integration_count": 0,
+    "total_weekly_downloads": 0
+  },
+  {
+    "slug": "messaging-chat",
+    "name": "Messaging & Chat",
+    "description": "Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations.",
+    "icon": "message-square",
+    "integration_count": 1,
+    "total_weekly_downloads": 580
+  },
+  {
+    "slug": "marketing-social",
+    "name": "Marketing & Social",
+    "description": "Email marketing, social media publishing, analytics, SEO, and campaign automation.",
+    "icon": "megaphone",
+    "integration_count": 2,
+    "total_weekly_downloads": 3080
+  },
+  {
+    "slug": "ecommerce-payments",
+    "name": "E-commerce & Payments",
+    "description": "Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment.",
+    "icon": "shopping-cart",
+    "integration_count": 0,
+    "total_weekly_downloads": 0
+  },
+  {
+    "slug": "productivity-docs",
+    "name": "Productivity & Docs",
+    "description": "Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases.",
+    "icon": "file-text",
+    "integration_count": 4,
+    "total_weekly_downloads": 3822
+  },
+  {
+    "slug": "data-scraping",
+    "name": "Data & Scraping",
+    "description": "Web scraping, browser automation, ETL, data extraction, and search APIs.",
+    "icon": "database",
+    "integration_count": 1,
+    "total_weekly_downloads": 19616
+  },
+  {
+    "slug": "devops-cloud",
+    "name": "DevOps & Cloud",
+    "description": "CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security.",
+    "icon": "cloud",
+    "integration_count": 1,
+    "total_weekly_downloads": 2874
+  },
+  {
+    "slug": "finance-accounting",
+    "name": "Finance & Accounting",
+    "description": "Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations.",
+    "icon": "landmark",
+    "integration_count": 0,
+    "total_weekly_downloads": 0
+  },
+  {
+    "slug": "utilities-webhooks",
+    "name": "Utilities & Webhooks",
+    "description": "Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers.",
+    "icon": "wrench",
+    "integration_count": 0,
+    "total_weekly_downloads": 0
+  }
+]

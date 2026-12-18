@@ -1,0 +1,24 @@
+# SyncStack robots.txt
+# Search engines and AI search bots are welcome; affiliate redirects (/go/) are excluded.
+
+User-agent: Googlebot
+Allow: /
+Disallow: /go/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /go/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /go/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /go/
+
+User-agent: *
+Allow: /
+Disallow: /go/
+
+Sitemap: https://syncstack.dev/sitemap-index.xml

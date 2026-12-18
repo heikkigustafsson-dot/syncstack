@@ -1,0 +1,70 @@
+name: Daily Automation Pipeline
+
+on:
+  schedule:
+    # Runs once daily at 04:00 UTC
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r pipeline/requirements.txt
+
+      - name: Fetch new integrations from npm registry
+        run: python pipeline/fetch.py
+
+      - name: Enrich integrations with Gemini (daily limit 10)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+        run: python pipeline/enrich.py --limit 10
+
+      - name: Export static JSON, search-index.json, and llms.txt
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://syncstack.dev' }}
+        run: python pipeline/export_json.py
+
+      - name: Commit and push updated data if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add \
+            data/automations.db \
+            web/src/data/integrations.json \
+            web/src/data/categories.json \
+            web/src/data/tools.json \
+            web/public/search-index.json \
+            web/public/llms.txt
+
+          if git diff --cached --quiet; then
+            echo "No data changes detected; skipping commit."
+          else
+            git commit -m "chore(data): daily pipeline update ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi

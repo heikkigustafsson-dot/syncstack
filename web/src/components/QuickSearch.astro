@@ -1,0 +1,253 @@
+---
+import { Search, X } from 'lucide-astro';
+---
+
+<div class="relative" data-quick-search-root>
+  <button
+    type="button"
+    id="quick-search-trigger"
+    aria-label="Open quick search (press /)"
+    class="group flex items-center gap-2.5 w-full sm:w-64 md:w-72 px-3 py-1.5 text-sm text-zinc-500 bg-zinc-50 hover:bg-white border border-zinc-200 hover:border-zinc-300 rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-teal-600/30 focus:border-teal-600"
+  >
+    <Search class="w-4 h-4 text-zinc-400 group-hover:text-teal-600 shrink-0" aria-hidden="true" />
+    <span class="flex-1 text-left truncate">Search integrations...</span>
+    <kbd
+      class="hidden sm:inline-flex items-center justify-center px-1.5 py-0.5 text-[11px] font-medium text-zinc-500 bg-white border border-zinc-200 rounded shadow-sm"
+    >
+      /
+    </kbd>
+  </button>
+
+  <div
+    id="quick-search-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Search integrations"
+    class="hidden fixed inset-0 z-50 overflow-y-auto bg-zinc-950/40 backdrop-blur-[2px] p-4 sm:p-6 md:pt-20"
+  >
+    <div
+      id="quick-search-panel"
+      class="mx-auto max-w-2xl bg-white border border-zinc-200 rounded-xl shadow-2xl overflow-hidden"
+    >
+      <div class="flex items-center gap-3 px-4 py-3 border-b border-zinc-200">
+        <Search class="w-5 h-5 text-teal-600 shrink-0" aria-hidden="true" />
+        <input
+          id="quick-search-input"
+          type="search"
+          autocomplete="off"
+          placeholder="Search by integration, npm package, category, or tool..."
+          class="w-full text-sm text-zinc-900 placeholder:text-zinc-400 bg-transparent focus:outline-none"
+        />
+        <button
+          type="button"
+          id="quick-search-close"
+          aria-label="Close search"
+          class="p-1 text-zinc-400 hover:text-zinc-700 rounded-md hover:bg-zinc-100 transition-colors"
+        >
+          <X class="w-4 h-4" aria-hidden="true" />
+        </button>
+      </div>
+
+      <div id="quick-search-results" class="max-h-96 overflow-y-auto divide-y divide-zinc-100">
+        <div class="px-4 py-6 text-sm text-zinc-500 text-center">
+          Type to search published integrations...
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between px-4 py-2.5 bg-zinc-50 border-t border-zinc-200 text-xs text-zinc-500">
+        <div class="flex items-center gap-3">
+          <span><kbd class="px-1.5 py-0.5 bg-white border border-zinc-200 rounded text-[11px]">↑↓</kbd> navigate</span>
+          <span><kbd class="px-1.5 py-0.5 bg-white border border-zinc-200 rounded text-[11px]">↵</kbd> open</span>
+          <span><kbd class="px-1.5 py-0.5 bg-white border border-zinc-200 rounded text-[11px]">esc</kbd> close</span>
+        </div>
+        <span id="quick-search-count" class="font-mono text-[11px] text-zinc-400"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (() => {
+    const trigger = document.getElementById('quick-search-trigger');
+    const modal = document.getElementById('quick-search-modal');
+    const panel = document.getElementById('quick-search-panel');
+    const input = document.getElementById('quick-search-input');
+    const closeBtn = document.getElementById('quick-search-close');
+    const resultsEl = document.getElementById('quick-search-results');
+    const countEl = document.getElementById('quick-search-count');
+
+    if (!trigger || !modal || !panel || !input || !resultsEl) return;
+
+    let indexCache = null;
+    let loading = false;
+    let activeIdx = 0;
+    let currentMatches = [];
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadIndex() {
+      if (indexCache !== null) return indexCache;
+      if (loading) return [];
+      loading = true;
+      try {
+        const res = await fetch('/search-index.json');
+        if (!res.ok) throw new Error('Failed to load search index');
+        indexCache = await res.json();
+      } catch (err) {
+        indexCache = [];
+      } finally {
+        loading = false;
+      }
+      return indexCache;
+    }
+
+    function renderResults(query) {
+      if (!indexCache) {
+        resultsEl.innerHTML = '<div class="px-4 py-6 text-sm text-zinc-500 text-center">Loading index...</div>';
+        return;
+      }
+
+      const q = query.trim().toLowerCase();
+      if (!q) {
+        currentMatches = indexCache.slice(0, 8);
+      } else {
+        const terms = q.split(/\s+/).filter(Boolean);
+        currentMatches = indexCache
+          .filter((item) => {
+            const haystack = [
+              item.name,
+              item.package_name,
+              item.platform,
+              item.category_name,
+              item.difficulty,
+              item.description,
+              ...(item.tools || []),
+            ]
+              .join(' ')
+              .toLowerCase();
+            return terms.every((t) => haystack.includes(t));
+          })
+          .slice(0, 12);
+      }
+
+      activeIdx = 0;
+      if (countEl) {
+        countEl.textContent = `${currentMatches.length} of ${indexCache.length} integrations`;
+      }
+
+      if (currentMatches.length === 0) {
+        resultsEl.innerHTML =
+          '<div class="px-4 py-8 text-sm text-zinc-500 text-center">No matching integrations found.</div>';
+        return;
+      }
+
+      resultsEl.innerHTML = currentMatches
+        .map((item, idx) => {
+          const activeClass = idx === activeIdx ? 'bg-teal-50/70' : 'hover:bg-zinc-50';
+          return `
+            <a
+              href="${escapeHtml(item.url)}"
+              data-search-item="${idx}"
+              class="block px-4 py-3 transition-colors ${activeClass}"
+            >
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="font-semibold text-sm text-zinc-900 truncate">${escapeHtml(item.name)}</span>
+                  <span class="px-1.5 py-0.5 text-[11px] font-mono font-medium rounded bg-zinc-100 text-zinc-700 border border-zinc-200">${escapeHtml(item.platform)}</span>
+                  <span class="hidden sm:inline text-xs text-zinc-500 truncate">${escapeHtml(item.category_name)}</span>
+                </div>
+                <span class="text-xs font-mono text-zinc-500 shrink-0">${Number(item.weekly_downloads || 0).toLocaleString('en-US')}/wk</span>
+              </div>
+              <div class="mt-0.5 text-xs font-mono text-teal-700 truncate">${escapeHtml(item.package_name)}</div>
+              <p class="mt-1 text-xs text-zinc-600 line-clamp-1">${escapeHtml(item.description)}</p>
+            </a>
+          `;
+        })
+        .join('');
+    }
+
+    function highlightActive() {
+      const items = resultsEl.querySelectorAll('[data-search-item]');
+      items.forEach((el, idx) => {
+        if (idx === activeIdx) {
+          el.classList.add('bg-teal-50/70');
+          el.scrollIntoView({ block: 'nearest' });
+        } else {
+          el.classList.remove('bg-teal-50/70');
+        }
+      });
+    }
+
+    async function openModal() {
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      input.focus();
+      input.select();
+      await loadIndex();
+      renderResults(input.value);
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    trigger.addEventListener('click', openModal);
+    closeBtn?.addEventListener('click', closeModal);
+
+    modal.addEventListener('click', (e) => {
+      if (!panel.contains(e.target)) closeModal();
+    });
+
+    input.addEventListener('input', () => renderResults(input.value));
+
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        if (currentMatches.length > 0) {
+          activeIdx = (activeIdx + 1) % currentMatches.length;
+          highlightActive();
+        }
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (currentMatches.length > 0) {
+          activeIdx = (activeIdx - 1 + currentMatches.length) % currentMatches.length;
+          highlightActive();
+        }
+      } else if (e.key === 'Enter') {
+        const selected = currentMatches[activeIdx];
+        if (selected?.url) {
+          window.location.href = selected.url;
+        }
+      } else if (e.key === 'Escape') {
+        e.preventDefault();
+        closeModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeModal();
+        return;
+      }
+      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+        const isEditable =
+          tag === 'input' ||
+          tag === 'textarea' ||
+          tag === 'select' ||
+          (e.target && e.target.isContentEditable);
+        if (!isEditable) {
+          e.preventDefault();
+          openModal();
+        }
+      }
+    });
+  })();
+</script>

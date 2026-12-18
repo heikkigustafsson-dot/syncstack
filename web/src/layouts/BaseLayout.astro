@@ -1,0 +1,167 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource/jetbrains-mono/400.css';
+import '@fontsource/jetbrains-mono/500.css';
+import '@fontsource/jetbrains-mono/600.css';
+import '../styles/global.css';
+
+import { Layers } from 'lucide-astro';
+import QuickSearch from '../components/QuickSearch.astro';
+import { type BreadcrumbItem, CONTACT_EMAIL, SITE_NAME, SITE_URL } from '../lib/data';
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  noindex?: boolean;
+  breadcrumbs?: BreadcrumbItem[];
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+}
+
+const {
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  noindex = false,
+  breadcrumbs = [],
+  jsonLd,
+} = Astro.props;
+
+const siteBase = (Astro.site?.toString() || SITE_URL).replace(/\/$/, '');
+const cleanPath = canonicalPath === '/' ? '' : canonicalPath.replace(/\/$/, '');
+const canonicalUrl = `${siteBase}${cleanPath || '/'}`;
+const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+
+const schemas: Array<Record<string, unknown>> = [];
+
+if (breadcrumbs.length > 0) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbs.map((crumb, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: crumb.name,
+      item: crumb.url.startsWith('http') ? crumb.url : `${siteBase}${crumb.url}`,
+    })),
+  });
+}
+
+if (jsonLd) {
+  if (Array.isArray(jsonLd)) {
+    schemas.push(...jsonLd);
+  } else {
+    schemas.push(jsonLd);
+  }
+}
+
+const currentYear = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+
+    {schemas.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+  </head>
+
+  <body class="min-h-screen flex flex-col bg-zinc-50 text-zinc-900">
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-zinc-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-6 min-w-0">
+          <a href="/" class="flex items-center gap-2.5 shrink-0 group">
+            <span class="w-8 h-8 rounded-lg bg-teal-600 group-hover:bg-teal-700 text-white flex items-center justify-center transition-colors">
+              <Layers class="w-4 h-4" aria-hidden="true" />
+            </span>
+            <span class="font-semibold text-base tracking-tight text-zinc-900">
+              {SITE_NAME}
+            </span>
+          </a>
+
+          <nav aria-label="Primary" class="hidden md:flex items-center gap-5 text-sm font-medium text-zinc-600">
+            <a href="/#categories" class="hover:text-teal-600 transition-colors">Categories</a>
+            <a href="/#popular" class="hover:text-teal-600 transition-colors">Popular</a>
+            <a href="/llms.txt" class="hover:text-teal-600 transition-colors font-mono text-xs">llms.txt</a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-3 flex-1 sm:flex-initial justify-end">
+          <QuickSearch />
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="mt-20 bg-white border-t border-zinc-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-zinc-200">
+          <div class="md:col-span-6 space-y-3">
+            <a href="/" class="inline-flex items-center gap-2 font-semibold text-zinc-900">
+              <span class="w-6 h-6 rounded-md bg-teal-600 text-white flex items-center justify-center">
+                <Layers class="w-3.5 h-3.5" aria-hidden="true" />
+              </span>
+              {SITE_NAME}
+            </a>
+            <p class="text-sm text-zinc-600 max-w-md leading-relaxed">
+              Independent technical directory of workflow automation integrations, setup guides, and platform comparisons across n8n, Make, and Zapier.
+            </p>
+            <p class="text-xs text-zinc-500 max-w-lg leading-relaxed">
+              <strong class="font-medium text-zinc-700">Affiliate Disclosure:</strong> Some outbound links (such as <code class="text-[11px] bg-zinc-100 px-1 py-0.5 rounded">/go/*</code> links to cloud hosting and automation platforms) are affiliate links. If you sign up through them, SyncStack may earn a commission at no extra cost to you.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 space-y-2.5 text-sm">
+            <h2 class="font-semibold text-zinc-900 text-xs uppercase tracking-wider">Directory</h2>
+            <ul class="space-y-2 text-zinc-600">
+              <li><a href="/#categories" class="hover:text-teal-600 transition-colors">All Categories</a></li>
+              <li><a href="/#popular" class="hover:text-teal-600 transition-colors">Popular Integrations</a></li>
+              <li><a href="/llms.txt" class="hover:text-teal-600 transition-colors">AI Directory (llms.txt)</a></li>
+              <li><a href="/sitemap-index.xml" class="hover:text-teal-600 transition-colors">XML Sitemap</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-3 space-y-2.5 text-sm">
+            <h2 class="font-semibold text-zinc-900 text-xs uppercase tracking-wider">Legal & Contact</h2>
+            <ul class="space-y-2 text-zinc-600">
+              <li><a href="/disclaimer" class="hover:text-teal-600 transition-colors">Disclaimer</a></li>
+              <li><a href="/privacy" class="hover:text-teal-600 transition-colors">Privacy Policy</a></li>
+              <li><a href="/terms" class="hover:text-teal-600 transition-colors">Terms of Use</a></li>
+              <li>
+                <a href={`mailto:${CONTACT_EMAIL}`} class="text-teal-600 hover:text-teal-700 transition-colors font-mono text-xs">
+                  {CONTACT_EMAIL}
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-zinc-500">
+          <p>&copy; {currentYear} {SITE_NAME}. Independent directory — all trademarks belong to their respective owners.</p>
+          <p>Cookie-free analytics. Zero tracking cookies.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

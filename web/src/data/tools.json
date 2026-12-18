@@ -1,0 +1,306 @@
+[
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp",
+      "deepseek"
+    ]
+  },
+  {
+    "slug": "instagram",
+    "name": "Instagram",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "bufferapp-buffer",
+      "instagram-token"
+    ]
+  },
+  {
+    "slug": "linear",
+    "name": "Linear",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "probo",
+      "crowdin"
+    ]
+  },
+  {
+    "slug": "slack",
+    "name": "Slack",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "probo",
+      "crowdin"
+    ]
+  },
+  {
+    "slug": "apify",
+    "name": "Apify",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "apify"
+    ]
+  },
+  {
+    "slug": "bedrive",
+    "name": "Bedrive",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "bedrive"
+    ]
+  },
+  {
+    "slug": "buffer",
+    "name": "Buffer",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "bufferapp-buffer"
+    ]
+  },
+  {
+    "slug": "crowdin",
+    "name": "Crowdin",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "crowdin"
+    ]
+  },
+  {
+    "slug": "crowdin-enterprise",
+    "name": "Crowdin Enterprise",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "crowdin"
+    ]
+  },
+  {
+    "slug": "facebook",
+    "name": "Facebook",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "bufferapp-buffer"
+    ]
+  },
+  {
+    "slug": "facebook-graph-api",
+    "name": "Facebook Graph API",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "instagram-token"
+    ]
+  },
+  {
+    "slug": "google-ai-studio",
+    "name": "Google AI Studio",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "gemini-search"
+    ]
+  },
+  {
+    "slug": "google-gemini",
+    "name": "Google Gemini",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp"
+    ]
+  },
+  {
+    "slug": "google-gemini-api",
+    "name": "Google Gemini API",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "gemini-search"
+    ]
+  },
+  {
+    "slug": "groq",
+    "name": "Groq",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp"
+    ]
+  },
+  {
+    "slug": "jira",
+    "name": "JIRA",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "crowdin"
+    ]
+  },
+  {
+    "slug": "linkedin",
+    "name": "LinkedIn",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "bufferapp-buffer"
+    ]
+  },
+  {
+    "slug": "microsoft-entra-id",
+    "name": "Microsoft Entra ID",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "powerbi"
+    ]
+  },
+  {
+    "slug": "microsoft-power-bi",
+    "name": "Microsoft Power BI",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "powerbi"
+    ]
+  },
+  {
+    "slug": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "crowdin"
+    ]
+  },
+  {
+    "slug": "minimax",
+    "name": "MiniMax",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp"
+    ]
+  },
+  {
+    "slug": "openai",
+    "name": "OpenAI",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp"
+    ]
+  },
+  {
+    "slug": "openrouter",
+    "name": "OpenRouter",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp"
+    ]
+  },
+  {
+    "slug": "probo",
+    "name": "Probo",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "probo"
+    ]
+  },
+  {
+    "slug": "sqlite3",
+    "name": "SQLite3",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "sqlite3"
+    ]
+  },
+  {
+    "slug": "tiktok",
+    "name": "TikTok",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "bufferapp-buffer"
+    ]
+  },
+  {
+    "slug": "vercel-ai-sdk",
+    "name": "Vercel AI SDK",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp"
+    ]
+  },
+  {
+    "slug": "x",
+    "name": "X",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "bufferapp-buffer"
+    ]
+  },
+  {
+    "slug": "youtube",
+    "name": "YouTube",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "bufferapp-buffer"
+    ]
+  },
+  {
+    "slug": "zupost",
+    "name": "Zupost",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "zupost"
+    ]
+  }
+]

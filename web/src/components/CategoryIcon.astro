@@ -1,0 +1,44 @@
+---
+import {
+  Bot,
+  Briefcase,
+  Cloud,
+  Database,
+  FileText,
+  Landmark,
+  Megaphone,
+  MessageSquare,
+  ShoppingCart,
+  Wrench,
+} from 'lucide-astro';
+
+interface Props {
+  name: string;
+  class?: string;
+}
+
+const { name, class: className = 'w-5 h-5' } = Astro.props;
+---
+
+{name === 'bot' && <Bot class={className} aria-hidden="true" />}
+{name === 'briefcase' && <Briefcase class={className} aria-hidden="true" />}
+{name === 'message-square' && <MessageSquare class={className} aria-hidden="true" />}
+{name === 'megaphone' && <Megaphone class={className} aria-hidden="true" />}
+{name === 'shopping-cart' && <ShoppingCart class={className} aria-hidden="true" />}
+{name === 'file-text' && <FileText class={className} aria-hidden="true" />}
+{name === 'database' && <Database class={className} aria-hidden="true" />}
+{name === 'cloud' && <Cloud class={className} aria-hidden="true" />}
+{name === 'landmark' && <Landmark class={className} aria-hidden="true" />}
+{name === 'wrench' && <Wrench class={className} aria-hidden="true" />}
+{![
+  'bot',
+  'briefcase',
+  'message-square',
+  'megaphone',
+  'shopping-cart',
+  'file-text',
+  'database',
+  'cloud',
+  'landmark',
+  'wrench',
+].includes(name) && <Wrench class={className} aria-hidden="true" />}

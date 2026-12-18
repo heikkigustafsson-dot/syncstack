@@ -1,0 +1,94 @@
+---
+import { ArrowUpRight, Clock, Download } from 'lucide-astro';
+import {
+  type Integration,
+  formatDifficulty,
+  formatDownloads,
+  getCategoryBySlug,
+  getDifficultyBadgeClass,
+  getMonogram,
+  getPackageHealth,
+} from '../lib/data';
+
+interface Props {
+  integration: Integration;
+  showCategory?: boolean;
+}
+
+const { integration, showCategory = true } = Astro.props;
+const monogram = getMonogram(integration.name);
+const health = getPackageHealth(integration);
+const category = getCategoryBySlug(integration.category_slug);
+const href = `/integrations/${integration.platform}/${integration.slug}`;
+---
+
+<a
+  href={href}
+  data-integration-card
+  data-difficulty={integration.difficulty}
+  data-downloads={integration.weekly_downloads}
+  data-time={integration.estimated_time_minutes}
+  data-name={integration.name.toLowerCase()}
+  class="group flex flex-col justify-between bg-white border border-zinc-200 hover:border-teal-600/50 rounded-xl p-5 transition-all hover:shadow-sm"
+>
+  <div>
+    <div class="flex items-start justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div
+          class="w-10 h-10 rounded-lg bg-zinc-900 text-white font-mono text-sm font-semibold flex items-center justify-center shrink-0 tracking-tight"
+          aria-hidden="true"
+        >
+          {monogram}
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h3 class="text-base font-semibold text-zinc-900 group-hover:text-teal-600 transition-colors truncate">
+              {integration.name}
+            </h3>
+            <span class="inline-flex items-center px-2 py-0.5 text-[11px] font-mono font-medium rounded-full bg-zinc-100 text-zinc-700 border border-zinc-200">
+              {integration.platform}
+            </span>
+          </div>
+          <p class="text-xs font-mono text-zinc-500 truncate mt-0.5">
+            {integration.package_name}
+          </p>
+        </div>
+      </div>
+
+      <span
+        class={`inline-flex items-center gap-1.5 px-2 py-0.5 text-[11px] font-medium rounded-full border shrink-0 ${health.badgeClass}`}
+        title={health.detail}
+      >
+        <span class={`w-1.5 h-1.5 rounded-full ${health.dotClass}`}></span>
+        {health.status}
+      </span>
+    </div>
+
+    <p class="mt-3 text-sm text-zinc-600 line-clamp-2 leading-relaxed">
+      {integration.meta_description || integration.description}
+    </p>
+  </div>
+
+  <div class="mt-4 pt-3.5 border-t border-zinc-100 flex items-center justify-between gap-2 text-xs text-zinc-500 flex-wrap">
+    <div class="flex items-center gap-2 flex-wrap">
+      <span class={`inline-flex items-center px-2 py-0.5 rounded border font-medium ${getDifficultyBadgeClass(integration.difficulty)}`}>
+        {formatDifficulty(integration.difficulty)}
+      </span>
+      <span class="inline-flex items-center gap-1 text-zinc-600">
+        <Clock class="w-3.5 h-3.5 text-zinc-400" aria-hidden="true" />
+        {integration.estimated_time_minutes}m
+      </span>
+      <span class="inline-flex items-center gap-1 font-mono text-zinc-600">
+        <Download class="w-3.5 h-3.5 text-zinc-400" aria-hidden="true" />
+        {formatDownloads(integration.weekly_downloads)}/wk
+      </span>
+    </div>
+
+    <div class="flex items-center gap-1.5 text-teal-600 font-medium">
+      {showCategory && category && (
+        <span class="text-zinc-400 font-normal hidden sm:inline">{category.name}</span>
+      )}
+      <ArrowUpRight class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" aria-hidden="true" />
+    </div>
+  </div>
+</a>

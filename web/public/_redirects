@@ -1,0 +1,11 @@
+# SyncStack outbound affiliate & partner 302 redirects (Cloudflare Pages format)
+# Replace destination URLs with your active affiliate tracking URLs when ready.
+
+/go/n8n-cloud     https://n8n.io/cloud/               302
+/go/make          https://www.make.com/en/register    302
+/go/zapier        https://zapier.com/sign-up          302
+/go/hetzner       https://www.hetzner.com/cloud/      302
+/go/digitalocean  https://www.digitalocean.com/       302
+/go/railway       https://railway.app/                302
+/go/apify         https://apify.com/                  302
+/go/cloudflare    https://www.cloudflare.com/         302

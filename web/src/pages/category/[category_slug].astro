@@ -1,0 +1,202 @@
+---
+import { ChevronRight, SlidersHorizontal } from 'lucide-astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CategoryIcon from '../../components/CategoryIcon.astro';
+import IntegrationCard from '../../components/IntegrationCard.astro';
+import {
+  type BreadcrumbItem,
+  type Category,
+  formatDownloads,
+  getCategories,
+  getIntegrationsByCategory,
+} from '../../lib/data';
+
+export function getStaticPaths() {
+  const categories = getCategories();
+  return categories.map((category) => ({
+    params: { category_slug: category.slug },
+    props: { category },
+  }));
+}
+
+interface Props {
+  category: Category;
+}
+
+const { category } = Astro.props;
+const integrations = getIntegrationsByCategory(category.slug);
+const isThinCategory = integrations.length < 3;
+
+const canonicalPath = `/category/${category.slug}`;
+const breadcrumbs: BreadcrumbItem[] = [
+  { name: 'Home', url: '/' },
+  { name: category.name, url: canonicalPath },
+];
+---
+
+<BaseLayout
+  title={`${category.name} Automation Integrations`}
+  description={`${category.description} Browse ${integrations.length} verified ${category.name.toLowerCase()} integrations with setup guides and platform comparisons.`}
+  canonicalPath={canonicalPath}
+  noindex={isThinCategory}
+  breadcrumbs={breadcrumbs}
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+    <nav aria-label="Breadcrumb" class="mb-6">
+      <ol class="flex items-center gap-1.5 text-xs text-zinc-500">
+        <li><a href="/" class="hover:text-teal-600 transition-colors">Home</a></li>
+        <li aria-hidden="true"><ChevronRight class="w-3.5 h-3.5 text-zinc-400" /></li>
+        <li class="text-zinc-900 font-medium" aria-current="page">{category.name}</li>
+      </ol>
+    </nav>
+
+    <section class="bg-white border border-zinc-200 rounded-xl p-6 sm:p-8 mb-8">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-600 border border-teal-200 flex items-center justify-center shrink-0">
+            <CategoryIcon name={category.icon} class="w-6 h-6" />
+          </div>
+          <div>
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900">
+              {category.name}
+            </h1>
+            <p class="mt-1.5 text-sm sm:text-base text-zinc-600 max-w-2xl">
+              {category.description}
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 shrink-0 text-xs font-mono">
+          <div class="px-3 py-2 rounded-lg bg-zinc-50 border border-zinc-200">
+            <span class="text-zinc-500 block">Published</span>
+            <span class="text-base font-bold text-zinc-900">{integrations.length}</span>
+          </div>
+          <div class="px-3 py-2 rounded-lg bg-zinc-50 border border-zinc-200">
+            <span class="text-zinc-500 block">Weekly DLs</span>
+            <span class="text-base font-bold text-zinc-900">{formatDownloads(category.total_weekly_downloads)}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Filters & Sorting */}
+    <section class="mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white border border-zinc-200 rounded-xl p-4">
+      <div class="flex items-center gap-2 flex-wrap" role="group" aria-label="Filter by difficulty">
+        <span class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-500 mr-1">
+          <SlidersHorizontal class="w-3.5 h-3.5" aria-hidden="true" />
+          Difficulty:
+        </span>
+        {(['all', 'beginner', 'intermediate', 'advanced'] as const).map((level) => (
+          <button
+            type="button"
+            data-difficulty-filter={level}
+            class={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+              level === 'all'
+                ? 'bg-zinc-900 text-white border-zinc-900'
+                : 'bg-zinc-50 text-zinc-700 border-zinc-200 hover:border-zinc-300'
+            }`}
+          >
+            {level === 'all' ? 'All' : level.charAt(0).toUpperCase() + level.slice(1)}
+          </button>
+        ))}
+      </div>
+
+      <div class="flex items-center gap-2">
+        <label for="category-sort" class="text-xs font-medium text-zinc-500">Sort by:</label>
+        <select
+          id="category-sort"
+          class="text-xs font-medium text-zinc-800 bg-zinc-50 border border-zinc-200 rounded-lg px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-teal-600/30 focus:border-teal-600"
+        >
+          <option value="downloads">Most Popular</option>
+          <option value="time">Fastest Setup</option>
+          <option value="name">Name (A–Z)</option>
+        </select>
+      </div>
+    </section>
+
+    {integrations.length > 0 ? (
+      <>
+        <div id="category-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {integrations.map((integration) => (
+            <IntegrationCard integration={integration} showCategory={false} />
+          ))}
+        </div>
+        <div
+          id="category-empty-filter"
+          class="hidden bg-white border border-zinc-200 rounded-xl p-10 text-center text-sm text-zinc-500"
+        >
+          No integrations in this category match the selected difficulty filter.
+        </div>
+      </>
+    ) : (
+      <div class="bg-white border border-zinc-200 rounded-xl p-10 text-center space-y-3">
+        <p class="text-sm text-zinc-600">
+          No integrations have been published in <strong>{category.name}</strong> yet. Our daily pipeline adds new verified packages automatically.
+        </p>
+        <a
+          href="/#categories"
+          class="inline-flex items-center px-4 py-2 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-sm font-medium transition-colors"
+        >
+          Browse Other Categories
+        </a>
+      </div>
+    )}
+  </div>
+
+  <script is:inline>
+    (() => {
+      const grid = document.getElementById('category-grid');
+      const emptyEl = document.getElementById('category-empty-filter');
+      const sortSelect = document.getElementById('category-sort');
+      const filterBtns = Array.from(document.querySelectorAll('[data-difficulty-filter]'));
+
+      if (!grid || !sortSelect || filterBtns.length === 0) return;
+
+      let activeDifficulty = 'all';
+
+      function applyFilterAndSort() {
+        const cards = Array.from(grid.querySelectorAll('[data-integration-card]'));
+        const sortBy = sortSelect.value;
+
+        cards.sort((a, b) => {
+          if (sortBy === 'time') {
+            return Number(a.dataset.time || 0) - Number(b.dataset.time || 0);
+          }
+          if (sortBy === 'name') {
+            return String(a.dataset.name || '').localeCompare(String(b.dataset.name || ''));
+          }
+          return Number(b.dataset.downloads || 0) - Number(a.dataset.downloads || 0);
+        });
+
+        let visibleCount = 0;
+        cards.forEach((card) => {
+          grid.appendChild(card);
+          const matches =
+            activeDifficulty === 'all' || card.dataset.difficulty === activeDifficulty;
+          card.classList.toggle('hidden', !matches);
+          if (matches) visibleCount += 1;
+        });
+
+        emptyEl?.classList.toggle('hidden', visibleCount > 0);
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeDifficulty = btn.getAttribute('data-difficulty-filter') || 'all';
+          filterBtns.forEach((b) => {
+            const isActive = b === btn;
+            b.classList.toggle('bg-zinc-900', isActive);
+            b.classList.toggle('text-white', isActive);
+            b.classList.toggle('border-zinc-900', isActive);
+            b.classList.toggle('bg-zinc-50', !isActive);
+            b.classList.toggle('text-zinc-700', !isActive);
+            b.classList.toggle('border-zinc-200', !isActive);
+          });
+          applyFilterAndSort();
+        });
+      });
+
+      sortSelect.addEventListener('change', applyFilterAndSort);
+    })();
+  </script>
+</BaseLayout>

@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-zinc-50 text-zinc-900 antialiased scroll-smooth;
+  }
+
+  body {
+    @apply font-sans bg-zinc-50 text-zinc-900 selection:bg-teal-100 selection:text-teal-900;
+  }
+
+  code,
+  pre,
+  kbd {
+    @apply font-mono;
+  }
+}

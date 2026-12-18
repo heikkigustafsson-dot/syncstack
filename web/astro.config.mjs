@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import tailwind from '@astrojs/tailwind';
 
 export default defineConfig({
-  site: process.env.SITE_URL || 'https://syncstack.dev',
+  site: process.env.SITE_URL || 'https://syncstack.app',
   output: 'static',
   trailingSlash: 'never',
   integrations: [

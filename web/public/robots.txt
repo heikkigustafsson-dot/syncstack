@@ -21,4 +21,4 @@ User-agent: *
 Allow: /
 Disallow: /go/
 
-Sitemap: https://syncstack.dev/sitemap-index.xml
+Sitemap: https://syncstack.app/sitemap-index.xml

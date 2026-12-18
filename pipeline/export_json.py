@@ -20,7 +20,7 @@ from pipeline.db import ROOT_DIR, db_session, init_db
 
 DEFAULT_EXPORT_DIR = ROOT_DIR / "web" / "src" / "data"
 DEFAULT_PUBLIC_DIR = ROOT_DIR / "web" / "public"
-DEFAULT_SITE_URL = "https://syncstack.dev"
+DEFAULT_SITE_URL = "https://syncstack.app"
 
 
 @dataclass(slots=True)

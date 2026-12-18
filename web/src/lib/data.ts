@@ -80,8 +80,8 @@ export interface PackageHealth {
 }
 
 export const SITE_NAME = 'SyncStack';
-export const SITE_URL = 'https://syncstack.dev';
-export const CONTACT_EMAIL = 'contact@syncstack.dev';
+export const SITE_URL = 'https://syncstack.app';
+export const CONTACT_EMAIL = 'contact@syncstack.app';
 
 export function getIntegrations(): Integration[] {
   return integrationsData as Integration[];

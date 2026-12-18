@@ -46,7 +46,7 @@ jobs:
 
       - name: Export static JSON, search-index.json, and llms.txt
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://syncstack.dev' }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://syncstack.app' }}
         run: python pipeline/export_json.py
 
       - name: Commit and push updated data if changed

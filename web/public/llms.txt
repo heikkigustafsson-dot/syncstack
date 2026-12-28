@@ -3,19 +3,19 @@
 > Technical directory of verified workflow automation integrations, community nodes, setup guides, and platform comparisons (n8n, Make, Zapier).
 
 Canonical URL: https://syncstack.app
-Published Integrations: 12
+Published Integrations: 21
 
 ## Categories
 
-- [AI & Agents](https://syncstack.app/category/ai-agents): LLMs, autonomous agents, vector databases, speech, and generative AI integrations. (3 published)
-- [CRM & Sales](https://syncstack.app/category/crm-sales): Customer relationship management, lead enrichment, outreach, and sales pipeline tools. (0 published)
-- [Messaging & Chat](https://syncstack.app/category/messaging-chat): Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations. (1 published)
+- [AI & Agents](https://syncstack.app/category/ai-agents): LLMs, autonomous agents, vector databases, speech, and generative AI integrations. (4 published)
+- [CRM & Sales](https://syncstack.app/category/crm-sales): Customer relationship management, lead enrichment, outreach, and sales pipeline tools. (1 published)
+- [Messaging & Chat](https://syncstack.app/category/messaging-chat): Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations. (4 published)
 - [Marketing & Social](https://syncstack.app/category/marketing-social): Email marketing, social media publishing, analytics, SEO, and campaign automation. (2 published)
 - [E-commerce & Payments](https://syncstack.app/category/ecommerce-payments): Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment. (0 published)
-- [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (4 published)
+- [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (6 published)
 - [Data & Scraping](https://syncstack.app/category/data-scraping): Web scraping, browser automation, ETL, data extraction, and search APIs. (1 published)
-- [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (1 published)
-- [Finance & Accounting](https://syncstack.app/category/finance-accounting): Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations. (0 published)
+- [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (2 published)
+- [Finance & Accounting](https://syncstack.app/category/finance-accounting): Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations. (1 published)
 - [Utilities & Webhooks](https://syncstack.app/category/utilities-webhooks): Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers. (0 published)
 
 ## Published Integrations
@@ -25,12 +25,21 @@ Published Integrations: 12
 - [Zupost (n8n)](https://syncstack.app/integrations/n8n/zupost) — `n8n-nodes-zupost` | Marketing & Social | beginner | Connect Zupost to n8n. Send transactional emails, manage campaigns, contacts, topics, automations, and webhooks with official API v2 nodes.
 - [Powerbi (n8n)](https://syncstack.app/integrations/n8n/powerbi) — `n8n-nodes-powerbi` | Productivity & Docs | advanced | Integrate Microsoft Power BI into n8n workflows. Manage workspaces, refresh datasets, execute DAX queries, and export reports securely with OAuth2.
 - [Vercel AI Sdk Universal Temp (n8n)](https://syncstack.app/integrations/n8n/vercel-ai-sdk-universal-temp) — `n8n-nodes-vercel-ai-sdk-universal-temp` | AI & Agents | intermediate | Connect Google Gemini, OpenAI, DeepSeek, Groq, and OpenRouter in n8n using the Vercel AI SDK. Build advanced AI workflows, RAG, and audio processing.
+- [Ovh (n8n)](https://syncstack.app/integrations/n8n/ovh) — `n8n-nodes-ovh` | DevOps & Cloud | intermediate | Automate OVHcloud infrastructure, DNS, Kubernetes, AI jobs, and billing in n8n with comprehensive community nodes by Ascenzia.
 - [Gemini Search (n8n)](https://syncstack.app/integrations/n8n/gemini-search) — `n8n-nodes-gemini-search` | AI & Agents | beginner | Connect Google Gemini AI models to n8n for intelligent web searches, URL context analysis, content generation, and AI agent tools.
+- [Easyhook (n8n)](https://syncstack.app/integrations/n8n/easyhook) — `n8n-nodes-easyhook` | Messaging & Chat | intermediate | Automate WhatsApp, Telegram, Instagram, Email, and more in n8n using the Easyhook multichannel messaging API nodes and trigger.
+- [Aimfox (n8n)](https://syncstack.app/integrations/n8n/aimfox) — `n8n-nodes-aimfox` | CRM & Sales | intermediate | Connect Aimfox to n8n to automate LinkedIn outreach, lead generation, campaigns, and messaging workflows with comprehensive community nodes.
 - [Bedrive (n8n)](https://syncstack.app/integrations/n8n/bedrive) — `n8n-nodes-bedrive` | Productivity & Docs | beginner | Integrate Bedrive cloud storage with n8n. Automate file uploads, downloads, folder management, and file listing securely in your workflows.
+- [Academyfive Api Beta (n8n)](https://syncstack.app/integrations/n8n/academyfive-api-beta) — `n8n-nodes-academyfive-api-beta` | Productivity & Docs | intermediate | Integrate AcademyFIVE campus management with n8n. Connect webservices, automate data flows, and streamline education workflows easily.
+- [Plug Database (n8n)](https://syncstack.app/integrations/n8n/plug-database) — `n8n-nodes-plug-database` | Productivity & Docs | advanced | Connect your self-hosted n8n workflows to Plug agents for SQL execution, remote actions, document tools, and real-time socket events.
 - [Deepseek (n8n)](https://syncstack.app/integrations/n8n/deepseek) — `n8n-nodes-deepseek` | AI & Agents | beginner | Integrate DeepSeek AI large language models into your n8n workflows. Automate text generation, chat prompts, and intelligent data processing securely.
 - [Crowdin (n8n)](https://syncstack.app/integrations/n8n/crowdin) — `@crowdin/n8n-nodes-crowdin` | Productivity & Docs | intermediate | Connect Crowdin and Crowdin Enterprise to n8n. Automate localization workflows, translation tasks, file synchronization, and AI translations.
 - [Bufferapp Buffer (n8n)](https://syncstack.app/integrations/n8n/bufferapp-buffer) — `@bufferapp/n8n-nodes-buffer` | Marketing & Social | beginner | Connect Buffer to n8n. Create ideas, schedule social media posts, attach media, and manage campaigns across X, Instagram, LinkedIn, and more.
 - [Instagram Token (n8n)](https://syncstack.app/integrations/n8n/instagram-token) — `n8n-nodes-instagram-token` | Messaging & Chat | intermediate | Automate Instagram messaging, comments, and posts in n8n with advanced access token management, auto-refresh, and interactive templates.
+- [Aistudio Updated (n8n)](https://syncstack.app/integrations/n8n/aistudio-updated) — `n8n-nodes-aistudio-updated` | AI & Agents | intermediate | Integrate Google Gemini, Anthropic Claude, and OpenAI GPT models into your n8n workflows with community AI Studio nodes for text and image analysis.
+- [Asaasbr Asaas (n8n)](https://syncstack.app/integrations/n8n/asaasbr-asaas) — `@asaasbr/n8n-nodes-asaas` | Finance & Accounting | beginner | Connect Asaas to n8n to automate billing, PIX payments, customer management, subscriptions, and financial reporting with official community nodes.
+- [Respond IO (n8n)](https://syncstack.app/integrations/n8n/respond-io) — `@respond-io/n8n-nodes-respond-io` | Messaging & Chat | intermediate | Automate customer conversations across WhatsApp, Facebook Messenger, and more with the official Respond.io community node for n8n.
+- [Woztell Sanuker (n8n)](https://syncstack.app/integrations/n8n/woztell-sanuker) — `@woztell-sanuker/n8n-nodes-woztell-sanuker` | Messaging & Chat | intermediate | Connect WOZTELL with n8n to automate WhatsApp, Facebook Messenger, Instagram, and WebChat messaging, customer support, and GenAI workflows.
 - [Sqlite3 (n8n)](https://syncstack.app/integrations/n8n/sqlite3) — `n8n-nodes-sqlite3` | Productivity & Docs | intermediate | Connect SQLite3 databases in n8n workflows. Select, insert, update, delete, run raw SQL, and use SQLite as an AI agent tool securely.
 
 ## Policies & Discovery

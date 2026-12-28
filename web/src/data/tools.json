@@ -1,5 +1,31 @@
 [
   {
+    "slug": "instagram",
+    "name": "Instagram",
+    "description": null,
+    "website_url": null,
+    "integration_count": 5,
+    "integration_slugs": [
+      "easyhook",
+      "bufferapp-buffer",
+      "instagram-token",
+      "respond-io",
+      "woztell-sanuker"
+    ]
+  },
+  {
+    "slug": "whatsapp",
+    "name": "WhatsApp",
+    "description": null,
+    "website_url": null,
+    "integration_count": 3,
+    "integration_slugs": [
+      "easyhook",
+      "respond-io",
+      "woztell-sanuker"
+    ]
+  },
+  {
     "slug": "deepseek",
     "name": "DeepSeek",
     "description": null,
@@ -11,14 +37,25 @@
     ]
   },
   {
-    "slug": "instagram",
-    "name": "Instagram",
+    "slug": "facebook-messenger",
+    "name": "Facebook Messenger",
     "description": null,
     "website_url": null,
     "integration_count": 2,
     "integration_slugs": [
-      "bufferapp-buffer",
-      "instagram-token"
+      "respond-io",
+      "woztell-sanuker"
+    ]
+  },
+  {
+    "slug": "google-gemini",
+    "name": "Google Gemini",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp",
+      "aistudio-updated"
     ]
   },
   {
@@ -33,6 +70,28 @@
     ]
   },
   {
+    "slug": "linkedin",
+    "name": "LinkedIn",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "aimfox",
+      "bufferapp-buffer"
+    ]
+  },
+  {
+    "slug": "openai",
+    "name": "OpenAI",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp",
+      "aistudio-updated"
+    ]
+  },
+  {
     "slug": "slack",
     "name": "Slack",
     "description": null,
@@ -44,6 +103,36 @@
     ]
   },
   {
+    "slug": "academyfive",
+    "name": "AcademyFIVE",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "academyfive-api-beta"
+    ]
+  },
+  {
+    "slug": "aimfox",
+    "name": "Aimfox",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "aimfox"
+    ]
+  },
+  {
+    "slug": "anthropic-claude",
+    "name": "Anthropic Claude",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "aistudio-updated"
+    ]
+  },
+  {
     "slug": "apify",
     "name": "Apify",
     "description": null,
@@ -51,6 +140,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "apify"
+    ]
+  },
+  {
+    "slug": "asaas",
+    "name": "Asaas",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "asaasbr-asaas"
     ]
   },
   {
@@ -94,6 +193,16 @@
     ]
   },
   {
+    "slug": "easyhook",
+    "name": "Easyhook",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "easyhook"
+    ]
+  },
+  {
     "slug": "facebook",
     "name": "Facebook",
     "description": null,
@@ -114,6 +223,16 @@
     ]
   },
   {
+    "slug": "gmail",
+    "name": "Gmail",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "easyhook"
+    ]
+  },
+  {
     "slug": "google-ai-studio",
     "name": "Google AI Studio",
     "description": null,
@@ -121,16 +240,6 @@
     "integration_count": 1,
     "integration_slugs": [
       "gemini-search"
-    ]
-  },
-  {
-    "slug": "google-gemini",
-    "name": "Google Gemini",
-    "description": null,
-    "website_url": null,
-    "integration_count": 1,
-    "integration_slugs": [
-      "vercel-ai-sdk-universal-temp"
     ]
   },
   {
@@ -154,6 +263,16 @@
     ]
   },
   {
+    "slug": "imap",
+    "name": "IMAP",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "easyhook"
+    ]
+  },
+  {
     "slug": "jira",
     "name": "JIRA",
     "description": null,
@@ -164,13 +283,23 @@
     ]
   },
   {
-    "slug": "linkedin",
-    "name": "LinkedIn",
+    "slug": "mercado-libre",
+    "name": "Mercado Libre",
     "description": null,
     "website_url": null,
     "integration_count": 1,
     "integration_slugs": [
-      "bufferapp-buffer"
+      "easyhook"
+    ]
+  },
+  {
+    "slug": "messenger",
+    "name": "Messenger",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "easyhook"
     ]
   },
   {
@@ -214,8 +343,8 @@
     ]
   },
   {
-    "slug": "openai",
-    "name": "OpenAI",
+    "slug": "openrouter",
+    "name": "OpenRouter",
     "description": null,
     "website_url": null,
     "integration_count": 1,
@@ -224,13 +353,53 @@
     ]
   },
   {
-    "slug": "openrouter",
-    "name": "OpenRouter",
+    "slug": "outlook",
+    "name": "Outlook",
     "description": null,
     "website_url": null,
     "integration_count": 1,
     "integration_slugs": [
-      "vercel-ai-sdk-universal-temp"
+      "easyhook"
+    ]
+  },
+  {
+    "slug": "ovhcloud",
+    "name": "OVHcloud",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "ovh"
+    ]
+  },
+  {
+    "slug": "plug",
+    "name": "Plug",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "plug-database"
+    ]
+  },
+  {
+    "slug": "plura-ai",
+    "name": "Plura.ai",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "plug-database"
+    ]
+  },
+  {
+    "slug": "postgresql",
+    "name": "PostgreSQL",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "plug-database"
     ]
   },
   {
@@ -244,6 +413,56 @@
     ]
   },
   {
+    "slug": "respond-io",
+    "name": "Respond.io",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "respond-io"
+    ]
+  },
+  {
+    "slug": "sales-navigator",
+    "name": "Sales Navigator",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "aimfox"
+    ]
+  },
+  {
+    "slug": "sanuker",
+    "name": "Sanuker",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "woztell-sanuker"
+    ]
+  },
+  {
+    "slug": "smtp",
+    "name": "SMTP",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "easyhook"
+    ]
+  },
+  {
+    "slug": "sql-server",
+    "name": "SQL Server",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "plug-database"
+    ]
+  },
+  {
     "slug": "sqlite3",
     "name": "SQLite3",
     "description": null,
@@ -251,6 +470,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "sqlite3"
+    ]
+  },
+  {
+    "slug": "telegram",
+    "name": "Telegram",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "easyhook"
     ]
   },
   {
@@ -264,6 +493,16 @@
     ]
   },
   {
+    "slug": "tiktok-business-messaging",
+    "name": "TikTok Business Messaging",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "easyhook"
+    ]
+  },
+  {
     "slug": "vercel-ai-sdk",
     "name": "Vercel AI SDK",
     "description": null,
@@ -271,6 +510,36 @@
     "integration_count": 1,
     "integration_slugs": [
       "vercel-ai-sdk-universal-temp"
+    ]
+  },
+  {
+    "slug": "vmware",
+    "name": "VMware",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "ovh"
+    ]
+  },
+  {
+    "slug": "webchat",
+    "name": "WebChat",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "woztell-sanuker"
+    ]
+  },
+  {
+    "slug": "woztell",
+    "name": "WOZTELL",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "woztell-sanuker"
     ]
   },
   {

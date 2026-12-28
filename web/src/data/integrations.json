@@ -356,6 +356,84 @@
     "enriched_at": "2026-12-18 09:39:20"
   },
   {
+    "id": 34,
+    "source_id": "npm:n8n-nodes-ovh",
+    "slug": "ovh",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-ovh",
+    "name": "Ovh",
+    "version": "0.18.0",
+    "description": "Comprehensive n8n nodes for OVH API integration - Developed by Ascenzia, experts in AI agent creation",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-ovh",
+    "repo_url": "https://github.com/lfinmauritius/n8n-nodes-ovh",
+    "homepage_url": "https://ascenzia.fr",
+    "author": "Ascenzia",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "ovh",
+      "domain",
+      "dns",
+      "cloud",
+      "automation",
+      "ascenzia",
+      "ai-agent",
+      "artificial-intelligence",
+      "workflow-automation",
+      "api-integration",
+      "kubernetes",
+      "storage",
+      "compute",
+      "database",
+      "networking"
+    ],
+    "weekly_downloads": 1373,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n-nodes-ovh: OVHcloud API Integration for n8n",
+    "meta_description": "Automate OVHcloud infrastructure, DNS, Kubernetes, AI jobs, and billing in n8n with comprehensive community nodes by Ascenzia.",
+    "category_slug": "devops-cloud",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-ovh package provides comprehensive community integration with OVHcloud services, featuring 13 active nodes and over 450 operations. Developed by Ascenzia, it enables workflow automation for cloud infrastructure, Kubernetes clusters, DNS management, AI jobs, billing, and server provisioning.",
+    "prerequisites": [
+      "An active n8n instance (self-hosted or cloud)",
+      "An OVHcloud account with API credentials (Application Key, Application Secret, and Consumer Key)"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n instance.",
+      "Click Install and enter package name: n8n-nodes-ovh.",
+      "Visit the OVH API Console to generate your Application Key, Application Secret, and Consumer Key with required permissions.",
+      "Create a new OVH API credential in n8n, input your keys, and select your region endpoint.",
+      "Add any of the 13 OVH nodes to your n8n workflows and configure desired resources and operations."
+    ],
+    "use_cases": [
+      "Automatically provision or manage dedicated servers and public cloud instances based on infrastructure triggers.",
+      "Manage DNS records, check domain availability, and orchestrate domain lifecycles dynamically.",
+      "Deploy AI applications and manage machine learning training jobs within OVH cloud infrastructure.",
+      "Download invoice PDFs automatically and archive them to Google Drive or send them via email.",
+      "Automate Kubernetes cluster node pool scaling and monitor managed database clusters."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting for enhanced security, supports complex custom data transformation logic, and offers these specialized open-source community nodes with multi-region OVH API support and AI tool usability.",
+      "make": "Make provides visual scenario building but may lack specialized, deep native modules for the full suite of OVHcloud infrastructure, Kubernetes, and AI services compared to this comprehensive n8n package.",
+      "zapier": "Zapier offers simple triggers and actions for mainstream SaaS tools, but lacks the granular technical capabilities, cost-effective self-hosting, and extensive infrastructure control needed for cloud operations on OVH."
+    },
+    "tools": [
+      {
+        "slug": "ovhcloud",
+        "name": "OVHcloud"
+      },
+      {
+        "slug": "vmware",
+        "name": "VMware"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:10",
+    "enriched_at": "2026-12-28 08:48:10"
+  },
+  {
     "id": 22,
     "source_id": "npm:n8n-nodes-gemini-search",
     "slug": "gemini-search",
@@ -431,6 +509,178 @@
     "enriched_at": "2026-12-18 09:39:23"
   },
   {
+    "id": 29,
+    "source_id": "npm:n8n-nodes-easyhook",
+    "slug": "easyhook",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-easyhook",
+    "name": "Easyhook",
+    "version": "0.2.45",
+    "description": "n8n nodes for the Easyhook multichannel messaging API.",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-easyhook",
+    "repo_url": "https://github.com/BenjaminRM10/n8n-nodes-easyhook",
+    "homepage_url": "https://easyhook.dev",
+    "author": "Easyhook",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "easyhook",
+      "whatsapp",
+      "mercadolibre",
+      "tiktok",
+      "messaging",
+      "automation"
+    ],
+    "weekly_downloads": 1044,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Easyhook n8n Integration | Multichannel Messaging API",
+    "meta_description": "Automate WhatsApp, Telegram, Instagram, Email, and more in n8n using the Easyhook multichannel messaging API nodes and trigger.",
+    "category_slug": "messaging-chat",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-easyhook package provides community nodes and triggers for the Easyhook multichannel messaging API. It enables developers and automation builders to send text, media, templates, flows, and emails across WhatsApp, Messenger, Instagram, Telegram, TikTok, and Mercado Libre, as well as receive real-time webhook events.",
+    "prerequisites": [
+      "An active Easyhook account and API key (starting with `eh_live_`)",
+      "Connected messaging channels or email accounts configured in Easyhook",
+      "An n8n instance (self-hosted or cloud)"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings > Community Nodes.",
+      "Search for and install `n8n-nodes-easyhook` or install it manually in your self-hosted custom nodes folder.",
+      "Create a new Easyhook API credential in n8n using your live API key (`eh_live_...`).",
+      "Add the Easyhook Trigger node or action nodes to your workflow and select your credential."
+    ],
+    "use_cases": [
+      "Receive and route incoming customer chat messages from WhatsApp, Instagram, and Telegram into n8n workflows.",
+      "Send automated order updates, interactive buttons, quick replies, and PDF invoices via WhatsApp.",
+      "Manage multichannel customer support inquiries across Gmail, Outlook, and instant messaging apps in a unified workflow.",
+      "Automate post-sale messaging and answer product questions on Mercado Libre.",
+      "Record and verify customer opt-in/opt-out consent data linked to CRM forms or web apps."
+    ],
+    "platform_comparison": {
+      "n8n": "Provides deep control over multi-channel messaging payloads, webhook triggers with automatic HMAC verification, self-hosting privacy, and custom JavaScript transformations.",
+      "make": "Make offers standard pre-built modules for major social channels, but managing unified multi-channel messaging APIs and custom webhooks can require more complex scenario setups.",
+      "zapier": "Zapier offers quick setup for standard triggers and actions, but lacks the flexibility of self-hosting, advanced workflow looping, and granular custom payload mapping found in n8n."
+    },
+    "tools": [
+      {
+        "slug": "easyhook",
+        "name": "Easyhook"
+      },
+      {
+        "slug": "gmail",
+        "name": "Gmail"
+      },
+      {
+        "slug": "imap",
+        "name": "IMAP"
+      },
+      {
+        "slug": "instagram",
+        "name": "Instagram"
+      },
+      {
+        "slug": "mercado-libre",
+        "name": "Mercado Libre"
+      },
+      {
+        "slug": "messenger",
+        "name": "Messenger"
+      },
+      {
+        "slug": "outlook",
+        "name": "Outlook"
+      },
+      {
+        "slug": "smtp",
+        "name": "SMTP"
+      },
+      {
+        "slug": "telegram",
+        "name": "Telegram"
+      },
+      {
+        "slug": "tiktok-business-messaging",
+        "name": "TikTok Business Messaging"
+      },
+      {
+        "slug": "whatsapp",
+        "name": "WhatsApp"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:05",
+    "enriched_at": "2026-12-28 08:48:13"
+  },
+  {
+    "id": 23,
+    "source_id": "npm:n8n-nodes-aimfox",
+    "slug": "aimfox",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-aimfox",
+    "name": "Aimfox",
+    "version": "1.1.3",
+    "description": "n8n nodes for Aimfox",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-aimfox",
+    "repo_url": "https://github.com/mihailozepina/n8n-nodes-aimfox",
+    "homepage_url": "https://aimfox.com/",
+    "author": "Mihailo Zepina",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 784,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Aimfox n8n Integration | Automate LinkedIn Outreach",
+    "meta_description": "Connect Aimfox to n8n to automate LinkedIn outreach, lead generation, campaigns, and messaging workflows with comprehensive community nodes.",
+    "category_slug": "crm-sales",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The Aimfox n8n community node provides complete access to Aimfox API v4 capabilities, allowing automation builders to manage LinkedIn accounts, build and run outreach campaigns, handle messaging conversations, track lead lists, and configure real-time webhooks directly within n8n workflows.",
+    "prerequisites": [
+      "An active Aimfox account with an API key",
+      "A self-hosted or cloud-hosted n8n instance (version 0.198.0 or newer)",
+      "Connected LinkedIn accounts within your Aimfox workspace"
+    ],
+    "setup_steps": [
+      "Log in to your Aimfox dashboard and generate an API key.",
+      "Open your n8n instance, navigate to Settings > Credentials, and click Create New Credential.",
+      "Search for 'Aimfox API', select it, and paste your API key using Bearer token authentication.",
+      "Add the Aimfox node to your workflow, select your workspace, and choose your desired resource and operation."
+    ],
+    "use_cases": [
+      "Trigger actions in other CRM platforms when a new LinkedIn reply or connection acceptance is received via Aimfox webhooks.",
+      "Automatically add targeted LinkedIn leads to Aimfox campaigns based on form submissions or external database entries.",
+      "Manage account limits, pause campaigns, and check interaction metrics automatically on a schedule.",
+      "Send custom voice notes, messages, or files to active leads within conversations."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers powerful self-hosting capabilities, robust custom node extensibility, and cost-effective execution pricing, making it ideal for managing complex LinkedIn outreach funnels without strict task limits.",
+      "make": "Make provides a visual scenario builder for Aimfox tasks, but is limited by rigid operation quotas and tiered pricing models on higher-volume outreach automation.",
+      "zapier": "Zapier provides simple triggers and actions for Aimfox but lacks the granular flow control, data transformation depth, and economical scaling offered by n8n."
+    },
+    "tools": [
+      {
+        "slug": "aimfox",
+        "name": "Aimfox"
+      },
+      {
+        "slug": "linkedin",
+        "name": "LinkedIn"
+      },
+      {
+        "slug": "sales-navigator",
+        "name": "Sales Navigator"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:59",
+    "enriched_at": "2026-12-28 08:48:15"
+  },
+  {
     "id": 14,
     "source_id": "npm:n8n-nodes-bedrive",
     "slug": "bedrive",
@@ -491,6 +741,142 @@
     "model_name": "gemini-3.5-flash-lite",
     "fetched_at": "2026-12-18 06:35:50",
     "enriched_at": "2026-12-18 09:39:27"
+  },
+  {
+    "id": 46,
+    "source_id": "npm:n8n-nodes-academyfive-api-beta",
+    "slug": "academyfive-api-beta",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-academyfive-api-beta",
+    "name": "Academyfive Api Beta",
+    "version": "18.17.4",
+    "description": "n8n nodes for academyFIVE API integration",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-academyfive-api-beta",
+    "repo_url": "https://github.com/Simovative/n8n-a5-integration",
+    "homepage_url": "https://www.simovative.com/",
+    "author": "Simovative GmbH",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 749,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n AcademyFIVE Integration: Connect WebServices",
+    "meta_description": "Integrate AcademyFIVE campus management with n8n. Connect webservices, automate data flows, and streamline education workflows easily.",
+    "category_slug": "productivity-docs",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-academyfive-api-beta package provides custom nodes enabling n8n workflows to interact directly with AcademyFIVE campus management webservices. It is designed for educational institutions and administrators looking to automate data synchronization and administrative tasks within AcademyFIVE.",
+    "prerequisites": [
+      "An active AcademyFIVE instance and account",
+      "AcademyFIVE API username and password",
+      "Base URL of your AcademyFIVE instance",
+      "An existing n8n self-hosted or cloud instance"
+    ],
+    "setup_steps": [
+      "Install the package via the n8n community nodes panel or add it to your self-hosted n8n installation.",
+      "Navigate to n8n Credentials and create a new AcademyFIVE credential.",
+      "Enter your AcademyFIVE instance URL, API username, and password.",
+      "Add the AcademyFIVE node to your workflow and choose the desired webservice operation."
+    ],
+    "use_cases": [
+      "Synchronize student enrollment data between AcademyFIVE and third-party CRM systems.",
+      "Automate notifications and communications based on student status updates in AcademyFIVE.",
+      "Streamline administrative data entry by connecting external application forms directly to your AcademyFIVE instance."
+    ],
+    "platform_comparison": {
+      "n8n": "Offers self-hosted flexibility and cost-effective execution for handling sensitive student data directly from your own infrastructure.",
+      "make": "Provides visual workflow building for AcademyFIVE webservices if custom API endpoints are mapped through generic HTTP modules, lacking native dedicated nodes.",
+      "zapier": "Relies heavily on standard webhook or generic HTTP requests to interact with AcademyFIVE due to a lack of dedicated native triggers or actions."
+    },
+    "tools": [
+      {
+        "slug": "academyfive",
+        "name": "AcademyFIVE"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-19 04:28:20",
+    "enriched_at": "2026-12-28 08:48:17"
+  },
+  {
+    "id": 55,
+    "source_id": "npm:n8n-nodes-plug-database",
+    "slug": "plug-database",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-plug-database",
+    "name": "Plug Database",
+    "version": "3.10.0",
+    "description": "Plug Database n8n nodes with REST and consumer socket support",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-plug-database",
+    "repo_url": "https://github.com/cesar-carlos/plug_node",
+    "homepage_url": "https://github.com/cesar-carlos/plug_node/tree/main/packages/n8n-nodes-plug-database#readme",
+    "author": "cesar-carlos",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "plug",
+      "database",
+      "rest",
+      "socket.io",
+      "relay",
+      "consumer-socket"
+    ],
+    "weekly_downloads": 728,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Plug Database n8n Integration | Connect SQL & Plug Agents",
+    "meta_description": "Connect your self-hosted n8n workflows to Plug agents for SQL execution, remote actions, document tools, and real-time socket events.",
+    "category_slug": "productivity-docs",
+    "difficulty": "advanced",
+    "estimated_time_minutes": 45,
+    "summary": "The n8n-nodes-plug-database package integrates n8n with Plug agents and database infrastructure, providing robust tools for SQL execution, remote actions, document generation, image processing, security utilities, and real-time socket event handling. It is designed for advanced automation builders requiring secure access management and agent orchestration.",
+    "prerequisites": [
+      "A self-hosted n8n instance",
+      "Plug Database Account API credentials (user email and password)",
+      "Configured Plug agents with valid Agent IDs and Client Tokens",
+      "Access to the Plug Hub API endpoint"
+    ],
+    "setup_steps": [
+      "Install the n8n-nodes-plug-database package using the community node installer or via npm in your n8n community nodes directory.",
+      "Restart your self-hosted n8n instance.",
+      "Create a new 'Plug Database Account API' credential in n8n using your user email and password.",
+      "Configure individual nodes by selecting resources (such as SQL, Agent Action I/O, or Tools) and assigning the required Agent IDs and tokens."
+    ],
+    "use_cases": [
+      "Executing parameterized SQL queries and batch updates safely against remote databases via Plug agents.",
+      "Triggering workflows automatically on custom socket events or incoming Plura.ai webhooks.",
+      "Performing document and media transformations such as HTML-to-PDF conversion, image resizing, and barcode generation inside n8n.",
+      "Managing remote agent access, approvals, and secure execution logging."
+    ],
+    "platform_comparison": {
+      "n8n": "Offers deep self-hosting capabilities, local community node installations, advanced JSON-RPC mode, custom socket connections, and strict granular access controls via Plug agents.",
+      "make": "Provides cloud-hosted scenario building with visual flow charts, though custom socket servers and complex local database relay setups typically require external webhooks or intermediate servers.",
+      "zapier": "Focuses on simple linear app integrations and ease of use, but lacks the flexibility needed for direct socket listeners, raw SQL batch operations, and self-hosted agent command orchestration."
+    },
+    "tools": [
+      {
+        "slug": "plug",
+        "name": "Plug"
+      },
+      {
+        "slug": "plura-ai",
+        "name": "Plura.ai"
+      },
+      {
+        "slug": "postgresql",
+        "name": "PostgreSQL"
+      },
+      {
+        "slug": "sql-server",
+        "name": "SQL Server"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-28 04:54:45",
+    "enriched_at": "2026-12-28 08:48:20"
   },
   {
     "id": 4,
@@ -809,6 +1195,311 @@
     "model_name": "gemini-3.5-flash-lite",
     "fetched_at": "2026-12-18 06:35:51",
     "enriched_at": "2026-12-18 09:39:42"
+  },
+  {
+    "id": 36,
+    "source_id": "npm:n8n-nodes-aistudio-updated",
+    "slug": "aistudio-updated",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-aistudio-updated",
+    "name": "Aistudio Updated",
+    "version": "1.5.4",
+    "description": "N8N nodes for AI APIs including Gemini, Claude, GPT, and more",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-aistudio-updated",
+    "repo_url": null,
+    "homepage_url": null,
+    "author": "henkey",
+    "license": "MIT",
+    "keywords": [
+      "n8n",
+      "n8n-community-node-package",
+      "gemini",
+      "claude",
+      "gpt",
+      "llm",
+      "ai"
+    ],
+    "weekly_downloads": 520,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n AI Studio Integration: Gemini, Claude & GPT Nodes",
+    "meta_description": "Integrate Google Gemini, Anthropic Claude, and OpenAI GPT models into your n8n workflows with community AI Studio nodes for text and image analysis.",
+    "category_slug": "ai-agents",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-aistudio-updated package provides dedicated community nodes for connecting n8n directly with leading AI APIs including Google Gemini, Anthropic Claude, and OpenAI GPT. It enables workflows featuring text generation, chat assistants, image analysis, and vector embeddings. Ideal for developers and automation builders seeking multi-LLM orchestration within n8n.",
+    "prerequisites": [
+      "A self-hosted or cloud-hosted n8n installation",
+      "A Gemini API key from Google AI Studio",
+      "An Anthropic API key",
+      "An OpenAI API key"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n interface",
+      "Select Install and enter the package name: n8n-nodes-aistudio-updated",
+      "Click Install to add the nodes to your environment",
+      "Configure your respective API keys (Google, Anthropic, or OpenAI) under n8n Credentials",
+      "Add the Gemini, Claude, or OpenAI Studio nodes to your workflow and begin building"
+    ],
+    "use_cases": [
+      "Generate automated blog post outlines and content drafts using Google Gemini",
+      "Deploy a customer service chat assistant powered by Anthropic Claude",
+      "Process and extract structured information from uploaded images using OpenAI Vision",
+      "Create text embeddings for vector storage and semantic search pipelines"
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers advanced self-hosting capabilities, robust custom node extensibility, and lower execution costs at scale when orchestrating multiple LLM providers.",
+      "make": "Make provides visual scenario building for AI APIs but can become expensive quickly based on high operation counts and data throughput.",
+      "zapier": "Zapier offers quick plug-and-play integrations with major AI models, but lacks the deep data transformation flexibility and cost-effective scaling of n8n."
+    },
+    "tools": [
+      {
+        "slug": "anthropic-claude",
+        "name": "Anthropic Claude"
+      },
+      {
+        "slug": "google-gemini",
+        "name": "Google Gemini"
+      },
+      {
+        "slug": "openai",
+        "name": "OpenAI"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:13",
+    "enriched_at": "2026-12-28 08:48:23"
+  },
+  {
+    "id": 20,
+    "source_id": "npm:@asaasbr/n8n-nodes-asaas",
+    "slug": "asaasbr-asaas",
+    "platform": "n8n",
+    "package_name": "@asaasbr/n8n-nodes-asaas",
+    "name": "Asaasbr Asaas",
+    "version": "1.1.6",
+    "description": "n8n nodes for integrating with the Asaas API",
+    "npm_url": "https://www.npmjs.com/package/@asaasbr/n8n-nodes-asaas",
+    "repo_url": "https://github.com/asaasdev/n8n-plugin-asaas",
+    "homepage_url": "https://github.com/asaasdev/n8n-plugin-asaas",
+    "author": "Asaas",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 478,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Asaas Integration for n8n | Automate Payments & Billing",
+    "meta_description": "Connect Asaas to n8n to automate billing, PIX payments, customer management, subscriptions, and financial reporting with official community nodes.",
+    "category_slug": "finance-accounting",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The official Asaas node package for n8n allows seamless integration with the Asaas API. Automate your financial workflows, including customer creation, PIX and boleto payment generation, subscription management, and transaction reporting.",
+    "prerequisites": [
+      "An active Asaas account (production or sandbox)",
+      "An Asaas API key obtained from your dashboard",
+      "Self-hosted or cloud n8n version >= 1.0.0"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings -> Community Nodes.",
+      "Click on Install a community node.",
+      "Enter the package name: @asaasbr/n8n-nodes-asaas and click Install.",
+      "Go to Credentials -> Add Credential and search for Asaas API.",
+      "Provide your Asaas API Key and select your environment (Sandbox or Production), then save."
+    ],
+    "use_cases": [
+      "Automatically generate and issue PIX or boleto charges when a new order is placed.",
+      "Sync and manage customer profiles between Asaas and your CRM or e-commerce platform.",
+      "Automate recurring billing and installment plans using Asaas subscriptions.",
+      "Fetch financial statements and billing statistics to compile automated reports."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides robust self-hosting capabilities, custom data transformations, and lower operational costs for handling high volumes of financial transactions and webhooks.",
+      "make": "Make offers a visual builder for Asaas workflows, but can become significantly more expensive based on operation counts for high-volume billing.",
+      "zapier": "Zapier provides easy setup for basic Asaas triggers, but lacks advanced conditional logic and granular API access compared to n8n."
+    },
+    "tools": [
+      {
+        "slug": "asaas",
+        "name": "Asaas"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:56",
+    "enriched_at": "2026-12-28 08:48:25"
+  },
+  {
+    "id": 27,
+    "source_id": "npm:@respond-io/n8n-nodes-respond-io",
+    "slug": "respond-io",
+    "platform": "n8n",
+    "package_name": "@respond-io/n8n-nodes-respond-io",
+    "name": "Respond IO",
+    "version": "1.15.0",
+    "description": "n8n nodes for Respond.io integration",
+    "npm_url": "https://www.npmjs.com/package/@respond-io/n8n-nodes-respond-io",
+    "repo_url": "https://github.com/respond-io/n8n-integration",
+    "homepage_url": "https://github.com/respond-io/n8n-integration#readme",
+    "author": "Muhammad Mahin Dar",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 477,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Respond.io Integration for n8n | Customer Messaging & CRM",
+    "meta_description": "Automate customer conversations across WhatsApp, Facebook Messenger, and more with the official Respond.io community node for n8n.",
+    "category_slug": "messaging-chat",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The Respond.io n8n integration provides powerful community nodes to manage customer conversations, contacts, custom fields, and real-time triggers across multiple channels like WhatsApp and Messenger. Ideal for customer support, sales, and conversational marketing automation workflows.",
+    "prerequisites": [
+      "A self-hosted or cloud n8n instance (v1.0.0 or higher)",
+      "A Respond.io account with workspace access",
+      "A Respond.io API Key generated from Settings -> Integrations -> N8N"
+    ],
+    "setup_steps": [
+      "Install the @respond-io/n8n-nodes-respond-io package via the n8n community nodes settings interface.",
+      "Log in to your Respond.io account, navigate to Settings, and select Integrations -> N8N to generate an API key.",
+      "In your n8n workflow, add a Respond.io node (Trigger or Action) and create a new Credential.",
+      "Paste your Respond.io API Key into the credentials modal and save.",
+      "Configure your selected operation, such as sending a message, creating a contact, or listening for incoming customer messages."
+    ],
+    "use_cases": [
+      "Automatically trigger workflows and send AI-powered responses when a new customer message arrives on WhatsApp or Instagram.",
+      "Create or update contacts and assign custom lifecycle stages in Respond.io whenever a lead submits an external form.",
+      "Assign incoming conversations to specific team members based on contact tags and routing rules.",
+      "Log closing notes and conversation sentiment scores automatically to a CRM or database when a chat closes."
+    ],
+    "platform_comparison": {
+      "n8n": "Provides deep customization, self-hosting capabilities, and flexible handling of complex multi-channel JSON payloads with no strict task caps.",
+      "make": "Offers pre-built Respond.io modules via Make, but requires subscription tier upgrades for high-volume customer conversation processing.",
+      "zapier": "Provides basic Respond.io triggers and actions, but multi-step branching and conditional customer routing can become costly quickly."
+    },
+    "tools": [
+      {
+        "slug": "facebook-messenger",
+        "name": "Facebook Messenger"
+      },
+      {
+        "slug": "instagram",
+        "name": "Instagram"
+      },
+      {
+        "slug": "respond-io",
+        "name": "Respond.io"
+      },
+      {
+        "slug": "whatsapp",
+        "name": "WhatsApp"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:03",
+    "enriched_at": "2026-12-28 08:48:28"
+  },
+  {
+    "id": 49,
+    "source_id": "npm:@woztell-sanuker/n8n-nodes-woztell-sanuker",
+    "slug": "woztell-sanuker",
+    "platform": "n8n",
+    "package_name": "@woztell-sanuker/n8n-nodes-woztell-sanuker",
+    "name": "Woztell Sanuker",
+    "version": "0.1.15",
+    "description": "n8n-nodes-woztell-sanuker",
+    "npm_url": "https://www.npmjs.com/package/@woztell-sanuker/n8n-nodes-woztell-sanuker",
+    "repo_url": "https://github.com/Woztell/n8n-nodes-woztell-sanuker",
+    "homepage_url": "https://woztell.com/?partner=SANUKER",
+    "author": "krisatwoztell",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "woztell",
+      "sanuker",
+      "whatsapp",
+      "facebook",
+      "messenger",
+      "instagram",
+      "webchat",
+      "chatbot",
+      "business_chat",
+      "conversation",
+      "facebook_ads",
+      "gen_ai",
+      "livechat",
+      "crm",
+      "e_commerce",
+      "customer_support",
+      "marketing",
+      "notification",
+      "promotion",
+      "agentic"
+    ],
+    "weekly_downloads": 440,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "WOZTELL WhatsApp & Messenger Integration for n8n",
+    "meta_description": "Connect WOZTELL with n8n to automate WhatsApp, Facebook Messenger, Instagram, and WebChat messaging, customer support, and GenAI workflows.",
+    "category_slug": "messaging-chat",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The WOZTELL n8n integration allows developers and businesses to connect the WOZTELL conversational platform directly to n8n workflows. It supports real-time inbound and outbound messaging triggers and actions across WhatsApp Business API, Facebook Messenger, Instagram, and WebChat, facilitating automated customer support, template messaging, and chatbot routing.",
+    "prerequisites": [
+      "A self-hosted or cloud-hosted n8n instance with admin access",
+      "A free WOZTELL platform account",
+      "A WhatsApp Business API account connected via WOZTELL",
+      "WOZTELL API Access Token with required permissions (channel:list, botapi:sendResponses, bot:redirectMemberToNode)"
+    ],
+    "setup_steps": [
+      "Sign in to your n8n instance with administrator privileges.",
+      "Navigate to Settings > Community Nodes and select Install.",
+      "Paste the package name: @woztell-sanuker/n8n-nodes-woztell-sanuker and click Install.",
+      "Log in to your WOZTELL platform account and generate an API Access Token with appropriate permissions under Settings.",
+      "In n8n, create a new WOZTELL credential and paste your access token.",
+      "Drag the WOZTELL Trigger or action nodes into your workflow to start building your messaging automation."
+    ],
+    "use_cases": [
+      "Automatically trigger n8n workflows when inbound messages are received on WhatsApp, Facebook Messenger, or Instagram via WOZTELL.",
+      "Send approved WhatsApp Business API template messages to prospects outside the 24-hour customer care window.",
+      "Route and redirect incoming customer conversations directly to WOZTELL chatbot trees for automated interactive responses.",
+      "Query and update member tags, user profiles, and conversation histories in batch via OpenAPI integration."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, robust custom node flexibility, and advanced data manipulation for complex omnichannel messaging workflows at a predictable cost.",
+      "make": "Make offers a visual workflow builder with a large app ecosystem, but can become costly at high execution volumes and lacks full self-hosting flexibility.",
+      "zapier": "Zapier is extremely beginner-friendly for basic linear messaging tasks, but its pricing model makes high-volume messaging automation cost-prohibitive compared to n8n."
+    },
+    "tools": [
+      {
+        "slug": "facebook-messenger",
+        "name": "Facebook Messenger"
+      },
+      {
+        "slug": "instagram",
+        "name": "Instagram"
+      },
+      {
+        "slug": "sanuker",
+        "name": "Sanuker"
+      },
+      {
+        "slug": "woztell",
+        "name": "WOZTELL"
+      },
+      {
+        "slug": "webchat",
+        "name": "WebChat"
+      },
+      {
+        "slug": "whatsapp",
+        "name": "WhatsApp"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-19 04:28:23",
+    "enriched_at": "2026-12-28 08:48:30"
   },
   {
     "id": 41,

@@ -20,16 +20,16 @@
     "name": "Messaging & Chat",
     "description": "Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations.",
     "icon": "message-square",
-    "integration_count": 4,
-    "total_weekly_downloads": 2541
+    "integration_count": 8,
+    "total_weekly_downloads": 4153
   },
   {
     "slug": "marketing-social",
     "name": "Marketing & Social",
     "description": "Email marketing, social media publishing, analytics, SEO, and campaign automation.",
     "icon": "megaphone",
-    "integration_count": 2,
-    "total_weekly_downloads": 3080
+    "integration_count": 3,
+    "total_weekly_downloads": 3453
   },
   {
     "slug": "ecommerce-payments",
@@ -44,16 +44,16 @@
     "name": "Productivity & Docs",
     "description": "Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases.",
     "icon": "file-text",
-    "integration_count": 6,
-    "total_weekly_downloads": 5299
+    "integration_count": 7,
+    "total_weekly_downloads": 5652
   },
   {
     "slug": "data-scraping",
     "name": "Data & Scraping",
     "description": "Web scraping, browser automation, ETL, data extraction, and search APIs.",
     "icon": "database",
-    "integration_count": 1,
-    "total_weekly_downloads": 19616
+    "integration_count": 3,
+    "total_weekly_downloads": 20377
   },
   {
     "slug": "devops-cloud",
@@ -76,7 +76,7 @@
     "name": "Utilities & Webhooks",
     "description": "Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers.",
     "icon": "wrench",
-    "integration_count": 0,
-    "total_weekly_downloads": 0
+    "integration_count": 1,
+    "total_weekly_downloads": 542
   }
 ]

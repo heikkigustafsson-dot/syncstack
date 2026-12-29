@@ -4,13 +4,14 @@
     "name": "Instagram",
     "description": null,
     "website_url": null,
-    "integration_count": 5,
+    "integration_count": 6,
     "integration_slugs": [
       "easyhook",
       "bufferapp-buffer",
       "instagram-token",
       "respond-io",
-      "woztell-sanuker"
+      "woztell-sanuker",
+      "instagram-integrations"
     ]
   },
   {
@@ -18,11 +19,35 @@
     "name": "WhatsApp",
     "description": null,
     "website_url": null,
-    "integration_count": 3,
+    "integration_count": 4,
     "integration_slugs": [
       "easyhook",
       "respond-io",
-      "woztell-sanuker"
+      "woztell-sanuker",
+      "fzap"
+    ]
+  },
+  {
+    "slug": "slack",
+    "name": "Slack",
+    "description": null,
+    "website_url": null,
+    "integration_count": 3,
+    "integration_slugs": [
+      "probo",
+      "crowdin",
+      "docuseal"
+    ]
+  },
+  {
+    "slug": "apify",
+    "name": "Apify",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "apify",
+      "apify-2"
     ]
   },
   {
@@ -34,6 +59,17 @@
     "integration_slugs": [
       "vercel-ai-sdk-universal-temp",
       "deepseek"
+    ]
+  },
+  {
+    "slug": "facebook",
+    "name": "Facebook",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "bufferapp-buffer",
+      "instagram-integrations"
     ]
   },
   {
@@ -92,14 +128,14 @@
     ]
   },
   {
-    "slug": "slack",
-    "name": "Slack",
+    "slug": "postgresql",
+    "name": "PostgreSQL",
     "description": null,
     "website_url": null,
     "integration_count": 2,
     "integration_slugs": [
-      "probo",
-      "crowdin"
+      "plug-database",
+      "zalo-user-v3"
     ]
   },
   {
@@ -133,16 +169,6 @@
     ]
   },
   {
-    "slug": "apify",
-    "name": "Apify",
-    "description": null,
-    "website_url": null,
-    "integration_count": 1,
-    "integration_slugs": [
-      "apify"
-    ]
-  },
-  {
     "slug": "asaas",
     "name": "Asaas",
     "description": null,
@@ -173,6 +199,26 @@
     ]
   },
   {
+    "slug": "chatwoot",
+    "name": "Chatwoot",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "fzap"
+    ]
+  },
+  {
+    "slug": "cortex",
+    "name": "Cortex",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "connectorx-cortex"
+    ]
+  },
+  {
     "slug": "crowdin",
     "name": "Crowdin",
     "description": null,
@@ -193,6 +239,16 @@
     ]
   },
   {
+    "slug": "docuseal",
+    "name": "DocuSeal",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "docuseal"
+    ]
+  },
+  {
     "slug": "easyhook",
     "name": "Easyhook",
     "description": null,
@@ -203,16 +259,6 @@
     ]
   },
   {
-    "slug": "facebook",
-    "name": "Facebook",
-    "description": null,
-    "website_url": null,
-    "integration_count": 1,
-    "integration_slugs": [
-      "bufferapp-buffer"
-    ]
-  },
-  {
     "slug": "facebook-graph-api",
     "name": "Facebook Graph API",
     "description": null,
@@ -220,6 +266,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "instagram-token"
+    ]
+  },
+  {
+    "slug": "fzap",
+    "name": "FZAP",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "fzap"
     ]
   },
   {
@@ -243,6 +299,16 @@
     ]
   },
   {
+    "slug": "google-drive",
+    "name": "Google Drive",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "docuseal"
+    ]
+  },
+  {
     "slug": "google-gemini-api",
     "name": "Google Gemini API",
     "description": null,
@@ -260,6 +326,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "vercel-ai-sdk-universal-temp"
+    ]
+  },
+  {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "docuseal"
     ]
   },
   {
@@ -300,6 +376,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "easyhook"
+    ]
+  },
+  {
+    "slug": "meta-conversions-api",
+    "name": "Meta Conversions API",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "fzap"
     ]
   },
   {
@@ -393,16 +479,6 @@
     ]
   },
   {
-    "slug": "postgresql",
-    "name": "PostgreSQL",
-    "description": null,
-    "website_url": null,
-    "integration_count": 1,
-    "integration_slugs": [
-      "plug-database"
-    ]
-  },
-  {
     "slug": "probo",
     "name": "Probo",
     "description": null,
@@ -410,6 +486,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "probo"
+    ]
+  },
+  {
+    "slug": "qrcode",
+    "name": "QRCode",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "qrcode"
     ]
   },
   {
@@ -423,6 +509,16 @@
     ]
   },
   {
+    "slug": "s3",
+    "name": "S3",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "fzap"
+    ]
+  },
+  {
     "slug": "sales-navigator",
     "name": "Sales Navigator",
     "description": null,
@@ -433,6 +529,16 @@
     ]
   },
   {
+    "slug": "salesforce",
+    "name": "Salesforce",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "docuseal"
+    ]
+  },
+  {
     "slug": "sanuker",
     "name": "Sanuker",
     "description": null,
@@ -440,6 +546,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "woztell-sanuker"
+    ]
+  },
+  {
+    "slug": "scrapeless",
+    "name": "Scrapeless",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "scrapeless"
     ]
   },
   {
@@ -473,6 +589,16 @@
     ]
   },
   {
+    "slug": "supabase",
+    "name": "Supabase",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "connectorx-cortex"
+    ]
+  },
+  {
     "slug": "telegram",
     "name": "Telegram",
     "description": null,
@@ -480,6 +606,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "easyhook"
+    ]
+  },
+  {
+    "slug": "thanks-io",
+    "name": "thanks.io",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "thanks-io"
     ]
   },
   {
@@ -560,6 +696,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "bufferapp-buffer"
+    ]
+  },
+  {
+    "slug": "zalo",
+    "name": "Zalo",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "zalo-user-v3"
     ]
   },
   {

@@ -1197,6 +1197,63 @@
     "enriched_at": "2026-12-18 09:39:42"
   },
   {
+    "id": 10,
+    "source_id": "npm:n8n-nodes-qrcode",
+    "slug": "qrcode",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-qrcode",
+    "name": "Qrcode",
+    "version": "0.1.0",
+    "description": "n8n nodes to generate QRCode",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-qrcode",
+    "repo_url": "https://github.com/0xtlt/n8n-nodes-qrcode",
+    "homepage_url": "https://github.com/0xtlt/n8n-nodes-qrcode#readme",
+    "author": "0xtlt",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 542,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n QR Code Generation Integration Node | SyncStack",
+    "meta_description": "Easily generate QR codes from any text data directly inside your n8n automation workflows with the n8n-nodes-qrcode community package.",
+    "category_slug": "utilities-webhooks",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 5,
+    "summary": "The n8n-nodes-qrcode integration allows users to seamlessly generate QR codes from dynamic text input within their n8n workflows. It is ideal for automated ticketing, contact sharing, marketing materials, and digital document workflows.",
+    "prerequisites": [
+      "A running self-hosted or cloud-hosted n8n instance",
+      "n8n community nodes installation enabled"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n instance.",
+      "Select 'Install' and enter the package name: n8n-nodes-qrcode.",
+      "Confirm the installation and restart n8n if required.",
+      "Search for the new 'Qrcode' node in your workflow editor to begin generating QR codes."
+    ],
+    "use_cases": [
+      "Generate QR codes for event tickets dynamically sent via email or messaging apps",
+      "Create QR codes for URLs and marketing campaigns automatically stored in cloud storage",
+      "Convert user contact details into vCard QR codes for automated customer onboarding",
+      "Produce QR codes for Wi-Fi credentials or secure links within internal team chats"
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting and full data privacy, enabling custom utility nodes like QR code generators to run locally without incurring third-party API transaction costs.",
+      "make": "Make often requires calling an external third-party utility API or image generation service to create QR codes, adding complexity and potential extra costs.",
+      "zapier": "Zapier relies on built-in formatters or external utility app steps to create QR codes, which can be limited in customization and workflow flexibility."
+    },
+    "tools": [
+      {
+        "slug": "qrcode",
+        "name": "QRCode"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:47",
+    "enriched_at": "2026-12-29 05:40:36"
+  },
+  {
     "id": 36,
     "source_id": "npm:n8n-nodes-aistudio-updated",
     "slug": "aistudio-updated",
@@ -1560,5 +1617,542 @@
     "model_name": "gemini-3.5-flash-lite",
     "fetched_at": "2026-12-18 06:36:20",
     "enriched_at": "2026-12-18 09:39:51"
+  },
+  {
+    "id": 13,
+    "source_id": "npm:n8n-nodes-fzap",
+    "slug": "fzap",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-fzap",
+    "name": "Fzap",
+    "version": "0.2.0",
+    "description": "n8n nodes for FZAP WhatsApp API",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-fzap",
+    "repo_url": "https://github.com/flouds-dncarbonell/fzap-node",
+    "homepage_url": "https://flouds.com.br",
+    "author": "Daniel Carbonell",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "whatsapp",
+      "fzap"
+    ],
+    "weekly_downloads": 419,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "FZAP WhatsApp API Integration for n8n | SyncStack",
+    "meta_description": "Integrate FZAP WhatsApp API with n8n. Automate messaging, manage groups, handle media, process paid traffic leads, and set up webhooks effortlessly.",
+    "category_slug": "messaging-chat",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 25,
+    "summary": "The n8n-nodes-fzap package enables complete workflow automation for the FZAP WhatsApp API service. Users can send rich messages, manage groups and communities, handle customer chats, track paid traffic conversions, and receive real-time webhooks inside n8n.",
+    "prerequisites": [
+      "A running FZAP instance (API URL)",
+      "FZAP Instance Token or Admin Token",
+      "An active n8n self-hosted or cloud instance"
+    ],
+    "setup_steps": [
+      "Install the n8n-nodes-fzap community node via the n8n community nodes settings or package manager.",
+      "Obtain your FZAP API Base URL and authentication tokens (Instance Token or Admin Token).",
+      "In n8n, create a new FZAP credential, input your Base URL and select the corresponding authentication mode.",
+      "Add an FZAP node or trigger to your workflow and select the desired operation (e.g., Send Message, Chat management, or Webhook).",
+      "Configure the resource parameters and test your workflow connection."
+    ],
+    "use_cases": [
+      "Automate customer support responses and send media or interactive buttons over WhatsApp.",
+      "Trigger workflows instantly upon receiving incoming WhatsApp messages, media, or group events via webhooks.",
+      "Sync WhatsApp leads and conversion events with Meta Conversions API and CRM tools like Chatwoot.",
+      "Manage community groups, participant permissions, and automated broadcast campaigns."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers self-hosting capabilities, robust custom community nodes, and flexible data manipulation for complex WhatsApp workflows without restrictive per-execution pricing.",
+      "make": "Make provides visual scenario building but may incur higher execution costs and lacks direct open-source custom node extensibility compared to n8n.",
+      "zapier": "Zapier offers quick setup for standard WhatsApp templates, but is limited by higher costs at scale and less granular control over custom API endpoints like FZAP."
+    },
+    "tools": [
+      {
+        "slug": "chatwoot",
+        "name": "Chatwoot"
+      },
+      {
+        "slug": "fzap",
+        "name": "FZAP"
+      },
+      {
+        "slug": "meta-conversions-api",
+        "name": "Meta Conversions API"
+      },
+      {
+        "slug": "s3",
+        "name": "S3"
+      },
+      {
+        "slug": "whatsapp",
+        "name": "WhatsApp"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:49",
+    "enriched_at": "2026-12-29 05:40:38"
+  },
+  {
+    "id": 26,
+    "source_id": "npm:n8n-nodes-instagram-integrations",
+    "slug": "instagram-integrations",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-instagram-integrations",
+    "name": "Instagram Integrations",
+    "version": "1.6.0",
+    "description": "N8N nodes for Instagram API integration with OAuth2 authentication",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-instagram-integrations",
+    "repo_url": "https://github.com/Msameim181/n8n-nodes-instagram-integrations",
+    "homepage_url": "https://github.com/Msameim181/n8n-nodes-instagram-integrations#readme",
+    "author": "Mohammad Mahdi Samei",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "instagram",
+      "messaging",
+      "instagram-api",
+      "social-media",
+      "content-management"
+    ],
+    "weekly_downloads": 408,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n Instagram Integration Node: Messaging & Graph API",
+    "meta_description": "Automate Instagram DMs, content publishing, reels, stories, and comment moderation in n8n with OAuth2 token management and webhook triggers.",
+    "category_slug": "messaging-chat",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "This n8n community node package provides comprehensive integration with the official Instagram Graph API, supporting OAuth2 authentication, automated long-lived token management, messaging, media publishing, reels, stories, and comment moderation.",
+    "prerequisites": [
+      "An active Facebook Page connected to an Instagram Business Account",
+      "A Meta Developer Account with a configured Meta App",
+      "Self-hosted or cloud n8n instance (v0.196.0+)",
+      "HTTPS webhook endpoint configured for n8n (required for trigger events)"
+    ],
+    "setup_steps": [
+      "Create a Meta App via the Meta for Developers dashboard and add the Instagram product.",
+      "Install the n8n-nodes-instagram-integrations package via n8n Community Nodes settings, npm, or Docker.",
+      "Configure your Instagram OAuth2 credentials inside n8n using your Meta App Client ID and Client Secret.",
+      "Authorize the connection via the OAuth2 popup to automatically fetch your Instagram Business Account ID and handle token management.",
+      "Add the Instagram node to your workflow, select your desired action (such as sending a text message or publishing a post), and run your workflow."
+    ],
+    "use_cases": [
+      "Automating customer support responses and interactive message templates via Instagram Direct Messages.",
+      "Publishing scheduled single posts, carousels, reels, and temporary 24-hour stories automatically.",
+      "Moderating post comments, handling public replies, and sending exclusive private DMs to commenters.",
+      "Triggering workflows based on incoming user messages, postbacks, mentions, or comment interactions."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting, custom node execution, and complex multi-step branching logic with full data privacy and lower cost at scale.",
+      "make": "Make provides a visual drag-and-drop scenario builder with pre-built Instagram modules, though it operates entirely in the cloud with usage-based pricing tiers.",
+      "zapier": "Zapier offers easy setup for basic Instagram triggers and actions, but lacks advanced control for custom multi-branch workflows and becomes expensive at high task volumes."
+    },
+    "tools": [
+      {
+        "slug": "facebook",
+        "name": "Facebook"
+      },
+      {
+        "slug": "instagram",
+        "name": "Instagram"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:02",
+    "enriched_at": "2026-12-29 05:40:43"
+  },
+  {
+    "id": 21,
+    "source_id": "npm:n8n-nodes-zalo-user-v3",
+    "slug": "zalo-user-v3",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-zalo-user-v3",
+    "name": "Zalo User V3",
+    "version": "0.0.73",
+    "description": "n8n-nodes-zalo-user",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-zalo-user-v3",
+    "repo_url": null,
+    "homepage_url": "",
+    "author": null,
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n-nodes-zalo-user-v3",
+      "n8n-nodes",
+      "zalo",
+      "zalo-user",
+      "zalo-bot"
+    ],
+    "weekly_downloads": 393,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n Zalo Integration: Automate Messages & Bots",
+    "meta_description": "Connect Zalo to n8n with unofficial user APIs and official bot APIs. Automate personal messaging, group management, and multi-account webhooks securely.",
+    "category_slug": "messaging-chat",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-zalo-user-v3 package provides comprehensive integration with Zalo for n8n workflows, supporting both unofficial personal account automation via QR login and official Zalo Bot API operations. It enables users to send messages, manage groups, handle incoming webhooks, and execute over 80 different actions entirely within a self-hosted n8n environment.",
+    "prerequisites": [
+      "A self-hosted or cloud n8n instance (v0.187+)",
+      "A Zalo personal account (for ZaloUser features) or Zalo Bot API token (for official ZaloBot features)",
+      "Node.js >= 18.10 and pnpm >= 9.1"
+    ],
+    "setup_steps": [
+      "Open your n8n editor and navigate to Settings > Community Nodes.",
+      "Search for and install 'n8n-nodes-zalo-user-v3', then reload n8n.",
+      "Add a ZaloUserLogin trigger node to your workflow and execute it to generate a QR code.",
+      "Scan the QR code with your Zalo mobile app and authorize the login to automatically capture your session cookies, IMEI, and user agent credentials.",
+      "Build your workflow by adding ZaloUser trigger or action nodes, select your credentials, and activate the workflow."
+    ],
+    "use_cases": [
+      "Automate personal Zalo account messaging and chatbots using real-time event triggers.",
+      "Manage Zalo group memberships, add friends, and handle incoming reactions automatically.",
+      "Sync conversation history and message logs to a PostgreSQL database using the ZaloManager multi-account webhook.",
+      "Send automated updates and notifications to Zalo followers via the official Zalo Bot API."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows fully self-hosted, private execution of Zalo integrations without third-party cloud data processors, supporting advanced community-created unofficial and official API wrappers.",
+      "make": "Make (Integromat) generally lacks built-in native or unofficial modules for direct Zalo user API interactions, often requiring custom HTTP request modules and complex header management.",
+      "zapier": "Zapier offers limited regional messaging integrations and does not support unofficial Zalo personal user automation or advanced session-based QR code logins."
+    },
+    "tools": [
+      {
+        "slug": "postgresql",
+        "name": "PostgreSQL"
+      },
+      {
+        "slug": "zalo",
+        "name": "Zalo"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:57",
+    "enriched_at": "2026-12-29 05:40:47"
+  },
+  {
+    "id": 31,
+    "source_id": "npm:@connectorx/n8n-nodes-cortex",
+    "slug": "connectorx-cortex",
+    "platform": "n8n",
+    "package_name": "@connectorx/n8n-nodes-cortex",
+    "name": "Connectorx Cortex",
+    "version": "0.1.47",
+    "description": "n8n nodes for Cortex API",
+    "npm_url": "https://www.npmjs.com/package/@connectorx/n8n-nodes-cortex",
+    "repo_url": null,
+    "homepage_url": null,
+    "author": "Adriano Azevedo",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 392,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Cortex API Integration for n8n | SyncStack",
+    "meta_description": "Connect Cortex API with n8n to automate messaging, conversations, and Kanban workflows. Install community node for seamless team integrations.",
+    "category_slug": "messaging-chat",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 15,
+    "summary": "The Cortex community node for n8n allows users to seamlessly interact with the Cortex API. It provides robust capabilities for sending text and media messages, updating conversation statuses, and managing Kanban resources directly from your automated workflows.",
+    "prerequisites": [
+      "A running instance of n8n",
+      "Cortex API Base URL (e.g. Supabase function endpoint)",
+      "Cortex User Token or API Token (cortex_...)"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings > Community Nodes.",
+      "Search for and install '@connectorx/n8n-nodes-cortex'.",
+      "Create a new credential using your Cortex Base URL and Access Token.",
+      "Add the Cortex node to your workflow, select your tenant, and configure your desired message or conversation operation."
+    ],
+    "use_cases": [
+      "Automate sending text, media, and voice messages to Cortex conversations based on external triggers.",
+      "Automatically update conversation statuses, change owners, and move Kanban cards upon customer actions.",
+      "Sync customer support tickets or chat inputs from other channels directly into Cortex pipelines."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting for data privacy and enables complex custom workflows involving Cortex API with full visibility into execution data.",
+      "make": "Make offers visual scenario building but can become expensive with high-volume Cortex message and Kanban updates.",
+      "zapier": "Zapier provides easy setup for basic triggers but lacks the fine-grained multi-step conditional logic and self-hosting flexibility of n8n."
+    },
+    "tools": [
+      {
+        "slug": "cortex",
+        "name": "Cortex"
+      },
+      {
+        "slug": "supabase",
+        "name": "Supabase"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:08",
+    "enriched_at": "2026-12-29 05:40:49"
+  },
+  {
+    "id": 12,
+    "source_id": "npm:n8n-nodes-apify",
+    "slug": "apify-2",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-apify",
+    "name": "Apify",
+    "version": "0.1.0",
+    "description": "n8n nodes for Apify",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-apify",
+    "repo_url": "https://github.com/minhlucvan/n8n-nodes-apify",
+    "homepage_url": "https://github.com/minhlucvan/n8n-nodes-apify",
+    "author": "Minh Luc Van",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n-nodes",
+      "n8n",
+      "apify",
+      "apify-node",
+      "apify-nodes"
+    ],
+    "weekly_downloads": 391,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Apify Integration for n8n | Scrape & Automate Web Data",
+    "meta_description": "Connect Apify to n8n workflows. Run web scrapers, manage datasets, and automate data extraction tasks easily with community nodes.",
+    "category_slug": "data-scraping",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-apify package enables seamless integration with the Apify platform, allowing you to trigger web scrapers, manage datasets, run actors synchronously or asynchronously, and handle actor tasks directly inside your n8n workflows. It is ideal for data engineers and automation builders looking to extract and process web data at scale.",
+    "prerequisites": [
+      "An active Apify account with an API token",
+      "A self-hosted or cloud-hosted n8n instance",
+      "An existing Actor or Task ID configured in Apify"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Integrations in your Apify account to generate an API token.",
+      "Open your n8n instance and go to Settings > Community Nodes to install n8n-nodes-apify.",
+      "Create a new workflow in n8n and add the Apify node.",
+      "Create a new credential for the Apify node by pasting your Apify API key.",
+      "Select your desired operation such as running an actor synchronously or retrieving dataset items.",
+      "Configure the resource IDs, input parameters, and execute your workflow."
+    ],
+    "use_cases": [
+      "Run web scraping actors on a schedule and feed extracted dataset items directly into a CRM or database.",
+      "Trigger Apify actors synchronously from an n8n webhook and return scraped data immediately in an API response.",
+      "Automate the monitoring of competitor pricing by scheduling daily actor tasks and alerting via messaging apps.",
+      "Resurrect or manage failed actor runs automatically using error-handling paths in n8n workflows."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, advanced data transformation options, and execution control, making it cost-effective for high-volume web scraping orchestration with Apify.",
+      "make": "Make offers a visual builder with native Apify modules, but execution costs can scale rapidly when handling large datasets and complex looping structures.",
+      "zapier": "Zapier offers simple triggers and actions for Apify, but lacks the advanced looping, large dataset manipulation, and self-hosted privacy options available in n8n."
+    },
+    "tools": [
+      {
+        "slug": "apify",
+        "name": "Apify"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:48",
+    "enriched_at": "2026-12-29 05:40:55"
+  },
+  {
+    "id": 32,
+    "source_id": "npm:n8n-nodes-thanks-io",
+    "slug": "thanks-io",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-thanks-io",
+    "name": "Thanks IO",
+    "version": "0.3.1",
+    "description": "thanks.io n8n nodes",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-thanks-io",
+    "repo_url": "https://github.com/thanks-io/n8n-nodes-thanks-io",
+    "homepage_url": "https://thanks.io",
+    "author": "Walter Dearing",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 373,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "thanks.io Integration for n8n | Automate Direct Mail",
+    "meta_description": "Connect thanks.io to n8n. Automate handwritten postcards, letters, notecards, gift cards, and mailing list recipients directly from your workflows.",
+    "category_slug": "marketing-social",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The thanks.io community node for n8n allows you to automate physical direct mail marketing campaigns directly from your workflows. It supports sending various mail types such as postcards, notecards, letters, magnacards, and gift cards, as well as managing mailing list recipients and triggering automated campaigns.",
+    "prerequisites": [
+      "A thanks.io account and API subscription",
+      "A thanks.io Personal Access Token (API Key)",
+      "A self-hosted or cloud instance of n8n"
+    ],
+    "setup_steps": [
+      "Log in to your thanks.io dashboard and go to Settings > API Access to generate a Personal Access Token.",
+      "Follow the standard n8n community nodes installation guide to install n8n-nodes-thanks-io.",
+      "In your n8n instance, create a new credential named 'Thanks.io API' and paste your Personal Access Token.",
+      "Add a thanks.io node to your workflow, select the desired resource (Mailer or Recipient) and operation, and configure your parameters."
+    ],
+    "use_cases": [
+      "Automatically send a personalized 4x6 or 6x9 handwritten postcard to new CRM leads or Shopify customers.",
+      "Add new website signups directly to a thanks.io mailing list to trigger automated direct mail sequences.",
+      "Send physical windowed or windowless letters with QR tracking when a support ticket or deal reaches a specific milestone.",
+      "Fulfill gift card mailers automatically upon subscription renewals or VIP customer anniversaries."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers powerful self-hosting capabilities, robust data privacy, and custom JavaScript transformations, making it ideal for complex, multi-step direct mail marketing pipelines without heavy per-execution limits.",
+      "make": "Make provides a visual drag-and-drop scenario builder with pre-built thanks.io modules or generic HTTP request setups, though complex data manipulation can become costly at high execution volumes compared to self-hosted n8n.",
+      "zapier": "Zapier offers quick and easy setup with basic thanks.io triggers and actions, but can become significantly more expensive for high-volume direct mail automation workflows."
+    },
+    "tools": [
+      {
+        "slug": "thanks-io",
+        "name": "thanks.io"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:08",
+    "enriched_at": "2026-12-29 05:40:58"
+  },
+  {
+    "id": 9,
+    "source_id": "npm:n8n-nodes-scrapeless",
+    "slug": "scrapeless",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-scrapeless",
+    "name": "Scrapeless",
+    "version": "0.5.4",
+    "description": "Official n8n nodes for Scrapeless",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-scrapeless",
+    "repo_url": "https://github.com/scrapeless-ai/n8n-nodes-scrapeless",
+    "homepage_url": "https://scrapeless.com",
+    "author": "Scrapeless",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "scrapeless",
+      "scraping",
+      "n8n"
+    ],
+    "weekly_downloads": 370,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Scrapeless n8n Integration | Web Scraping Automation",
+    "meta_description": "Integrate Scrapeless with n8n to automate web scraping, data extraction, and crawler workflows using your Scrapeless API key.",
+    "category_slug": "data-scraping",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The Scrapeless node for n8n enables you to connect your workflows directly to the Scrapeless scraping platform. It allows developers and automation builders to run automated web scraping queries, extract data, and execute crawler tasks efficiently within n8n.",
+    "prerequisites": [
+      "A running n8n instance (self-hosted or cloud)",
+      "A Scrapeless account and API key"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n instance.",
+      "Install the n8n-nodes-scrapeless package.",
+      "Sign up at Scrapeless and obtain your API key from your account dashboard.",
+      "Add the Scrapeless node to your n8n workflow and create a new credential using your API key.",
+      "Configure your query or crawler task parameters and test the step."
+    ],
+    "use_cases": [
+      "Automate large-scale web scraping and data extraction tasks into a database.",
+      "Monitor web pages for content changes and trigger alerts via messaging apps.",
+      "Extract structured data from target websites for market research and competitive analysis.",
+      "Feed scraped content into AI pipelines for automated summarization and sentiment analysis."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, allowing you to run Scrapeless scraping workflows locally or on private cloud infrastructure with complete control over data and execution limits.",
+      "make": "Make offers visual scenario building for Scrapeless, but lacks the deep self-hosting flexibility and granular execution control that n8n provides.",
+      "zapier": "Zapier is beginner-friendly but can become expensive for high-volume web scraping tasks compared to n8n's execution model."
+    },
+    "tools": [
+      {
+        "slug": "scrapeless",
+        "name": "Scrapeless"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:46",
+    "enriched_at": "2026-12-29 05:41:00"
+  },
+  {
+    "id": 18,
+    "source_id": "npm:@docuseal/n8n-nodes-docuseal",
+    "slug": "docuseal",
+    "platform": "n8n",
+    "package_name": "@docuseal/n8n-nodes-docuseal",
+    "name": "Docuseal",
+    "version": "1.0.9",
+    "description": "n8n nodes for DocuSeal eSignature platform",
+    "npm_url": "https://www.npmjs.com/package/@docuseal/n8n-nodes-docuseal",
+    "repo_url": "https://github.com/docusealco/n8n-nodes-docuseal",
+    "homepage_url": "https://www.docuseal.com",
+    "author": "DocuSeal",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "esignature",
+      "documents"
+    ],
+    "weekly_downloads": 353,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "DocuSeal Integration for n8n | Automate eSignatures",
+    "meta_description": "Connect DocuSeal with n8n to automate eSignature workflows, send signature requests, generate contracts from templates, and process webhook triggers.",
+    "category_slug": "productivity-docs",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 15,
+    "summary": "The DocuSeal integration for n8n allows you to seamlessly collect legally binding electronic signatures, create document templates, and trigger workflows based on completion events. It provides comprehensive nodes for generating submissions from templates, DOCX, HTML, and PDF files, as well as managing signers and webhook triggers.",
+    "prerequisites": [
+      "A DocuSeal account (Global, Europe, or On-Premises)",
+      "A DocuSeal API key from Settings -> Console -> API",
+      "An active n8n instance (self-hosted or cloud)"
+    ],
+    "setup_steps": [
+      "Open your n8n dashboard and navigate to Settings -> Community Nodes.",
+      "Click Install and enter the package name: @docuseal/n8n-nodes-docuseal.",
+      "Accept the community node usage risks and click Install.",
+      "Go to Credentials in n8n, click Add Credential, and search for DocuSeal API.",
+      "Enter your DocuSeal API Key and choose your Server Domain, then save the credentials."
+    ],
+    "use_cases": [
+      "Automatically send sales contracts for signing when a new deal is created in your CRM.",
+      "Onboard new employees by dispatching employment agreements and handbooks generated from DOCX templates.",
+      "Archive completed and signed documents automatically to cloud storage like Google Drive upon webhook trigger.",
+      "Execute multi-party sequential signing workflows with customized notification emails and pre-filled fields."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers self-hosting flexibility, execution control, and cost-effective high-volume workflow automation with custom community nodes for DocuSeal.",
+      "make": "Make provides visual scenario building for DocuSeal integrations but can become expensive at scale and lacks the complete data sovereignty of self-hosted n8n.",
+      "zapier": "Zapier offers quick setup for basic DocuSeal triggers and actions, but advanced multi-step document pipelines can quickly become cost-prohibitive."
+    },
+    "tools": [
+      {
+        "slug": "docuseal",
+        "name": "DocuSeal"
+      },
+      {
+        "slug": "google-drive",
+        "name": "Google Drive"
+      },
+      {
+        "slug": "hubspot",
+        "name": "HubSpot"
+      },
+      {
+        "slug": "salesforce",
+        "name": "Salesforce"
+      },
+      {
+        "slug": "slack",
+        "name": "Slack"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:55",
+    "enriched_at": "2026-12-29 05:41:06"
   }
 ]

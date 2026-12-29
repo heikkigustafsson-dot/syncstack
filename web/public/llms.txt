@@ -3,20 +3,20 @@
 > Technical directory of verified workflow automation integrations, community nodes, setup guides, and platform comparisons (n8n, Make, Zapier).
 
 Canonical URL: https://syncstack.app
-Published Integrations: 21
+Published Integrations: 30
 
 ## Categories
 
 - [AI & Agents](https://syncstack.app/category/ai-agents): LLMs, autonomous agents, vector databases, speech, and generative AI integrations. (4 published)
 - [CRM & Sales](https://syncstack.app/category/crm-sales): Customer relationship management, lead enrichment, outreach, and sales pipeline tools. (1 published)
-- [Messaging & Chat](https://syncstack.app/category/messaging-chat): Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations. (4 published)
-- [Marketing & Social](https://syncstack.app/category/marketing-social): Email marketing, social media publishing, analytics, SEO, and campaign automation. (2 published)
+- [Messaging & Chat](https://syncstack.app/category/messaging-chat): Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations. (8 published)
+- [Marketing & Social](https://syncstack.app/category/marketing-social): Email marketing, social media publishing, analytics, SEO, and campaign automation. (3 published)
 - [E-commerce & Payments](https://syncstack.app/category/ecommerce-payments): Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment. (0 published)
-- [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (6 published)
-- [Data & Scraping](https://syncstack.app/category/data-scraping): Web scraping, browser automation, ETL, data extraction, and search APIs. (1 published)
+- [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (7 published)
+- [Data & Scraping](https://syncstack.app/category/data-scraping): Web scraping, browser automation, ETL, data extraction, and search APIs. (3 published)
 - [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (2 published)
 - [Finance & Accounting](https://syncstack.app/category/finance-accounting): Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations. (1 published)
-- [Utilities & Webhooks](https://syncstack.app/category/utilities-webhooks): Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers. (0 published)
+- [Utilities & Webhooks](https://syncstack.app/category/utilities-webhooks): Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers. (1 published)
 
 ## Published Integrations
 
@@ -36,11 +36,20 @@ Published Integrations: 21
 - [Crowdin (n8n)](https://syncstack.app/integrations/n8n/crowdin) — `@crowdin/n8n-nodes-crowdin` | Productivity & Docs | intermediate | Connect Crowdin and Crowdin Enterprise to n8n. Automate localization workflows, translation tasks, file synchronization, and AI translations.
 - [Bufferapp Buffer (n8n)](https://syncstack.app/integrations/n8n/bufferapp-buffer) — `@bufferapp/n8n-nodes-buffer` | Marketing & Social | beginner | Connect Buffer to n8n. Create ideas, schedule social media posts, attach media, and manage campaigns across X, Instagram, LinkedIn, and more.
 - [Instagram Token (n8n)](https://syncstack.app/integrations/n8n/instagram-token) — `n8n-nodes-instagram-token` | Messaging & Chat | intermediate | Automate Instagram messaging, comments, and posts in n8n with advanced access token management, auto-refresh, and interactive templates.
+- [Qrcode (n8n)](https://syncstack.app/integrations/n8n/qrcode) — `n8n-nodes-qrcode` | Utilities & Webhooks | beginner | Easily generate QR codes from any text data directly inside your n8n automation workflows with the n8n-nodes-qrcode community package.
 - [Aistudio Updated (n8n)](https://syncstack.app/integrations/n8n/aistudio-updated) — `n8n-nodes-aistudio-updated` | AI & Agents | intermediate | Integrate Google Gemini, Anthropic Claude, and OpenAI GPT models into your n8n workflows with community AI Studio nodes for text and image analysis.
 - [Asaasbr Asaas (n8n)](https://syncstack.app/integrations/n8n/asaasbr-asaas) — `@asaasbr/n8n-nodes-asaas` | Finance & Accounting | beginner | Connect Asaas to n8n to automate billing, PIX payments, customer management, subscriptions, and financial reporting with official community nodes.
 - [Respond IO (n8n)](https://syncstack.app/integrations/n8n/respond-io) — `@respond-io/n8n-nodes-respond-io` | Messaging & Chat | intermediate | Automate customer conversations across WhatsApp, Facebook Messenger, and more with the official Respond.io community node for n8n.
 - [Woztell Sanuker (n8n)](https://syncstack.app/integrations/n8n/woztell-sanuker) — `@woztell-sanuker/n8n-nodes-woztell-sanuker` | Messaging & Chat | intermediate | Connect WOZTELL with n8n to automate WhatsApp, Facebook Messenger, Instagram, and WebChat messaging, customer support, and GenAI workflows.
 - [Sqlite3 (n8n)](https://syncstack.app/integrations/n8n/sqlite3) — `n8n-nodes-sqlite3` | Productivity & Docs | intermediate | Connect SQLite3 databases in n8n workflows. Select, insert, update, delete, run raw SQL, and use SQLite as an AI agent tool securely.
+- [Fzap (n8n)](https://syncstack.app/integrations/n8n/fzap) — `n8n-nodes-fzap` | Messaging & Chat | intermediate | Integrate FZAP WhatsApp API with n8n. Automate messaging, manage groups, handle media, process paid traffic leads, and set up webhooks effortlessly.
+- [Instagram Integrations (n8n)](https://syncstack.app/integrations/n8n/instagram-integrations) — `n8n-nodes-instagram-integrations` | Messaging & Chat | intermediate | Automate Instagram DMs, content publishing, reels, stories, and comment moderation in n8n with OAuth2 token management and webhook triggers.
+- [Zalo User V3 (n8n)](https://syncstack.app/integrations/n8n/zalo-user-v3) — `n8n-nodes-zalo-user-v3` | Messaging & Chat | intermediate | Connect Zalo to n8n with unofficial user APIs and official bot APIs. Automate personal messaging, group management, and multi-account webhooks securely.
+- [Connectorx Cortex (n8n)](https://syncstack.app/integrations/n8n/connectorx-cortex) — `@connectorx/n8n-nodes-cortex` | Messaging & Chat | intermediate | Connect Cortex API with n8n to automate messaging, conversations, and Kanban workflows. Install community node for seamless team integrations.
+- [Apify (n8n)](https://syncstack.app/integrations/n8n/apify-2) — `n8n-nodes-apify` | Data & Scraping | intermediate | Connect Apify to n8n workflows. Run web scrapers, manage datasets, and automate data extraction tasks easily with community nodes.
+- [Thanks IO (n8n)](https://syncstack.app/integrations/n8n/thanks-io) — `n8n-nodes-thanks-io` | Marketing & Social | intermediate | Connect thanks.io to n8n. Automate handwritten postcards, letters, notecards, gift cards, and mailing list recipients directly from your workflows.
+- [Scrapeless (n8n)](https://syncstack.app/integrations/n8n/scrapeless) — `n8n-nodes-scrapeless` | Data & Scraping | beginner | Integrate Scrapeless with n8n to automate web scraping, data extraction, and crawler workflows using your Scrapeless API key.
+- [Docuseal (n8n)](https://syncstack.app/integrations/n8n/docuseal) — `@docuseal/n8n-nodes-docuseal` | Productivity & Docs | beginner | Connect DocuSeal with n8n to automate eSignature workflows, send signature requests, generate contracts from templates, and process webhook triggers.
 
 ## Policies & Discovery
 

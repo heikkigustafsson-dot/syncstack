@@ -4,24 +4,24 @@
     "name": "AI & Agents",
     "description": "LLMs, autonomous agents, vector databases, speech, and generative AI integrations.",
     "icon": "bot",
-    "integration_count": 4,
-    "total_weekly_downloads": 3992
+    "integration_count": 5,
+    "total_weekly_downloads": 4234
   },
   {
     "slug": "crm-sales",
     "name": "CRM & Sales",
     "description": "Customer relationship management, lead enrichment, outreach, and sales pipeline tools.",
     "icon": "briefcase",
-    "integration_count": 1,
-    "total_weekly_downloads": 784
+    "integration_count": 2,
+    "total_weekly_downloads": 1096
   },
   {
     "slug": "messaging-chat",
     "name": "Messaging & Chat",
     "description": "Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations.",
     "icon": "message-square",
-    "integration_count": 8,
-    "total_weekly_downloads": 4153
+    "integration_count": 9,
+    "total_weekly_downloads": 4453
   },
   {
     "slug": "marketing-social",
@@ -36,8 +36,8 @@
     "name": "E-commerce & Payments",
     "description": "Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment.",
     "icon": "shopping-cart",
-    "integration_count": 0,
-    "total_weekly_downloads": 0
+    "integration_count": 1,
+    "total_weekly_downloads": 267
   },
   {
     "slug": "productivity-docs",
@@ -52,8 +52,8 @@
     "name": "Data & Scraping",
     "description": "Web scraping, browser automation, ETL, data extraction, and search APIs.",
     "icon": "database",
-    "integration_count": 3,
-    "total_weekly_downloads": 20377
+    "integration_count": 4,
+    "total_weekly_downloads": 20712
   },
   {
     "slug": "devops-cloud",
@@ -76,7 +76,7 @@
     "name": "Utilities & Webhooks",
     "description": "Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers.",
     "icon": "wrench",
-    "integration_count": 1,
-    "total_weekly_downloads": 542
+    "integration_count": 2,
+    "total_weekly_downloads": 858
   }
 ]

@@ -28,6 +28,18 @@
     ]
   },
   {
+    "slug": "openai",
+    "name": "OpenAI",
+    "description": null,
+    "website_url": null,
+    "integration_count": 3,
+    "integration_slugs": [
+      "vercel-ai-sdk-universal-temp",
+      "aistudio-updated",
+      "rolealpha"
+    ]
+  },
+  {
     "slug": "slack",
     "name": "Slack",
     "description": null,
@@ -117,17 +129,6 @@
     ]
   },
   {
-    "slug": "openai",
-    "name": "OpenAI",
-    "description": null,
-    "website_url": null,
-    "integration_count": 2,
-    "integration_slugs": [
-      "vercel-ai-sdk-universal-temp",
-      "aistudio-updated"
-    ]
-  },
-  {
     "slug": "postgresql",
     "name": "PostgreSQL",
     "description": null,
@@ -189,6 +190,16 @@
     ]
   },
   {
+    "slug": "browseract",
+    "name": "BrowserAct",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "browseract"
+    ]
+  },
+  {
     "slug": "buffer",
     "name": "Buffer",
     "description": null,
@@ -196,6 +207,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "bufferapp-buffer"
+    ]
+  },
+  {
+    "slug": "bullmq",
+    "name": "BullMQ",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "bullmq"
     ]
   },
   {
@@ -256,6 +277,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "easyhook"
+    ]
+  },
+  {
+    "slug": "etiquetas-io",
+    "name": "Etiquetas.io",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "etiquetasio"
     ]
   },
   {
@@ -429,6 +460,16 @@
     ]
   },
   {
+    "slug": "nextlead-crm",
+    "name": "NextLead CRM",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "nextlead"
+    ]
+  },
+  {
     "slug": "openrouter",
     "name": "OpenRouter",
     "description": null,
@@ -499,6 +540,16 @@
     ]
   },
   {
+    "slug": "redis",
+    "name": "Redis",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "bullmq"
+    ]
+  },
+  {
     "slug": "respond-io",
     "name": "Respond.io",
     "description": null,
@@ -506,6 +557,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "respond-io"
+    ]
+  },
+  {
+    "slug": "rolealpha",
+    "name": "roleALPHA",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "rolealpha"
     ]
   },
   {
@@ -706,6 +767,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "zalo-user-v3"
+    ]
+  },
+  {
+    "slug": "zalo-web",
+    "name": "Zalo Web",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "zalo-free"
     ]
   },
   {

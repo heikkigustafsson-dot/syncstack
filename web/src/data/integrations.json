@@ -2154,5 +2154,382 @@
     "model_name": "gemini-3.5-flash-lite",
     "fetched_at": "2026-12-18 06:35:55",
     "enriched_at": "2026-12-29 05:41:06"
+  },
+  {
+    "id": 17,
+    "source_id": "npm:n8n-nodes-browseract",
+    "slug": "browseract",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-browseract",
+    "name": "Browseract",
+    "version": "1.4.0",
+    "description": "n8n nodes for BrowserAct",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-browseract",
+    "repo_url": "https://github.com/browseract-ai/n8n-nodes-browseract",
+    "homepage_url": "https://github.com/browseract-ai/n8n-nodes-browseract",
+    "author": "BrowserAct Team",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n-nodes",
+      "n8n",
+      "browseract",
+      "BrowserAct",
+      "browseract-node",
+      "BrowserAct-node",
+      "browseract-nodes",
+      "BrowserAct-nodes"
+    ],
+    "weekly_downloads": 335,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n BrowserAct Integration: Run Browser Automation Bots",
+    "meta_description": "Integrate BrowserAct with n8n to trigger hosted web scraping, data extraction, and browser automation bots directly from your workflows.",
+    "category_slug": "data-scraping",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The n8n-nodes-browseract package lets you trigger hosted BrowserAct bots directly from your n8n workflows. It supports running marketplace templates or your own published custom bots, passing inputs, and polling task execution results for automated web crawling and data extraction.",
+    "prerequisites": [
+      "A self-hosted or cloud n8n instance",
+      "A BrowserAct account with an active API key"
+    ],
+    "setup_steps": [
+      "Log in to your BrowserAct account and generate an API key from the Integrations page.",
+      "Open your n8n instance and navigate to Credentials to create a new BrowserAct API credential.",
+      "Paste your BrowserAct API key into the credential configuration and save.",
+      "Install the n8n-nodes-browseract community package via the n8n community nodes interface.",
+      "Add the BrowserAct node to your workflow, select your credential, and choose a bot or marketplace template to run."
+    ],
+    "use_cases": [
+      "Automate large-scale web scraping and data extraction tasks by triggering a BrowserAct bot from scheduled n8n workflows.",
+      "Extract structured lead data from dynamic websites and automatically push records into your CRM or database.",
+      "Generate screenshots or automated content reports using headless browser bots triggered via webhooks.",
+      "Monitor competitor pricing or inventory changes and send alert notifications through team chat or email."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers powerful self-hosting capabilities, robust error handling, and complex multi-step orchestration alongside community nodes like BrowserAct.",
+      "make": "Make provides a visual scenario builder with pre-built modules, but often requires custom HTTP webhooks or third-party wrappers to connect specialized browser automation platforms like BrowserAct.",
+      "zapier": "Zapier is simple to use for quick triggers and actions, but can become costly at high execution volumes for resource-intensive tasks like web scraping and browser automation."
+    },
+    "tools": [
+      {
+        "slug": "browseract",
+        "name": "BrowserAct"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:53",
+    "enriched_at": "2026-12-30 11:27:26"
+  },
+  {
+    "id": 24,
+    "source_id": "npm:n8n-nodes-bullmq",
+    "slug": "bullmq",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-bullmq",
+    "name": "Bullmq",
+    "version": "0.5.9",
+    "description": "N8n nodes for BullMQ",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-bullmq",
+    "repo_url": "https://github.com/minhlucvan/n8n-nodes-bullmq",
+    "homepage_url": "https://www.npmjs.com/package/n8n-nodes-bullmq",
+    "author": "@minhlucvan",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 316,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "BullMQ Integration for n8n | Queue & Async Jobs",
+    "meta_description": "Connect BullMQ and Redis to n8n. Queue jobs asynchronously, handle rate limits, retry failures, and manage workflow flows with custom nodes.",
+    "category_slug": "utilities-webhooks",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-bullmq package provides native n8n integration with the BullMQ Node.js queue library backed by Redis. It allows developers to queue jobs asynchronously, manage workflow rate limits, handle job retries, and trigger workflows based on queue events.",
+    "prerequisites": [
+      "A running instance of n8n",
+      "A Redis server instance accessible by BullMQ",
+      "BullMQ configured in your environment"
+    ],
+    "setup_steps": [
+      "Install the community package 'n8n-nodes-bullmq' via the n8n GUI Community Nodes settings or through the CLI.",
+      "Configure your Redis connection credentials required by the BullMQ nodes.",
+      "Add the BullMQ Trigger node to your workflow to listen for new jobs in your specified queue.",
+      "Use the BullMQ action node to add jobs, or the BullMQ Respond node to complete/fail jobs triggered asynchronously."
+    ],
+    "use_cases": [
+      "Queuing heavy API requests and tasks to run asynchronously without blocking n8n main worker threads.",
+      "Implementing reliable retry logic and rate limiting for high-volume automated data processing pipelines.",
+      "Scheduling delayed jobs and future task execution like reminders or deferred batch syncs.",
+      "Building scalable, fault-tolerant event-driven architectures across multiple servers using Redis."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosted queue management using BullMQ and Redis directly within your infrastructure, granting high throughput and total data control without per-execution SaaS markups.",
+      "make": "Make offers built-in queues and iterators natively, but lacks the direct custom infrastructure flexibility of plugging into a self-hosted Redis/BullMQ instance.",
+      "zapier": "Zapier handles asynchronous processing under the hood on their cloud, but does not give users direct access to configure underlying job queues, priorities, or concurrency models like BullMQ."
+    },
+    "tools": [
+      {
+        "slug": "bullmq",
+        "name": "BullMQ"
+      },
+      {
+        "slug": "redis",
+        "name": "Redis"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:00",
+    "enriched_at": "2026-12-30 11:27:30"
+  },
+  {
+    "id": 53,
+    "source_id": "npm:n8n-nodes-nextlead",
+    "slug": "nextlead",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-nextlead",
+    "name": "Nextlead",
+    "version": "0.4.3",
+    "description": "n8n nodes for NextLead CRM integration",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-nextlead",
+    "repo_url": "https://github.com/CREACH-Agency/nextlead-n8n",
+    "homepage_url": "https://dashboard.nextlead.app",
+    "author": "NextLead",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "nextlead",
+      "crm",
+      "automation"
+    ],
+    "weekly_downloads": 312,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "NextLead CRM Integration for n8n | SyncStack",
+    "meta_description": "Connect NextLead CRM to n8n with community nodes. Automate contacts, sales, structures, and AI actions with polling triggers and secure API credentials.",
+    "category_slug": "crm-sales",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The n8n-nodes-nextlead package integrates NextLead CRM directly into n8n workflows. It supports full resource management for contacts, sales, structures, actions, groups, and lists, alongside polling triggers and natural language AI agent execution.",
+    "prerequisites": [
+      "A running n8n instance (self-hosted or cloud)",
+      "A NextLead CRM account",
+      "NextLead API Key (found in Settings > Automation > API Key)",
+      "Your NextLead instance Domain URL"
+    ],
+    "setup_steps": [
+      "In your n8n instance, navigate to Settings > Community Nodes.",
+      "Install the package: n8n-nodes-nextlead.",
+      "Create a new credential for NextLead API by entering your API Key and Domain.",
+      "Add a NextLead node to your workflow, select your desired resource and operation, and connect it to your credential."
+    ],
+    "use_cases": [
+      "Automatically sync new leads and contacts between NextLead CRM and external marketing tools.",
+      "Trigger workflows on newly created, updated, or deleted contacts and structures.",
+      "Run natural language prompts through the NextLead AI agent within automated workflows.",
+      "Manage sales pipelines by automating creation, updates, and tracking of won or lost sales."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers self-hosting capabilities, advanced data control, and custom community nodes like NextLead with flexible code execution and polling triggers.",
+      "make": "Make provides a visual builder with extensive built-in modules, but lacks custom self-hosted flexibility compared to n8n's community node ecosystem.",
+      "zapier": "Zapier provides easy point-and-click automations for popular CRMs, but can become expensive at scale and lacks custom open-source node extensions."
+    },
+    "tools": [
+      {
+        "slug": "nextlead-crm",
+        "name": "NextLead CRM"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-26 04:33:36",
+    "enriched_at": "2026-12-30 11:27:32"
+  },
+  {
+    "id": 40,
+    "source_id": "npm:n8n-nodes-zalo-free",
+    "slug": "zalo-free",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-zalo-free",
+    "name": "Zalo Free",
+    "version": "1.0.40",
+    "description": "n8n-nodes-zalo-user",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-zalo-free",
+    "repo_url": "git+https://github.com/yourusername/n8n-nodes-zalo-free.git",
+    "homepage_url": "",
+    "author": null,
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n-nodes-zalo-free"
+    ],
+    "weekly_downloads": 300,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Zalo Web Automation for n8n | Free Zalo Integration Node",
+    "meta_description": "Automate Zalo Web in n8n for free without API keys. Send messages, share files, manage contacts, and build real-time chat bots using QR code login.",
+    "category_slug": "messaging-chat",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-zalo-web-free package enables free Zalo Web automation within n8n workflows without requiring official Zalo API keys. It provides custom nodes for sending messages, sharing files, managing friends, and listening to real-time chat events via QR code session authentication.",
+    "prerequisites": [
+      "Self-hosted or desktop n8n instance",
+      "A Zalo account for scanning the initial login QR code",
+      "Headless mode disabled during initial authentication to display the QR code"
+    ],
+    "setup_steps": [
+      "Open your n8n instance, navigate to Settings, and open Community Nodes.",
+      "Search for 'n8n-nodes-zalo-web-free' and click Install.",
+      "Create a new credential in n8n, select 'Zalo Web API', and set the auth method to QR Code with Headless Mode turned off.",
+      "Add the 'Zalo Web Free' or 'Zalo Web Trigger' node to your workflow and scan the QR code to authenticate."
+    ],
+    "use_cases": [
+      "Send automated notifications and text alerts to Zalo contacts or chat groups from n8n.",
+      "Build custom Zalo auto-reply bots to respond to incoming customer messages in real time.",
+      "Automatically forward documents, media, and files directly through Zalo chats.",
+      "Manage contact additions and retrieve friend lists or account metadata via workflows."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosted execution of community nodes like this Zalo Web scraper, giving you total control over your session data, open-source custom logic, and zero per-execution fees.",
+      "make": "Make (Integromat) lacks native or free unofficial Zalo Web automation modules, usually requiring custom webhook wrappers or premium paid apps.",
+      "zapier": "Zapier does not offer a built-in Zalo Web session automation node, making complex unofficial Zalo automations difficult to configure without custom developer webhooks."
+    },
+    "tools": [
+      {
+        "slug": "zalo-web",
+        "name": "Zalo Web"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:19",
+    "enriched_at": "2026-12-30 11:27:37"
+  },
+  {
+    "id": 35,
+    "source_id": "npm:n8n-nodes-etiquetasio",
+    "slug": "etiquetasio",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-etiquetasio",
+    "name": "Etiquetasio",
+    "version": "1.2.0",
+    "description": "n8n nodes for Etiquetas.io",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-etiquetasio",
+    "repo_url": "https://github.com/etiquetasio/n8n-nodes-etiquetasio",
+    "homepage_url": "https://www.etiquetas.io/",
+    "author": "Etiquetas.io",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 267,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Etiquetas.io n8n Integration | SyncStack",
+    "meta_description": "Connect Etiquetas.io to n8n with community nodes. Automate shipping label workflows and logistics processes in self-hosted n8n instances.",
+    "category_slug": "ecommerce-payments",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-etiquetasio package provides custom n8n nodes for interacting with the Etiquetas.io platform. It allows users to integrate shipping label generation and logistics automation directly into their n8n workflows.",
+    "prerequisites": [
+      "An active Etiquetas.io account and API credentials",
+      "A self-hosted or local n8n instance",
+      "Node.js and npm installed on your machine"
+    ],
+    "setup_steps": [
+      "Clone the Etiquetas.io n8n repository from GitHub",
+      "Run npm install to install dependencies",
+      "Run npm run build to compile the node",
+      "Use npm link to publish the node locally",
+      "Link the package inside your local n8n custom nodes directory (~/.n8n/nodes)",
+      "Start n8n and configure your Etiquetas.io credentials within the node parameters"
+    ],
+    "use_cases": [
+      "Automate shipping label creation upon new e-commerce order placement",
+      "Sync tracking details and logistics statuses to customer databases",
+      "Trigger fulfillment workflows based on shipping updates"
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting for complete control over logistics data and custom code execution for complex shipping workflows without per-execution limits.",
+      "make": "Make provides visual scenario building but can become expensive quickly with high-volume e-commerce shipping notifications and document generation.",
+      "zapier": "Zapier offers simple triggers and actions for popular shipping apps, but lacks advanced data transformation and cost-effective high-volume execution compared to n8n."
+    },
+    "tools": [
+      {
+        "slug": "etiquetas-io",
+        "name": "Etiquetas.io"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:12",
+    "enriched_at": "2026-12-30 11:27:41"
+  },
+  {
+    "id": 37,
+    "source_id": "npm:@rolealpha/n8n-nodes-rolealpha",
+    "slug": "rolealpha",
+    "platform": "n8n",
+    "package_name": "@rolealpha/n8n-nodes-rolealpha",
+    "name": "Rolealpha",
+    "version": "0.18.1",
+    "description": "n8n nodes for running AI agents whose roles, duties, deciders and guardrails live in roleALPHA",
+    "npm_url": "https://www.npmjs.com/package/@rolealpha/n8n-nodes-rolealpha",
+    "repo_url": "https://github.com/roleALPHA/n8n-nodes-rolealpha",
+    "homepage_url": "https://github.com/roleALPHA/n8n-nodes-rolealpha#readme",
+    "author": "roleALPHA GmbH",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "rolealpha",
+      "agents",
+      "governance",
+      "approval",
+      "workflow-builder"
+    ],
+    "weekly_downloads": 242,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n-nodes-rolealpha: AI Agent Governance & Role Runner",
+    "meta_description": "Run AI agents governed by roleALPHA in n8n. Dynamic roles, duties, guardrails, and approvals checked at runtime. Install community nodes.",
+    "category_slug": "ai-agents",
+    "difficulty": "advanced",
+    "estimated_time_minutes": 60,
+    "summary": "The @rolealpha/n8n-nodes-rolealpha integration enables running AI agents whose roles, duties, deciders, and guardrails are fetched dynamically from roleALPHA at runtime. Designed for advanced enterprise automation, it ensures fail-closed agent security, dynamic team collaboration, and approval workflows tied strictly to organizational structures.",
+    "prerequisites": [
+      "A self-hosted n8n instance",
+      "A roleALPHA tenant account and API credentials",
+      "An AI model provider API key (e.g., OpenAI)"
+    ],
+    "setup_steps": [
+      "Install the community node package @rolealpha/n8n-nodes-rolealpha via n8n community nodes settings.",
+      "Configure your roleALPHA connection credentials (endpoints, organization parameters, and function account tokens) in n8n.",
+      "Set up the scheduler or event router workflows to trigger the roleALPHA runner based on your organization's tick intervals.",
+      "Map your AI model credentials and price tables within the n8n workflow for token consumption reporting.",
+      "Test agent execution using roleALPHA run tokens and verify that guardrails and fail-closed security protocols trigger appropriately."
+    ],
+    "use_cases": [
+      "Executing multi-role AI agent teams whose responsibilities adapt dynamically to organizational changes in roleALPHA without modifying hard-coded prompts.",
+      "Enforcing strict approval gates where only human actors filling specific deciding roles can sign off on agent-driven outputs.",
+      "Automating fallback and escalation paths when agent tasks hang or run out of budget.",
+      "Consolidating and litting agent memories and role-specific knowledge pages securely within a structured architecture."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosted execution, custom community nodes, and flexible handling of state and custom runtimes like roleALPHA's dynamic runner.",
+      "make": "Make (Integromat) lacks native support for complex self-hosted runtime token exchanges and dynamic graph-building nodes required for strict roleALPHA agent governance.",
+      "zapier": "Zapier is limited by strict step-based pricing and lacks the advanced runtime capabilities, state management, and custom node extensibility needed to query dynamic role graphs."
+    },
+    "tools": [
+      {
+        "slug": "openai",
+        "name": "OpenAI"
+      },
+      {
+        "slug": "rolealpha",
+        "name": "roleALPHA"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:14",
+    "enriched_at": "2026-12-30 11:27:44"
   }
 ]

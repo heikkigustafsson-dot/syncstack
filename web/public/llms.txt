@@ -3,20 +3,20 @@
 > Technical directory of verified workflow automation integrations, community nodes, setup guides, and platform comparisons (n8n, Make, Zapier).
 
 Canonical URL: https://syncstack.app
-Published Integrations: 30
+Published Integrations: 36
 
 ## Categories
 
-- [AI & Agents](https://syncstack.app/category/ai-agents): LLMs, autonomous agents, vector databases, speech, and generative AI integrations. (4 published)
-- [CRM & Sales](https://syncstack.app/category/crm-sales): Customer relationship management, lead enrichment, outreach, and sales pipeline tools. (1 published)
-- [Messaging & Chat](https://syncstack.app/category/messaging-chat): Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations. (8 published)
+- [AI & Agents](https://syncstack.app/category/ai-agents): LLMs, autonomous agents, vector databases, speech, and generative AI integrations. (5 published)
+- [CRM & Sales](https://syncstack.app/category/crm-sales): Customer relationship management, lead enrichment, outreach, and sales pipeline tools. (2 published)
+- [Messaging & Chat](https://syncstack.app/category/messaging-chat): Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations. (9 published)
 - [Marketing & Social](https://syncstack.app/category/marketing-social): Email marketing, social media publishing, analytics, SEO, and campaign automation. (3 published)
-- [E-commerce & Payments](https://syncstack.app/category/ecommerce-payments): Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment. (0 published)
+- [E-commerce & Payments](https://syncstack.app/category/ecommerce-payments): Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment. (1 published)
 - [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (7 published)
-- [Data & Scraping](https://syncstack.app/category/data-scraping): Web scraping, browser automation, ETL, data extraction, and search APIs. (3 published)
+- [Data & Scraping](https://syncstack.app/category/data-scraping): Web scraping, browser automation, ETL, data extraction, and search APIs. (4 published)
 - [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (2 published)
 - [Finance & Accounting](https://syncstack.app/category/finance-accounting): Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations. (1 published)
-- [Utilities & Webhooks](https://syncstack.app/category/utilities-webhooks): Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers. (1 published)
+- [Utilities & Webhooks](https://syncstack.app/category/utilities-webhooks): Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers. (2 published)
 
 ## Published Integrations
 
@@ -50,6 +50,12 @@ Published Integrations: 30
 - [Thanks IO (n8n)](https://syncstack.app/integrations/n8n/thanks-io) — `n8n-nodes-thanks-io` | Marketing & Social | intermediate | Connect thanks.io to n8n. Automate handwritten postcards, letters, notecards, gift cards, and mailing list recipients directly from your workflows.
 - [Scrapeless (n8n)](https://syncstack.app/integrations/n8n/scrapeless) — `n8n-nodes-scrapeless` | Data & Scraping | beginner | Integrate Scrapeless with n8n to automate web scraping, data extraction, and crawler workflows using your Scrapeless API key.
 - [Docuseal (n8n)](https://syncstack.app/integrations/n8n/docuseal) — `@docuseal/n8n-nodes-docuseal` | Productivity & Docs | beginner | Connect DocuSeal with n8n to automate eSignature workflows, send signature requests, generate contracts from templates, and process webhook triggers.
+- [Browseract (n8n)](https://syncstack.app/integrations/n8n/browseract) — `n8n-nodes-browseract` | Data & Scraping | beginner | Integrate BrowserAct with n8n to trigger hosted web scraping, data extraction, and browser automation bots directly from your workflows.
+- [Bullmq (n8n)](https://syncstack.app/integrations/n8n/bullmq) — `n8n-nodes-bullmq` | Utilities & Webhooks | intermediate | Connect BullMQ and Redis to n8n. Queue jobs asynchronously, handle rate limits, retry failures, and manage workflow flows with custom nodes.
+- [Nextlead (n8n)](https://syncstack.app/integrations/n8n/nextlead) — `n8n-nodes-nextlead` | CRM & Sales | beginner | Connect NextLead CRM to n8n with community nodes. Automate contacts, sales, structures, and AI actions with polling triggers and secure API credentials.
+- [Zalo Free (n8n)](https://syncstack.app/integrations/n8n/zalo-free) — `n8n-nodes-zalo-free` | Messaging & Chat | intermediate | Automate Zalo Web in n8n for free without API keys. Send messages, share files, manage contacts, and build real-time chat bots using QR code login.
+- [Etiquetasio (n8n)](https://syncstack.app/integrations/n8n/etiquetasio) — `n8n-nodes-etiquetasio` | E-commerce & Payments | intermediate | Connect Etiquetas.io to n8n with community nodes. Automate shipping label workflows and logistics processes in self-hosted n8n instances.
+- [Rolealpha (n8n)](https://syncstack.app/integrations/n8n/rolealpha) — `@rolealpha/n8n-nodes-rolealpha` | AI & Agents | advanced | Run AI agents governed by roleALPHA in n8n. Dynamic roles, duties, guardrails, and approvals checked at runtime. Install community nodes.
 
 ## Policies & Discovery
 

@@ -52,6 +52,17 @@
     ]
   },
   {
+    "slug": "academyfive",
+    "name": "AcademyFIVE",
+    "description": null,
+    "website_url": null,
+    "integration_count": 2,
+    "integration_slugs": [
+      "academyfive-api-beta",
+      "academyfive-api"
+    ]
+  },
+  {
     "slug": "apify",
     "name": "Apify",
     "description": null,
@@ -140,16 +151,6 @@
     ]
   },
   {
-    "slug": "academyfive",
-    "name": "AcademyFIVE",
-    "description": null,
-    "website_url": null,
-    "integration_count": 1,
-    "integration_slugs": [
-      "academyfive-api-beta"
-    ]
-  },
-  {
     "slug": "aimfox",
     "name": "Aimfox",
     "description": null,
@@ -157,6 +158,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "aimfox"
+    ]
+  },
+  {
+    "slug": "altazion-office",
+    "name": "Altazion Office",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "altazion-office"
     ]
   },
   {
@@ -217,6 +228,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "bullmq"
+    ]
+  },
+  {
+    "slug": "cala-ai",
+    "name": "Cala AI",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "cala"
     ]
   },
   {
@@ -380,6 +401,16 @@
     ]
   },
   {
+    "slug": "insightshub",
+    "name": "InsightsHub",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "insightshub"
+    ]
+  },
+  {
     "slug": "jira",
     "name": "JIRA",
     "description": null,
@@ -470,6 +501,26 @@
     ]
   },
   {
+    "slug": "numeriquai",
+    "name": "Numeriquai",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "numeriquai"
+    ]
+  },
+  {
+    "slug": "openai-whisper",
+    "name": "OpenAI Whisper",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "qlorify"
+    ]
+  },
+  {
     "slug": "openrouter",
     "name": "OpenRouter",
     "description": null,
@@ -530,6 +581,16 @@
     ]
   },
   {
+    "slug": "qlorify-ai",
+    "name": "Qlorify AI",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "qlorify"
+    ]
+  },
+  {
     "slug": "qrcode",
     "name": "QRCode",
     "description": null,
@@ -540,6 +601,26 @@
     ]
   },
   {
+    "slug": "rd-station",
+    "name": "RD Station",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "rd"
+    ]
+  },
+  {
+    "slug": "rd-station-crm",
+    "name": "RD Station CRM",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "rd"
+    ]
+  },
+  {
     "slug": "redis",
     "name": "Redis",
     "description": null,
@@ -547,6 +628,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "bullmq"
+    ]
+  },
+  {
+    "slug": "reportei",
+    "name": "Reportei",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "reportei"
     ]
   },
   {
@@ -627,6 +718,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "easyhook"
+    ]
+  },
+  {
+    "slug": "soundcloud",
+    "name": "SoundCloud",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "soundcloud"
     ]
   },
   {
@@ -727,6 +828,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "woztell-sanuker"
+    ]
+  },
+  {
+    "slug": "woovi",
+    "name": "Woovi",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "woovi"
     ]
   },
   {

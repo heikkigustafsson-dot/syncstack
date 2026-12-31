@@ -4,16 +4,16 @@
     "name": "AI & Agents",
     "description": "LLMs, autonomous agents, vector databases, speech, and generative AI integrations.",
     "icon": "bot",
-    "integration_count": 5,
-    "total_weekly_downloads": 4234
+    "integration_count": 7,
+    "total_weekly_downloads": 4532
   },
   {
     "slug": "crm-sales",
     "name": "CRM & Sales",
     "description": "Customer relationship management, lead enrichment, outreach, and sales pipeline tools.",
     "icon": "briefcase",
-    "integration_count": 2,
-    "total_weekly_downloads": 1096
+    "integration_count": 4,
+    "total_weekly_downloads": 1375
   },
   {
     "slug": "messaging-chat",
@@ -28,24 +28,24 @@
     "name": "Marketing & Social",
     "description": "Email marketing, social media publishing, analytics, SEO, and campaign automation.",
     "icon": "megaphone",
-    "integration_count": 3,
-    "total_weekly_downloads": 3453
+    "integration_count": 5,
+    "total_weekly_downloads": 3844
   },
   {
     "slug": "ecommerce-payments",
     "name": "E-commerce & Payments",
     "description": "Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment.",
     "icon": "shopping-cart",
-    "integration_count": 1,
-    "total_weekly_downloads": 267
+    "integration_count": 2,
+    "total_weekly_downloads": 537
   },
   {
     "slug": "productivity-docs",
     "name": "Productivity & Docs",
     "description": "Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases.",
     "icon": "file-text",
-    "integration_count": 7,
-    "total_weekly_downloads": 5652
+    "integration_count": 8,
+    "total_weekly_downloads": 5855
   },
   {
     "slug": "data-scraping",
@@ -60,8 +60,8 @@
     "name": "DevOps & Cloud",
     "description": "CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security.",
     "icon": "cloud",
-    "integration_count": 2,
-    "total_weekly_downloads": 4247
+    "integration_count": 3,
+    "total_weekly_downloads": 4406
   },
   {
     "slug": "finance-accounting",
@@ -76,7 +76,7 @@
     "name": "Utilities & Webhooks",
     "description": "Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers.",
     "icon": "wrench",
-    "integration_count": 2,
-    "total_weekly_downloads": 858
+    "integration_count": 3,
+    "total_weekly_downloads": 1166
   }
 ]

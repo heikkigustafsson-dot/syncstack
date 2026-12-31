@@ -3,20 +3,20 @@
 > Technical directory of verified workflow automation integrations, community nodes, setup guides, and platform comparisons (n8n, Make, Zapier).
 
 Canonical URL: https://syncstack.app
-Published Integrations: 36
+Published Integrations: 46
 
 ## Categories
 
-- [AI & Agents](https://syncstack.app/category/ai-agents): LLMs, autonomous agents, vector databases, speech, and generative AI integrations. (5 published)
-- [CRM & Sales](https://syncstack.app/category/crm-sales): Customer relationship management, lead enrichment, outreach, and sales pipeline tools. (2 published)
+- [AI & Agents](https://syncstack.app/category/ai-agents): LLMs, autonomous agents, vector databases, speech, and generative AI integrations. (7 published)
+- [CRM & Sales](https://syncstack.app/category/crm-sales): Customer relationship management, lead enrichment, outreach, and sales pipeline tools. (4 published)
 - [Messaging & Chat](https://syncstack.app/category/messaging-chat): Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations. (9 published)
-- [Marketing & Social](https://syncstack.app/category/marketing-social): Email marketing, social media publishing, analytics, SEO, and campaign automation. (3 published)
-- [E-commerce & Payments](https://syncstack.app/category/ecommerce-payments): Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment. (1 published)
-- [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (7 published)
+- [Marketing & Social](https://syncstack.app/category/marketing-social): Email marketing, social media publishing, analytics, SEO, and campaign automation. (5 published)
+- [E-commerce & Payments](https://syncstack.app/category/ecommerce-payments): Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment. (2 published)
+- [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (8 published)
 - [Data & Scraping](https://syncstack.app/category/data-scraping): Web scraping, browser automation, ETL, data extraction, and search APIs. (4 published)
-- [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (2 published)
+- [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (3 published)
 - [Finance & Accounting](https://syncstack.app/category/finance-accounting): Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations. (1 published)
-- [Utilities & Webhooks](https://syncstack.app/category/utilities-webhooks): Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers. (2 published)
+- [Utilities & Webhooks](https://syncstack.app/category/utilities-webhooks): Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers. (3 published)
 
 ## Published Integrations
 
@@ -53,9 +53,19 @@ Published Integrations: 36
 - [Browseract (n8n)](https://syncstack.app/integrations/n8n/browseract) — `n8n-nodes-browseract` | Data & Scraping | beginner | Integrate BrowserAct with n8n to trigger hosted web scraping, data extraction, and browser automation bots directly from your workflows.
 - [Bullmq (n8n)](https://syncstack.app/integrations/n8n/bullmq) — `n8n-nodes-bullmq` | Utilities & Webhooks | intermediate | Connect BullMQ and Redis to n8n. Queue jobs asynchronously, handle rate limits, retry failures, and manage workflow flows with custom nodes.
 - [Nextlead (n8n)](https://syncstack.app/integrations/n8n/nextlead) — `n8n-nodes-nextlead` | CRM & Sales | beginner | Connect NextLead CRM to n8n with community nodes. Automate contacts, sales, structures, and AI actions with polling triggers and secure API credentials.
+- [Numeriquai (n8n)](https://syncstack.app/integrations/n8n/numeriquai) — `n8n-nodes-numeriquai` | Utilities & Webhooks | beginner | Connect Numeriquai rule evaluation services and flat JSON data merging into your n8n workflows with the official community node package.
 - [Zalo Free (n8n)](https://syncstack.app/integrations/n8n/zalo-free) — `n8n-nodes-zalo-free` | Messaging & Chat | intermediate | Automate Zalo Web in n8n for free without API keys. Send messages, share files, manage contacts, and build real-time chat bots using QR code login.
+- [Woovi (n8n)](https://syncstack.app/integrations/n8n/woovi) — `n8n-nodes-woovi` | E-commerce & Payments | intermediate | Automate Woovi PIX charges, refunds, invoices, and webhooks in n8n. Seamlessly manage payments, subaccounts, and subscriptions in your workflows.
 - [Etiquetasio (n8n)](https://syncstack.app/integrations/n8n/etiquetasio) — `n8n-nodes-etiquetasio` | E-commerce & Payments | intermediate | Connect Etiquetas.io to n8n with community nodes. Automate shipping label workflows and logistics processes in self-hosted n8n instances.
 - [Rolealpha (n8n)](https://syncstack.app/integrations/n8n/rolealpha) — `@rolealpha/n8n-nodes-rolealpha` | AI & Agents | advanced | Run AI agents governed by roleALPHA in n8n. Dynamic roles, duties, guardrails, and approvals checked at runtime. Install community nodes.
+- [Academyfive Api (n8n)](https://syncstack.app/integrations/n8n/academyfive-api) — `n8n-nodes-academyfive-api` | Productivity & Docs | intermediate | Integrate AcademyFIVE with n8n to automate campus management workflows, sync student data, and connect higher education webservices seamlessly.
+- [Reportei (n8n)](https://syncstack.app/integrations/n8n/reportei) — `@reportei/n8n-nodes-reportei` | Marketing & Social | beginner | Connect Reportei to n8n to automate marketing reports, create dashboards, add timeline milestones, and trigger workflows on account events.
+- [Soundcloud (n8n)](https://syncstack.app/integrations/n8n/soundcloud) — `n8n-nodes-soundcloud` | Marketing & Social | intermediate | Automate workflows with SoundCloud in n8n. Poll public likes, fetch albums, and sync playlists using personal fallback or official app credentials.
+- [Insightshub (n8n)](https://syncstack.app/integrations/n8n/insightshub) — `n8n-nodes-insightshub` | DevOps & Cloud | intermediate | Report n8n workflow executions, token usage, AI spend, and health metrics to InsightsHub using native execution tracking and error workflows.
+- [Qlorify (n8n)](https://syncstack.app/integrations/n8n/qlorify) — `n8n-nodes-qlorify` | AI & Agents | intermediate | Integrate Qlorify AI Agents, Orchestrator, Sentiment Analysis, and Whisper Audio Transcription into your n8n workflows. Discover use cases and setup.
+- [Cala (n8n)](https://syncstack.app/integrations/n8n/cala) — `n8n-nodes-cala` | AI & Agents | beginner | Connect Cala AI to n8n for structured knowledge search, entity queries, and AI-powered context retrieval. Automate research and entity enrichment.
+- [Altazion Office (n8n)](https://syncstack.app/integrations/n8n/altazion-office) — `n8n-nodes-altazion-office` | CRM & Sales | advanced | Connect n8n to Altazion Office with custom retail, PIM, ERP, commerce, and webhooks nodes. Automate your business operations securely.
+- [RD (n8n)](https://syncstack.app/integrations/n8n/rd) — `n8n-nodes-rd` | CRM & Sales | intermediate | Connect n8n with RD Station CRM to automate contacts, deals, companies, tasks, and real-time webhook triggers. Streamline sales workflows today.
 
 ## Policies & Discovery
 

@@ -2347,6 +2347,67 @@
     "enriched_at": "2026-12-30 11:27:32"
   },
   {
+    "id": 45,
+    "source_id": "npm:n8n-nodes-numeriquai",
+    "slug": "numeriquai",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-numeriquai",
+    "name": "Numeriquai",
+    "version": "0.2.2",
+    "description": "Custom n8n nodes for Numeriquai",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-numeriquai",
+    "repo_url": "https://github.com/numeriquai/n8n-nodes-numeriquai",
+    "homepage_url": "https://github.com/numeriquai/n8n-nodes-numeriquai",
+    "author": "Numeriquai",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n-nodes-numeriquai",
+      "numeriquai"
+    ],
+    "weekly_downloads": 308,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Numeriquai Integration for n8n | Rule Evaluation & Merge",
+    "meta_description": "Connect Numeriquai rule evaluation services and flat JSON data merging into your n8n workflows with the official community node package.",
+    "category_slug": "utilities-webhooks",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-numeriquai package provides custom n8n community nodes designed to integrate Numeriquai's rule evaluation API and advanced JSON flat merging capabilities. It enables users to streamline multi-node JSON data into unified objects and evaluate them against specific guidelines and rules.",
+    "prerequisites": [
+      "A running self-hosted or cloud n8n instance",
+      "A Numeriquai account and API key",
+      "Guideline ID from your Numeriquai dashboard"
+    ],
+    "setup_steps": [
+      "Go to your n8n instance and navigate to Settings > Community Nodes.",
+      "Click Install a community node and enter n8n-nodes-numeriquai.",
+      "Create a new Numeriquai API credential in n8n using your API key.",
+      "Add the Numeriquai node to your workflow and choose either Flat Merge or Evaluate Rules.",
+      "Configure your Guideline ID and connect your input data streams to execute the workflow."
+    ],
+    "use_cases": [
+      "Combining multi-source JSON payloads into a single streamlined object using deep merge before processing.",
+      "Evaluating compliance rules and audits via the Numeriquai API for financial applications like loans.",
+      "Attaching external reference IDs (e.g., loan or application IDs) dynamically during rule validation runs.",
+      "Automating multi-step decision workflows by chaining Flat Merge and Evaluate Rules nodes together."
+    ],
+    "platform_comparison": {
+      "n8n": "Allows complete self-hosting, custom community nodes, and programmatic workflow orchestration via JavaScript/TypeScript with unlimited flexibility.",
+      "make": "Provides visual scenario building with built-in routers and aggregators, though custom API integrations require generic HTTP modules unless an official app exists.",
+      "zapier": "Offers rigid linear automation sequences with easy setup, but lacks advanced deep-merge flexibility and custom community-built utility nodes found in n8n."
+    },
+    "tools": [
+      {
+        "slug": "numeriquai",
+        "name": "Numeriquai"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 10:12:28",
+    "enriched_at": "2026-12-31 11:46:48"
+  },
+  {
     "id": 40,
     "source_id": "npm:n8n-nodes-zalo-free",
     "slug": "zalo-free",
@@ -2404,6 +2465,70 @@
     "model_name": "gemini-3.5-flash-lite",
     "fetched_at": "2026-12-18 06:36:19",
     "enriched_at": "2026-12-30 11:27:37"
+  },
+  {
+    "id": 2,
+    "source_id": "npm:n8n-nodes-woovi",
+    "slug": "woovi",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-woovi",
+    "name": "Woovi",
+    "version": "2.3.0",
+    "description": "n8n nodes for Woovi",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-woovi",
+    "repo_url": "https://github.com/woovibr/n8n-nodes-woovi",
+    "homepage_url": "https://woovi.com/",
+    "author": null,
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "payment",
+      "pix",
+      "n8n",
+      "woovi",
+      "openpix"
+    ],
+    "weekly_downloads": 270,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n-nodes-woovi | Woovi PIX & Payments Integration",
+    "meta_description": "Automate Woovi PIX charges, refunds, invoices, and webhooks in n8n. Seamlessly manage payments, subaccounts, and subscriptions in your workflows.",
+    "category_slug": "ecommerce-payments",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-woovi package integrates Woovi's payment infrastructure directly into n8n workflows. It allows developers and businesses to create PIX charges, handle webhooks, manage customers, process refunds, and administer subaccounts and invoices programmatically.",
+    "prerequisites": [
+      "Active Woovi account (Production or Sandbox)",
+      "Woovi API Key / AppID",
+      "Self-hosted or cloud-hosted n8n instance"
+    ],
+    "setup_steps": [
+      "Go to Settings > Community Nodes in your n8n dashboard and select Install.",
+      "Enter 'n8n-nodes-woovi' as the npm package name, accept the risks, and install.",
+      "Navigate to Credentials in n8n and click Add Credential.",
+      "Search for and select 'Woovi API'.",
+      "Enter your Woovi API Key (or configure sandbox environment settings if testing) and save."
+    ],
+    "use_cases": [
+      "Generate dynamic PIX payment links and QR codes instantly upon order creation.",
+      "Trigger automated order fulfillment or database updates via Woovi webhook events when a payment is completed.",
+      "Manage customer records, create invoices, and handle refunds programmatically.",
+      "Automate subaccount fund transfers and balance tracking."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, custom JavaScript/Python data manipulation, and advanced error handling for complex payment workflows without per-execution pricing penalization.",
+      "make": "Make offers a visual node-based editor with built-in Woovi support or custom API calls, but can become costly at high execution volumes compared to self-hosted n8n.",
+      "zapier": "Zapier is straightforward for basic webhook triggers and simple payment notifications, but struggles with multi-step subaccount routing, granular data mapping, and custom API operations."
+    },
+    "tools": [
+      {
+        "slug": "woovi",
+        "name": "Woovi"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:38",
+    "enriched_at": "2026-12-31 11:46:50"
   },
   {
     "id": 35,
@@ -2531,5 +2656,494 @@
     "model_name": "gemini-3.5-flash-lite",
     "fetched_at": "2026-12-18 06:36:14",
     "enriched_at": "2026-12-30 11:27:44"
+  },
+  {
+    "id": 59,
+    "source_id": "npm:n8n-nodes-academyfive-api",
+    "slug": "academyfive-api",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-academyfive-api",
+    "name": "Academyfive Api",
+    "version": "18.16.9",
+    "description": "n8n nodes for academyFIVE API integration",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-academyfive-api",
+    "repo_url": "https://github.com/Simovative/n8n-a5-integration",
+    "homepage_url": "https://www.simovative.com/",
+    "author": "Simovative GmbH",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 203,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n AcademyFIVE Integration | Connect Campus Management",
+    "meta_description": "Integrate AcademyFIVE with n8n to automate campus management workflows, sync student data, and connect higher education webservices seamlessly.",
+    "category_slug": "productivity-docs",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-academyfive-api package provides community nodes to connect n8n with AcademyFIVE webservices. It allows higher education institutions and campus administrators to automate data flows, integrate student management systems, and streamline institutional workflows.",
+    "prerequisites": [
+      "An active AcademyFIVE instance and administrative access",
+      "AcademyFIVE API username and password credentials",
+      "Self-hosted or cloud-based n8n instance"
+    ],
+    "setup_steps": [
+      "Install the n8n-nodes-academyfive-api package via your n8n community nodes settings or npm",
+      "Navigate to n8n credentials and add a new AcademyFIVE API credential",
+      "Enter your AcademyFIVE instance URL along with your API username and password",
+      "Add the AcademyFIVE node to your workflow and configure your desired webservice action"
+    ],
+    "use_cases": [
+      "Synchronize student admission data between AcademyFIVE and CRM or email marketing tools",
+      "Automate notifications and messaging to students based on campus management updates",
+      "Integrate application data processing with external administrative databases",
+      "Streamline enrollment workflows and reporting tasks across institutional departments"
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosted data processing and open-source flexibility for handling secure student information from campus management systems.",
+      "make": "Make provides visual workflow automation but lacks native dedicated nodes for specialized niche tools like AcademyFIVE, requiring generic HTTP request setups.",
+      "zapier": "Zapier offers easy cloud automation setup but can become cost-prohibitive for high-volume educational data synchronization tasks."
+    },
+    "tools": [
+      {
+        "slug": "academyfive",
+        "name": "AcademyFIVE"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-30 11:27:20",
+    "enriched_at": "2026-12-31 11:46:54"
+  },
+  {
+    "id": 6,
+    "source_id": "npm:@reportei/n8n-nodes-reportei",
+    "slug": "reportei",
+    "platform": "n8n",
+    "package_name": "@reportei/n8n-nodes-reportei",
+    "name": "Reportei",
+    "version": "0.1.5",
+    "description": "n8n nodes for integrating with Reportei",
+    "npm_url": "https://www.npmjs.com/package/@reportei/n8n-nodes-reportei",
+    "repo_url": "https://github.com/reportei/reportei-n8n-node",
+    "homepage_url": "https://github.com/reportei/reportei-n8n-node#readme",
+    "author": "Reportei",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 203,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Reportei Integration for n8n | Automate Marketing Reports",
+    "meta_description": "Connect Reportei to n8n to automate marketing reports, create dashboards, add timeline milestones, and trigger workflows on account events.",
+    "category_slug": "marketing-social",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-reportei package allows users to seamlessly integrate the Reportei reporting and dashboard platform into their n8n workflows. It supports standard actions like creating marketing reports, dashboards, and timeline events, as well as handling webhook triggers for events such as report creation, viewing, and goal tracking.",
+    "prerequisites": [
+      "A self-hosted or cloud-hosted n8n instance (v1.85.0 or higher)",
+      "A Reportei account with API access enabled",
+      "A Reportei API Bearer token for authentication"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings > Community Nodes to install '@reportei/n8n-nodes-reportei'.",
+      "Retrieve your Reportei API Bearer token from your Reportei account page.",
+      "In n8n, create a new credential for Reportei API and paste your Bearer token.",
+      "Add the Reportei node or Reportei Trigger node to your workflow and select your created credentials."
+    ],
+    "use_cases": [
+      "Automatically generate new marketing reports and custom dashboards in Reportei when data updates in external tools.",
+      "Trigger n8n workflows immediately when a client views a report or when a control goal is met.",
+      "Add milestones and notes directly to a project's Reportei timeline based on external events.",
+      "Streamline marketing analytics and notification processes by connecting Reportei events to team chat or CRM tools."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides robust self-hosting capabilities, allowing developers to manage custom community nodes like Reportei with flexible workflow automation controls and zero per-execution pricing limits on self-hosted plans.",
+      "make": "Make offers a visual builder but relies entirely on their cloud platform and standard built-in integrations, making it less flexible if custom node modifications or local hosting are required.",
+      "zapier": "Zapier is beginner-friendly with wide SaaS coverage, but lacks the deep data transformation flexibility and cost efficiency of n8n for complex multi-step reporting workflows."
+    },
+    "tools": [
+      {
+        "slug": "reportei",
+        "name": "Reportei"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:43",
+    "enriched_at": "2026-12-31 11:46:52"
+  },
+  {
+    "id": 54,
+    "source_id": "npm:n8n-nodes-soundcloud",
+    "slug": "soundcloud",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-soundcloud",
+    "name": "Soundcloud",
+    "version": "0.2.3",
+    "description": "n8n nodes for polling public SoundCloud likes",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-soundcloud",
+    "repo_url": "https://github.com/hacknug/n8n-nodes-soundcloud",
+    "homepage_url": "https://github.com/hacknug/n8n-nodes-soundcloud#readme",
+    "author": "Nestor Vera",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "soundcloud"
+    ],
+    "weekly_downloads": 188,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "SoundCloud n8n Integration: Track Likes & Playlists",
+    "meta_description": "Automate workflows with SoundCloud in n8n. Poll public likes, fetch albums, and sync playlists using personal fallback or official app credentials.",
+    "category_slug": "marketing-social",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-soundcloud package enables you to interact with SoundCloud by polling public user likes, playlists, albums, and system stations. It offers both an unofficial personal web fallback and an official SoundCloud App authentication mode for robust music workflow automations.",
+    "prerequisites": [
+      "A running n8n instance",
+      "A SoundCloud account profile slug or numeric user ID",
+      "Optional: A SoundCloud App with Client ID and Client Secret (requires an active Artist Pro subscription for app creation)"
+    ],
+    "setup_steps": [
+      "Clone or install the package into your n8n community nodes directory.",
+      "Restart your n8n instance to load the SoundCloud nodes.",
+      "Create a new SoundCloud credential in n8n using either the Personal Web Fallback or your SoundCloud App Client ID and Client Secret.",
+      "Add the SoundCloud Trigger or SoundCloud regular node to your workflow and enter your target account profile slug.",
+      "Configure your polling schedule, batch sizes, and resource types, then activate your workflow."
+    ],
+    "use_cases": [
+      "Send automated Slack or email notifications whenever a monitored SoundCloud profile likes a new track.",
+      "Automatically archive and backfill liked SoundCloud tracks, albums, or playlists to a database or spreadsheet.",
+      "Trigger music curation and playlist management pipelines based on new public profile likes.",
+      "Sync newly discovered audio tracks into team chat channels for creative collaboration."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, local node development environments, and advanced static data management to handle pagination and queue state securely.",
+      "make": "Make offers visual scenario building with pre-built modules, but lacks the flexibility of self-hosting and custom code execution found in n8n.",
+      "zapier": "Zapier provides simple automated zaps for mainstream apps, but often incurs high costs for high-volume polling and complex data backfill loops."
+    },
+    "tools": [
+      {
+        "slug": "soundcloud",
+        "name": "SoundCloud"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-28 04:54:44",
+    "enriched_at": "2026-12-31 11:46:56"
+  },
+  {
+    "id": 38,
+    "source_id": "npm:n8n-nodes-insightshub",
+    "slug": "insightshub",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-insightshub",
+    "name": "Insightshub",
+    "version": "0.4.0",
+    "description": "N8N nodes for InsightsHub integration",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-insightshub",
+    "repo_url": "https://github.com/The-Codigo-Hub/n8n-nodes-insightshub",
+    "homepage_url": "https://github.com/The-Codigo-Hub/n8n-nodes-insightshub",
+    "author": "Nicolas Schnitman",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 159,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "InsightsHub n8n Integration | Track AI Spend & Health",
+    "meta_description": "Report n8n workflow executions, token usage, AI spend, and health metrics to InsightsHub using native execution tracking and error workflows.",
+    "category_slug": "devops-cloud",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-insightshub package provides a community node that reports workflow executions directly to InsightsHub. It helps platform administrators track AI spend, token usage, tool calls, and workflow health per client using native n8n execution payloads.",
+    "prerequisites": [
+      "An active InsightsHub account and backend URL",
+      "InsightsHub API collector token",
+      "n8n instance API key and instance URL",
+      "n8n workflows configured with 'Save execution progress' enabled"
+    ],
+    "setup_steps": [
+      "Install the n8n-nodes-insightshub community node via the n8n community node manager.",
+      "Configure the Insightshub API credentials with your backend URL and collector token.",
+      "Configure the Insightshub N8n API credentials with your n8n instance URL and API key.",
+      "Add the 'InsightsHub: Report Execution' node at the end of your target chat or automation workflows.",
+      "Configure a second node in your shared Error Workflow using the 'Failed Execution (Error Workflow)' mode to capture failed runs."
+    ],
+    "use_cases": [
+      "Tracking AI model spend, token consumption, and chat interactions per client dashboard.",
+      "Monitoring workflow health and failure rates across complex multi-step n8n deployments.",
+      "Reporting failed executions automatically via an enterprise global Error Workflow.",
+      "Auditing tool calls and execution duration metrics for optimization."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows custom community nodes to interface directly with self-hosted instances, letting you read complete execution data and AI metrics natively via API.",
+      "make": "Make tracks operations via built-in system modules, but lacks custom self-hosted telemetry node packages designed specifically for granular AI token reporting.",
+      "zapier": "Zapier provides generic webhook tracking and logging steps, but cannot natively inspect deep internal execution states, token metrics, or run history the way n8n community nodes can."
+    },
+    "tools": [
+      {
+        "slug": "insightshub",
+        "name": "InsightsHub"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:16",
+    "enriched_at": "2026-12-31 11:46:58"
+  },
+  {
+    "id": 57,
+    "source_id": "npm:n8n-nodes-qlorify",
+    "slug": "qlorify",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-qlorify",
+    "name": "Qlorify",
+    "version": "1.0.17",
+    "description": "Custom n8n nodes for Qlorify AI Agents",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-qlorify",
+    "repo_url": "https://github.com/qlorify/n8n-nodes-qlorify",
+    "homepage_url": "https://github.com/qlorify/n8n-nodes-qlorify#readme",
+    "author": "Qlorify",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 157,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Qlorify n8n Integration: AI Orchestrator & Audio Transcription",
+    "meta_description": "Integrate Qlorify AI Agents, Orchestrator, Sentiment Analysis, and Whisper Audio Transcription into your n8n workflows. Discover use cases and setup.",
+    "category_slug": "ai-agents",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-qlorify package provides custom n8n nodes for connecting with the Qlorify AI ecosystem. It enables natural language orchestration, 5-pillar sentiment analysis, and Whisper-powered audio transcription directly inside your self-hosted or cloud n8n workflows.",
+    "prerequisites": [
+      "An active n8n instance (self-hosted recommended)",
+      "A Qlorify account and backend API access",
+      "Qlorify API Token or Session Token for authentication"
+    ],
+    "setup_steps": [
+      "Navigate to your n8n custom directory (typically ~/.n8n/custom)",
+      "Install the package via npm link or community node manager",
+      "Restart your n8n instance to load the custom nodes",
+      "Create a new Orchestrator API credential in n8n using your Qlorify Base URL and API Token",
+      "Add the Qlorify nodes to your workflow and connect your credentials"
+    ],
+    "use_cases": [
+      "Automate natural language task routing and function execution using the AI Orchestrator",
+      "Analyze incoming customer support messages using 5-pillar sentiment analysis and intent detection",
+      "Transcribe customer call audio files or voice notes into text using Whisper models",
+      "Translate audio recordings directly into English for downstream processing"
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows fully self-hosted execution of custom community packages like Qlorify, making it ideal for data privacy, local backend connections, and cost-effective high-volume AI orchestration.",
+      "make": "Make lacks native specialized custom nodes for Qlorify, requiring generic HTTP request builders to interface with the AI orchestrator backend.",
+      "zapier": "Zapier offers limited flexibility for specialized custom AI orchestrators and requires webhook setups for complex audio transcription workflows."
+    },
+    "tools": [
+      {
+        "slug": "openai-whisper",
+        "name": "OpenAI Whisper"
+      },
+      {
+        "slug": "qlorify-ai",
+        "name": "Qlorify AI"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-30 11:27:19",
+    "enriched_at": "2026-12-31 11:47:00"
+  },
+  {
+    "id": 56,
+    "source_id": "npm:n8n-nodes-cala",
+    "slug": "cala",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-cala",
+    "name": "Cala",
+    "version": "0.5.6",
+    "description": "n8n nodes for Cala AI knowledge search",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-cala",
+    "repo_url": "https://github.com/cala-ai/cala-n8n-node",
+    "homepage_url": "https://github.com/cala-ai/cala-n8n-node",
+    "author": "Cala AI",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "cala",
+      "knowledge",
+      "search"
+    ],
+    "weekly_downloads": 141,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Cala AI Knowledge Search Integration for n8n",
+    "meta_description": "Connect Cala AI to n8n for structured knowledge search, entity queries, and AI-powered context retrieval. Automate research and entity enrichment.",
+    "category_slug": "ai-agents",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The n8n-nodes-cala package enables n8n workflows to query and search structured context from Cala AI. It supports natural language research questions, dot-notation attribute filtering, entity fuzzy matching, and deep profile retrieval for AI agents and data enrichment pipelines.",
+    "prerequisites": [
+      "A running n8n instance (Cloud or self-hosted)",
+      "A Cala AI account and API key from console.cala.ai"
+    ],
+    "setup_steps": [
+      "Navigate to Settings -> Community Nodes in your n8n dashboard (or run npm install n8n-nodes-cala on self-hosted instances).",
+      "Search for and install the n8n-nodes-cala package.",
+      "Sign up at console.cala.ai and generate a Cala API key.",
+      "In n8n, create a new credential of type Cala API and enter your API key.",
+      "Add the Cala node to your workflow, select the Knowledge resource, and configure your desired operation."
+    ],
+    "use_cases": [
+      "Answering complex natural language research questions by retrieving sourced context and references into automated reports.",
+      "Filtering business and startup entities dynamically using structured dot-notation attributes like location and funding.",
+      "Enriching CRM leads or automated outreach lists by looking up entity UUIDs, profiles, and financial metrics.",
+      "Discovering entity properties and relationships programmatically before pulling detailed entity profiles into downstream LLM chains."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting, advanced error handling, and custom code manipulation of Cala search results within multi-step pipelines.",
+      "make": "Make provides visual scenario building, but lacks the deep self-hosting capabilities and cost predictability of n8n for high-volume knowledge queries.",
+      "zapier": "Zapier offers quick plug-and-play triggers for popular apps, but struggles with complex, multi-branching data transformations and structured JSON outputs required by advanced AI context tools."
+    },
+    "tools": [
+      {
+        "slug": "cala-ai",
+        "name": "Cala AI"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-29 05:40:32",
+    "enriched_at": "2026-12-31 11:47:02"
+  },
+  {
+    "id": 25,
+    "source_id": "npm:n8n-nodes-altazion-office",
+    "slug": "altazion-office",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-altazion-office",
+    "name": "Altazion Office",
+    "version": "26.331.10005",
+    "description": "n8n nodes for Altazion Office",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-altazion-office",
+    "repo_url": null,
+    "homepage_url": "https://www.npmjs.com/package/n8n-nodes-altazion-office",
+    "author": "Altazion",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "altazion",
+      "office"
+    ],
+    "weekly_downloads": 140,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Altazion Office Integration for n8n | SyncStack",
+    "meta_description": "Connect n8n to Altazion Office with custom retail, PIM, ERP, commerce, and webhooks nodes. Automate your business operations securely.",
+    "category_slug": "crm-sales",
+    "difficulty": "advanced",
+    "estimated_time_minutes": 45,
+    "summary": "The n8n-nodes-altazion-office package provides comprehensive integration nodes for Altazion Office covering Retail, PIM, ERP, Commerce, and Webhooks. It features specialized environment resolution, JWT caching within workflows, and flexible custom API request execution for advanced automation scenarios.",
+    "prerequisites": [
+      "An active Altazion Office account and production or custom Main URL",
+      "A valid Workspace ID (strictly positive integer)",
+      "Node.js 24.x and an existing self-hosted or cloud n8n instance"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes > Install in your self-hosted n8n instance.",
+      "Search for and install `n8n-nodes-altazion-office` (requires Owner or Admin privileges).",
+      "Create a new Altazion Office credential in n8n, providing your environment selection (Production or Custom URL) and authentication details.",
+      "Add an Altazion Office node (e.g., Retail, PIM, or Commerce) to your n8n workflow canvas and select your configured credential.",
+      "Provide the required Workspace ID and configure the desired resource and operation."
+    ],
+    "use_cases": [
+      "Sync retail store network updates, chains, and regional groups automatically.",
+      "Manage and enrich product catalogs, attribute values, and assets through PIM nodes.",
+      "Automate customer ERP records, contracts, invoices, and employee leave requests.",
+      "Administer e-commerce website settings, SEO rules, coupons, and newsletters programmatically.",
+      "Listen to and process outgoing tenant webhooks securely using dedicated webhook administration nodes."
+    ],
+    "platform_comparison": {
+      "n8n": "Provides deep, granular access to Altazion Office operations across Retail, ERP, PIM, and Commerce modules with self-hosted control, custom JSON payload support, and JWT execution caching.",
+      "make": "Typically relies on generic HTTP modules or custom webhooks for niche ERP/PIM systems like Altazion, requiring manual authentication management and payload mapping.",
+      "zapier": "Limited pre-built trigger and action coverage for specialized retail and PIM enterprise platforms, often requiring custom webhook listeners and multi-step code blocks."
+    },
+    "tools": [
+      {
+        "slug": "altazion-office",
+        "name": "Altazion Office"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:01",
+    "enriched_at": "2026-12-31 11:47:04"
+  },
+  {
+    "id": 44,
+    "source_id": "npm:n8n-nodes-rd",
+    "slug": "rd",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-rd",
+    "name": "RD",
+    "version": "0.0.6",
+    "description": "n8n nodes for RD Station",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-rd",
+    "repo_url": "https://github.com/ResultadosDigitais/n8n-nodes-rd",
+    "homepage_url": "https://github.com/ResultadosDigitais/n8n-nodes-rd#readme",
+    "author": "Resultados Digitais",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "rd-station",
+      "rd-station-crm"
+    ],
+    "weekly_downloads": 139,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "n8n RD Station Integration | SyncStack",
+    "meta_description": "Connect n8n with RD Station CRM to automate contacts, deals, companies, tasks, and real-time webhook triggers. Streamline sales workflows today.",
+    "category_slug": "crm-sales",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-rd package integrates n8n with RD Station CRM, enabling seamless read, write, and update operations across deals, contacts, companies, tasks, and products. It includes both comprehensive resource nodes and automated triggers for real-time webhook events, helping sales and marketing teams build powerful automated pipelines.",
+    "prerequisites": [
+      "An active RD Station account with API/CRM access",
+      "OAuth2 credentials configured for RD Station CRM (Production or Staging)",
+      "A self-hosted or cloud-hosted n8n instance supporting Community Nodes"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings > Community Nodes.",
+      "Click on Install and enter the community node package name.",
+      "Create a new credential for RD Station CRM using your OAuth2 authentication details.",
+      "Add either the RD Station CRM node or the RD Station CRM Trigger node to your workflow canvas.",
+      "Select your desired resource (Deals, Contacts, Companies, etc.) and operation, then activate your workflow."
+    ],
+    "use_cases": [
+      "Automatically sync new leads created in RD Station CRM to external databases or customer support tools.",
+      "Trigger onboarding workflows in n8n as soon as a new deal is marked as won or updated in RD Station.",
+      "Create or update contacts and organizations in bulk using automated data flows.",
+      "Manage tasks and products efficiently by syncing CRM data with project management systems."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, robust custom node extensibility, and flexible handling of complex multi-step data transformations without high per-execution pricing tiers.",
+      "make": "Make offers a visual scenario builder with pre-built modules for RD Station, but can become costly at high execution volumes and lacks local self-hosting options.",
+      "zapier": "Zapier is extremely beginner-friendly for basic linear triggers and actions with RD Station, but lacks advanced data manipulation control and gets expensive quickly for complex workflows."
+    },
+    "tools": [
+      {
+        "slug": "rd-station",
+        "name": "RD Station"
+      },
+      {
+        "slug": "rd-station-crm",
+        "name": "RD Station CRM"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:23",
+    "enriched_at": "2026-12-31 11:47:06"
   }
 ]

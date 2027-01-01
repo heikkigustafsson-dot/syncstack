@@ -3,19 +3,19 @@
 > Technical directory of verified workflow automation integrations, community nodes, setup guides, and platform comparisons (n8n, Make, Zapier).
 
 Canonical URL: https://syncstack.app
-Published Integrations: 46
+Published Integrations: 54
 
 ## Categories
 
 - [AI & Agents](https://syncstack.app/category/ai-agents): LLMs, autonomous agents, vector databases, speech, and generative AI integrations. (7 published)
-- [CRM & Sales](https://syncstack.app/category/crm-sales): Customer relationship management, lead enrichment, outreach, and sales pipeline tools. (4 published)
-- [Messaging & Chat](https://syncstack.app/category/messaging-chat): Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations. (9 published)
+- [CRM & Sales](https://syncstack.app/category/crm-sales): Customer relationship management, lead enrichment, outreach, and sales pipeline tools. (5 published)
+- [Messaging & Chat](https://syncstack.app/category/messaging-chat): Team chat, WhatsApp, Telegram, SMS, email, and omnichannel messaging integrations. (10 published)
 - [Marketing & Social](https://syncstack.app/category/marketing-social): Email marketing, social media publishing, analytics, SEO, and campaign automation. (5 published)
-- [E-commerce & Payments](https://syncstack.app/category/ecommerce-payments): Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment. (2 published)
-- [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (8 published)
-- [Data & Scraping](https://syncstack.app/category/data-scraping): Web scraping, browser automation, ETL, data extraction, and search APIs. (4 published)
-- [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (3 published)
-- [Finance & Accounting](https://syncstack.app/category/finance-accounting): Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations. (1 published)
+- [E-commerce & Payments](https://syncstack.app/category/ecommerce-payments): Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment. (4 published)
+- [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (9 published)
+- [Data & Scraping](https://syncstack.app/category/data-scraping): Web scraping, browser automation, ETL, data extraction, and search APIs. (5 published)
+- [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (4 published)
+- [Finance & Accounting](https://syncstack.app/category/finance-accounting): Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations. (2 published)
 - [Utilities & Webhooks](https://syncstack.app/category/utilities-webhooks): Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers. (3 published)
 
 ## Published Integrations
@@ -66,6 +66,14 @@ Published Integrations: 46
 - [Cala (n8n)](https://syncstack.app/integrations/n8n/cala) — `n8n-nodes-cala` | AI & Agents | beginner | Connect Cala AI to n8n for structured knowledge search, entity queries, and AI-powered context retrieval. Automate research and entity enrichment.
 - [Altazion Office (n8n)](https://syncstack.app/integrations/n8n/altazion-office) — `n8n-nodes-altazion-office` | CRM & Sales | advanced | Connect n8n to Altazion Office with custom retail, PIM, ERP, commerce, and webhooks nodes. Automate your business operations securely.
 - [RD (n8n)](https://syncstack.app/integrations/n8n/rd) — `n8n-nodes-rd` | CRM & Sales | intermediate | Connect n8n with RD Station CRM to automate contacts, deals, companies, tasks, and real-time webhook triggers. Streamline sales workflows today.
+- [Proiectro (n8n)](https://syncstack.app/integrations/n8n/proiectro) — `n8n-nodes-proiectro` | CRM & Sales | intermediate | Connect Proiect.ro to n8n to automate business management workflows, manage customers, proposals, payments, projects, and leads seamlessly.
+- [Wazend2 (n8n)](https://syncstack.app/integrations/n8n/wazend2) — `n8n-nodes-wazend2` | Messaging & Chat | beginner | Connect Wazend WhatsApp API to your n8n workflows. Send and automate WhatsApp messages easily using this community integration node.
+- [Openpix (n8n)](https://syncstack.app/integrations/n8n/openpix) — `n8n-nodes-openpix` | E-commerce & Payments | beginner | Automate Pix charges and payments in n8n using OpenPix. Seamlessly connect Brazilian instant payments to your e-commerce and billing workflows.
+- [Binance Trade (n8n)](https://syncstack.app/integrations/n8n/binance-trade) — `n8n-nodes-binance-trade` | Finance & Accounting | intermediate | Automate crypto trading and execute market orders on Binance using this community n8n node integration. Install, configure, and trade efficiently.
+- [Streambim (n8n)](https://syncstack.app/integrations/n8n/streambim) — `n8n-nodes-streambim` | Productivity & Docs | intermediate | Connect StreamBIM to n8n. Automate IFC models, converter jobs, topics, checklists, and documents for BIM collaboration with community nodes.
+- [Capsolver (n8n)](https://syncstack.app/integrations/n8n/capsolver) — `n8n-nodes-capsolver` | Data & Scraping | beginner | Connect CapSolver to n8n to automate solving reCAPTCHA, Cloudflare Turnstile, Geetest, AWS WAF, and more in your web scraping workflows.
+- [Nikolaymatrosov YC (n8n)](https://syncstack.app/integrations/n8n/nikolaymatrosov-yc) — `@nikolaymatrosov/n8n-nodes-yc` | DevOps & Cloud | intermediate | Connect Yandex Cloud services to n8n workflows. Automate YandexGPT, Object Storage, Functions, Compute, and 15+ other cloud services easily.
+- [Digital Boss Mollie (n8n)](https://syncstack.app/integrations/n8n/digital-boss-mollie) — `@digital-boss/n8n-nodes-mollie` | E-commerce & Payments | intermediate | Connect Mollie to n8n to automate online payments, handle billing workflows, and streamline your e-commerce operations using custom n8n nodes.
 
 ## Policies & Discovery
 

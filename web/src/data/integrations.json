@@ -3145,5 +3145,550 @@
     "model_name": "gemini-3.5-flash-lite",
     "fetched_at": "2026-12-18 06:36:23",
     "enriched_at": "2026-12-31 11:47:06"
+  },
+  {
+    "id": 39,
+    "source_id": "npm:n8n-nodes-proiectro",
+    "slug": "proiectro",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-proiectro",
+    "name": "Proiectro",
+    "version": "0.8.0",
+    "description": "n8n nodes to automate your business workflows with Proiect.ro",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-proiectro",
+    "repo_url": "https://github.com/Online-Projects-EU/n8n-nodes-proiectro",
+    "homepage_url": "https://proiect.ro",
+    "author": "Proiect.ro",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 134,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Proiect.ro Integration for n8n | Automate Workflows",
+    "meta_description": "Connect Proiect.ro to n8n to automate business management workflows, manage customers, proposals, payments, projects, and leads seamlessly.",
+    "category_slug": "crm-sales",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-proiectro community package brings comprehensive integration capabilities for the Proiect.ro business management platform into n8n. Featuring an extensive action node with 24 resources and a trigger node supporting 148 event types via HMAC-verified webhooks, it empowers freelancers, founders, and small teams to fully automate their operational pipelines.",
+    "prerequisites": [
+      "A Proiect.ro workspace and account",
+      "A Proiect.ro API key generated from Personal > My API Keys",
+      "Your Proiect.ro workspace path identifier",
+      "An active self-hosted or desktop n8n instance"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n instance.",
+      "Search for and install the package `n8n-nodes-proiectro`.",
+      "Log in to your Proiect.ro workspace and generate a new API key under Personal > My API Keys.",
+      "In n8n, create a new Proiect.ro API credential providing your API Key, Workspace Path, and Base URL.",
+      "Add the Proiect.ro action or trigger node to your workflow and begin configuring your resources and operations."
+    ],
+    "use_cases": [
+      "Automatically sync new leads from marketing campaigns into Proiect.ro and trigger follow-up tasks.",
+      "Receive instant real-time workflow triggers in n8n whenever a support request status changes or a comment is added.",
+      "Generate and finalize business documents automatically upon proposal acceptance or order placement.",
+      "Track overdue payments and update financial records by listening to payment events and leveraging KPI monitoring tools."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers self-hosting capabilities, complete data ownership, and powerful community-built nodes with granular access to 24 resources and 148 webhook events for Proiect.ro.",
+      "make": "Make provides visual scenario building on a cloud-hosted platform, but may lack depth for niche community-developed nodes compared to n8n's open ecosystem.",
+      "zapier": "Zapier is user-friendly for simple linear automations, but can become costly quickly at scale and often lacks the deep multi-resource custom action support available in n8n."
+    },
+    "tools": [
+      {
+        "slug": "proiect-ro",
+        "name": "Proiect.ro"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:17",
+    "enriched_at": "2027-01-01 11:59:54"
+  },
+  {
+    "id": 62,
+    "source_id": "npm:n8n-nodes-wazend2",
+    "slug": "wazend2",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-wazend2",
+    "name": "Wazend2",
+    "version": "2025.2.39",
+    "description": "n8n nodes for Wazend (WhatsApp HTTP API)",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-wazend2",
+    "repo_url": "https://github.com/ronnaldrangel/wazend2-n8n-nodes",
+    "homepage_url": "https://n8n.io",
+    "author": "Wazend",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 131,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Wazend WhatsApp API n8n Integration Guide",
+    "meta_description": "Connect Wazend WhatsApp API to your n8n workflows. Send and automate WhatsApp messages easily using this community integration node.",
+    "category_slug": "messaging-chat",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The n8n-nodes-wazend2 package allows n8n users to seamlessly integrate the Wazend WhatsApp API into their automation workflows. It provides native node support for sending messages and automating interactions through WhatsApp.",
+    "prerequisites": [
+      "An active n8n instance",
+      "A Wazend account and WhatsApp API credentials"
+    ],
+    "setup_steps": [
+      "Open your n8n instance and navigate to Settings > Community nodes",
+      "Click Install and enter n8n-nodes-wazend2",
+      "Configure your Wazend credentials in n8n when adding the node to a workflow"
+    ],
+    "use_cases": [
+      "Automate customer support notifications via WhatsApp",
+      "Send transactional updates and alerts directly to users' phones",
+      "Trigger automated messaging sequences based on CRM events"
+    ],
+    "platform_comparison": {
+      "n8n": "Provides complete control over your WhatsApp workflows via self-hosting with lower cost for high-volume execution.",
+      "make": "Offers similar messaging capabilities but relies heavily on standard HTTP modules or paid third-party apps if native integrations are absent.",
+      "zapier": "Provides straightforward Zapier integrations for WhatsApp messaging, but often incurs higher subscription costs for high-volume tasks."
+    },
+    "tools": [
+      {
+        "slug": "wazend",
+        "name": "Wazend"
+      },
+      {
+        "slug": "whatsapp",
+        "name": "WhatsApp"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-31 11:46:45",
+    "enriched_at": "2027-01-01 11:59:57"
+  },
+  {
+    "id": 16,
+    "source_id": "npm:n8n-nodes-openpix",
+    "slug": "openpix",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-openpix",
+    "name": "Openpix",
+    "version": "0.3.0",
+    "description": "n8n nodes for OpenPix",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-openpix",
+    "repo_url": "https://github.com/open-pix/n8n-nodes-openpix",
+    "homepage_url": "https://openpix.com.br/",
+    "author": "Eduardo Maciel de Matos",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 123,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "OpenPix n8n Integration | Create Charges and Payments",
+    "meta_description": "Automate Pix charges and payments in n8n using OpenPix. Seamlessly connect Brazilian instant payments to your e-commerce and billing workflows.",
+    "category_slug": "ecommerce-payments",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The n8n-nodes-openpix package brings OpenPix integration to n8n, allowing users to create charges and process payments seamlessly. It is ideal for merchants, developers, and finance teams looking to automate Brazilian Pix instant payment workflows directly inside n8n.",
+    "prerequisites": [
+      "An active OpenPix account",
+      "An OpenPix API Key",
+      "A self-hosted or cloud-hosted n8n instance"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n interface.",
+      "Click on Install and enter `n8n-nodes-openpix` as the npm package name.",
+      "Acknowledge the community node risk prompt and complete the installation.",
+      "Go to Credentials and click Add Credential.",
+      "Search for and select OpenPix API, then input your OpenPix API Key to authenticate."
+    ],
+    "use_cases": [
+      "Automatically generate Pix dynamic QR codes and charges upon e-commerce checkout.",
+      "Trigger fulfillment processes or database updates instantly when a Pix payment is confirmed.",
+      "Reconcile customer accounts and trigger automated receipts or invoice generation via webhook triggers and OpenPix charges."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, robust custom node flexibility, and lower execution costs for handling high-volume payment webhooks and API calls.",
+      "make": "Make offers a visual builder with pre-built modules, but can become costly at high transaction volumes compared to self-hosted n8n instances.",
+      "zapier": "Zapier is extremely easy to use for basic linear triggers, but lacks advanced conditional logic and affordable pricing for high-frequency payment automation."
+    },
+    "tools": [
+      {
+        "slug": "openpix",
+        "name": "OpenPix"
+      },
+      {
+        "slug": "pix",
+        "name": "Pix"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:35:52",
+    "enriched_at": "2027-01-01 11:59:59"
+  },
+  {
+    "id": 28,
+    "source_id": "npm:n8n-nodes-binance-trade",
+    "slug": "binance-trade",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-binance-trade",
+    "name": "Binance Trade",
+    "version": "0.0.12",
+    "description": "N8N nodes for Binance Exchange",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-binance-trade",
+    "repo_url": "https://github.com/Anuerinn/n8n-nodes-binance",
+    "homepage_url": "https://github.com/Anuerinn/n8n-nodes-binance",
+    "author": "Anuerinn",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 120,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Binance Trade Integration for n8n | SyncStack",
+    "meta_description": "Automate crypto trading and execute market orders on Binance using this community n8n node integration. Install, configure, and trade efficiently.",
+    "category_slug": "finance-accounting",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 15,
+    "summary": "The n8n-nodes-binance-trade package is a specialized community node for n8n that enables automated cryptocurrency trading on the Binance Exchange. It provides tailored support for executing market orders and managing trade actions directly within your workflows.",
+    "prerequisites": [
+      "A self-hosted or cloud n8n instance",
+      "A Binance account with API keys enabled for trading"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n instance.",
+      "Select Install and enter the package name: n8n-nodes-binance-trade.",
+      "Acknowledge the community node security warnings and click Install.",
+      "Configure your Binance API credentials inside the node settings to start automating trades."
+    ],
+    "use_cases": [
+      "Automating market orders based on external price feeds or webhook triggers",
+      "Executing crypto trading strategies triggered by technical indicator n8n packages",
+      "Integrating Binance account actions into multi-step financial automation workflows"
+    ],
+    "platform_comparison": {
+      "n8n": "Allows self-hosted, secure execution of crypto trading workflows with advanced custom logic and zero per-execution pricing limits beyond your server costs.",
+      "make": "Make provides standard HTTP modules for Binance API requests, requiring manual header and signature construction instead of native nodes.",
+      "zapier": "Zapier has limited native exchange support and can become expensive quickly for high-frequency trading alerts or automated order workflows."
+    },
+    "tools": [
+      {
+        "slug": "binance",
+        "name": "Binance"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:04",
+    "enriched_at": "2027-01-01 12:00:03"
+  },
+  {
+    "id": 43,
+    "source_id": "npm:n8n-nodes-streambim",
+    "slug": "streambim",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-streambim",
+    "name": "Streambim",
+    "version": "0.4.3",
+    "description": "n8n nodes for StreamBIM API integration",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-streambim",
+    "repo_url": "https://github.com/byggstyrning/n8n-nodes-streambim",
+    "homepage_url": "https://github.com/byggstyrning/n8n-nodes-streambim#readme",
+    "author": "Byggstyrning",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "streambim",
+      "bim",
+      "ifc"
+    ],
+    "weekly_downloads": 118,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "StreamBIM Integration for n8n | Automate BIM Workflows",
+    "meta_description": "Connect StreamBIM to n8n. Automate IFC models, converter jobs, topics, checklists, and documents for BIM collaboration with community nodes.",
+    "category_slug": "productivity-docs",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 25,
+    "summary": "The n8n-nodes-streambim package provides a robust community node enabling full integration with the StreamBIM cloud API. It allows automation builders to manage projects, IFC searches, converter jobs, topics, checklists, user lists, and document workflows directly within n8n workflows.",
+    "prerequisites": [
+      "A self-hosted n8n instance supporting community nodes",
+      "A StreamBIM account and correct region/subdomain",
+      "StreamBIM API credentials (Bearer token or username and password)"
+    ],
+    "setup_steps": [
+      "Open your self-hosted n8n instance and navigate to Settings > Community nodes.",
+      "Choose Install and search for or enter n8n-nodes-streambim, then confirm the installation.",
+      "Restart your n8n instance if required by your deployment configuration.",
+      "Create a new StreamBIM API credential in n8n, inputting your region and either a bearer token or login credentials.",
+      "Add the StreamBIM node to your workflow, select the desired Resource and Operation, and connect it to your automation flow."
+    ],
+    "use_cases": [
+      "Syncing BIM model conversion job statuses and triggering downstream team notifications",
+      "Automating the creation and management of StreamBIM topics and issues based on external triggers",
+      "Handling document library uploads, folder revisions, and document link updates automatically",
+      "Relinking model layers, placements, and floor plans after source CDE file updates"
+    ],
+    "platform_comparison": {
+      "n8n": "Provides deep custom node integration with robust self-hosting capabilities, allowing full API surface access to StreamBIM resources and tailored pagination or relinking plans.",
+      "make": "Offers visual scenario building, but lacks dedicated first-party or specialized community nodes for complex niche construction platforms like StreamBIM without using generic HTTP request modules.",
+      "zapier": "Relies heavily on standard webhook and generic HTTP request triggers/actions for niche platforms, making advanced multi-step BIM data orchestration and document mapping less flexible."
+    },
+    "tools": [
+      {
+        "slug": "acc",
+        "name": "ACC"
+      },
+      {
+        "slug": "sharepoint",
+        "name": "SharePoint"
+      },
+      {
+        "slug": "streambim",
+        "name": "StreamBIM"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:22",
+    "enriched_at": "2027-01-01 12:00:08"
+  },
+  {
+    "id": 30,
+    "source_id": "npm:n8n-nodes-capsolver",
+    "slug": "capsolver",
+    "platform": "n8n",
+    "package_name": "n8n-nodes-capsolver",
+    "name": "Capsolver",
+    "version": "0.1.4",
+    "description": "Official n8n nodes for CapSolver",
+    "npm_url": "https://www.npmjs.com/package/n8n-nodes-capsolver",
+    "repo_url": "https://github.com/capsolver/n8n-nodes-capsolver",
+    "homepage_url": "https://www.capsolver.com/",
+    "author": "capsolver",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package",
+      "n8n",
+      "solver",
+      "capsolver",
+      "captcha",
+      "geetest",
+      "geetestv3",
+      "geetestv4",
+      "recaptcha",
+      "recaptchav2",
+      "recaptchav3",
+      "cloudflare",
+      "turnstile",
+      "challenge",
+      "cloudflare challenge",
+      "cloudflare turnstile",
+      "datadome",
+      "AWS WAF",
+      "MTCaptcha",
+      "crack",
+      "automation"
+    ],
+    "weekly_downloads": 114,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "CapSolver Integration for n8n | Automate Captcha Solving",
+    "meta_description": "Connect CapSolver to n8n to automate solving reCAPTCHA, Cloudflare Turnstile, Geetest, AWS WAF, and more in your web scraping workflows.",
+    "category_slug": "data-scraping",
+    "difficulty": "beginner",
+    "estimated_time_minutes": 10,
+    "summary": "The n8n-nodes-capsolver integration brings CapSolver's automated captcha solving and image recognition capabilities directly into your n8n workflows. It allows developers and web scrapers to seamlessly bypass challenges like reCAPTCHA, Cloudflare Turnstile, and Geetest during automated browser tasks.",
+    "prerequisites": [
+      "A self-hosted or cloud n8n instance",
+      "A CapSolver account and API key"
+    ],
+    "setup_steps": [
+      "Navigate to Settings > Community Nodes in your n8n instance.",
+      "Install the community node package: n8n-nodes-capsolver",
+      "Create a new CapSolver credential in n8n and input your CapSolver API key.",
+      "Add the CapSolver node to your workflow and select the desired captcha recognition or token task type.",
+      "Configure the parameters specific to the captcha challenge and execute the step."
+    ],
+    "use_cases": [
+      "Automate large-scale web scraping pipelines that encounter Cloudflare Turnstile or Cloudflare Challenge blocks.",
+      "Bypass reCAPTCHA v2 and v3 challenges automatically during automated form submissions and account creations.",
+      "Solve image-to-text captchas and extract text using AI vision engines within data extraction workflows.",
+      "Handle complex AWS WAF and DataDome security validations seamlessly during competitor price monitoring."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n offers self-hosted execution control, allowing you to run complex scraping and capsolver workflows securely with unlimited custom scaling and predictable costs.",
+      "make": "Make provides visual scenario building but may require custom HTTP API calls to CapSolver instead of a dedicated native node, consuming more operational steps.",
+      "zapier": "Zapier supports basic automations, but handling advanced captcha solving workflows via webhooks and API requests can become expensive due to task consumption limits."
+    },
+    "tools": [
+      {
+        "slug": "aws-waf",
+        "name": "AWS WAF"
+      },
+      {
+        "slug": "capsolver",
+        "name": "CapSolver"
+      },
+      {
+        "slug": "cloudflare-turnstile",
+        "name": "Cloudflare Turnstile"
+      },
+      {
+        "slug": "datadome",
+        "name": "DataDome"
+      },
+      {
+        "slug": "geetest",
+        "name": "Geetest"
+      },
+      {
+        "slug": "mtcaptcha",
+        "name": "MTCaptcha"
+      },
+      {
+        "slug": "recaptcha",
+        "name": "reCAPTCHA"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-18 06:36:07",
+    "enriched_at": "2027-01-01 12:00:11"
+  },
+  {
+    "id": 52,
+    "source_id": "npm:@nikolaymatrosov/n8n-nodes-yc",
+    "slug": "nikolaymatrosov-yc",
+    "platform": "n8n",
+    "package_name": "@nikolaymatrosov/n8n-nodes-yc",
+    "name": "Nikolaymatrosov YC",
+    "version": "0.13.2",
+    "description": "n8n nodes for Yandex Cloud services",
+    "npm_url": "https://www.npmjs.com/package/@nikolaymatrosov/n8n-nodes-yc",
+    "repo_url": "https://github.com/nikolaymatrosov/n8n-nodes-yc",
+    "homepage_url": "https://github.com/nikolaymatrosov/n8n-nodes-yc#readme",
+    "author": "Nikolay Matrosov",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 105,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Yandex Cloud Integration for n8n | n8n-nodes-yc",
+    "meta_description": "Connect Yandex Cloud services to n8n workflows. Automate YandexGPT, Object Storage, Functions, Compute, and 15+ other cloud services easily.",
+    "category_slug": "devops-cloud",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-yc package provides a comprehensive suite of community integrations for Yandex Cloud services within n8n workflows. It enables seamless connection to YandexGPT AI models, S3-compatible Object Storage, Serverless Functions, Compute instances, and data streams. This allows developers and automation builders to orchestrate cloud infrastructure and AI-driven tasks natively in n8n.",
+    "prerequisites": [
+      "A self-hosted or cloud instance of n8n",
+      "A Yandex Cloud account with appropriate service accounts or API keys",
+      "API keys or authorized service account JSON credentials for Yandex Cloud"
+    ],
+    "setup_steps": [
+      "Install the package via the n8n Community Nodes interface or by adding it to your n8n deployment.",
+      "If updating from a previous version, clear the .n8n/nodes directory and restart n8n if interface updates fail.",
+      "Create a new Yandex Cloud credential in n8n using your API keys, IAM tokens, or service account JSON.",
+      "Add any of the Yandex Cloud nodes (such as Yandex Object Storage or Yandex Cloud GPT) to your workflow.",
+      "Configure your desired operations, select resources like buckets or models, and test the node connection."
+    ],
+    "use_cases": [
+      "Build customized AI agents and RAG applications using Yandex Cloud GPT chat models and LangChain.",
+      "Automate file backups and document management by uploading and retrieving assets from Yandex Object Storage.",
+      "Trigger serverless cloud functions or containerized apps in response to webhook events or scheduled timers.",
+      "Manage infrastructure lifecycle by automatically starting and stopping Yandex Compute virtual machines to save costs.",
+      "Stream high-throughput telemetry or logs into Yandex Data Streams and Message Queues for real-time analytics."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosted execution with extensive custom node flexibility and complex data transformations, making it ideal for deep integrations with localized cloud ecosystems like Yandex Cloud.",
+      "make": "Make offers a visual node-builder approach with pre-built modules, but relies entirely on their cloud platform and standard HTTP requests for less mainstream regional cloud providers.",
+      "zapier": "Zapier provides simple trigger-action automations for popular global tools, but lacks specialized native support for regional infrastructure services like Yandex Cloud compared to n8n."
+    },
+    "tools": [
+      {
+        "slug": "amazon-s3",
+        "name": "Amazon S3"
+      },
+      {
+        "slug": "apache-kafka",
+        "name": "Apache Kafka"
+      },
+      {
+        "slug": "docker",
+        "name": "Docker"
+      },
+      {
+        "slug": "langchain",
+        "name": "LangChain"
+      },
+      {
+        "slug": "yandex-cloud",
+        "name": "Yandex Cloud"
+      },
+      {
+        "slug": "yandexgpt",
+        "name": "YandexGPT"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-26 04:33:35",
+    "enriched_at": "2027-01-01 12:00:16"
+  },
+  {
+    "id": 61,
+    "source_id": "npm:@digital-boss/n8n-nodes-mollie",
+    "slug": "digital-boss-mollie",
+    "platform": "n8n",
+    "package_name": "@digital-boss/n8n-nodes-mollie",
+    "name": "Digital Boss Mollie",
+    "version": "0.8.6",
+    "description": "n8n-nodes-mollie",
+    "npm_url": "https://www.npmjs.com/package/@digital-boss/n8n-nodes-mollie",
+    "repo_url": "https://github.com/digital-boss/n8n-nodes-mollie",
+    "homepage_url": "https://n8n.io",
+    "author": "Merjema Sarajlija",
+    "license": "SEE LICENSE IN LICENSE.md",
+    "keywords": [],
+    "weekly_downloads": 100,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Mollie Integration for n8n | Automate Payments & Subscriptions",
+    "meta_description": "Connect Mollie to n8n to automate online payments, handle billing workflows, and streamline your e-commerce operations using custom n8n nodes.",
+    "category_slug": "ecommerce-payments",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The @digital-boss/n8n-nodes-mollie package integrates the Mollie payment gateway into n8n workflows. It allows businesses to automate financial operations, track transaction statuses, and manage online payments directly within self-hosted or cloud n8n environments.",
+    "prerequisites": [
+      "A Mollie account with API keys configured",
+      "An active n8n instance (Docker or npm installation)"
+    ],
+    "setup_steps": [
+      "Clone or install the @digital-boss/n8n-nodes-mollie package into your n8n environment using npm or Docker.",
+      "Build the package using npm run build if installing from source.",
+      "Link the module to your n8n installation directory using npm link.",
+      "Start n8n and open your workflow editor.",
+      "Add the Mollie node and authenticate using your Mollie API credentials."
+    ],
+    "use_cases": [
+      "Automating receipt generation and customer onboarding upon successful Mollie payment events",
+      "Syncing payment status updates with a CRM or database",
+      "Handling failed transaction alerts and sending automated follow-up emails",
+      "Creating subscription billing reminders and reconciliation workflows"
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, data privacy, and cost-effective scaling for custom payment workflows via community nodes like Mollie.",
+      "make": "Make offers visual scenario building with pre-built Mollie modules, though it can become expensive at high transaction volumes compared to self-hosted n8n.",
+      "zapier": "Zapier offers quick setup for standard Mollie triggers and actions, but lacks advanced conditional logic and deep data transformation found in n8n."
+    },
+    "tools": [
+      {
+        "slug": "mollie",
+        "name": "Mollie"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-31 11:46:45",
+    "enriched_at": "2027-01-01 12:00:20"
   }
 ]

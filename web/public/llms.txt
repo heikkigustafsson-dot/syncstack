@@ -3,7 +3,7 @@
 > Technical directory of verified workflow automation integrations, community nodes, setup guides, and platform comparisons (n8n, Make, Zapier).
 
 Canonical URL: https://syncstack.app
-Published Integrations: 54
+Published Integrations: 56
 
 ## Categories
 
@@ -14,8 +14,8 @@ Published Integrations: 54
 - [E-commerce & Payments](https://syncstack.app/category/ecommerce-payments): Online stores, checkout flows, payment gateways, subscriptions, and order fulfillment. (4 published)
 - [Productivity & Docs](https://syncstack.app/category/productivity-docs): Project management, notes, spreadsheets, calendars, PDFs, and knowledge bases. (9 published)
 - [Data & Scraping](https://syncstack.app/category/data-scraping): Web scraping, browser automation, ETL, data extraction, and search APIs. (5 published)
-- [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (4 published)
-- [Finance & Accounting](https://syncstack.app/category/finance-accounting): Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations. (2 published)
+- [DevOps & Cloud](https://syncstack.app/category/devops-cloud): CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security. (5 published)
+- [Finance & Accounting](https://syncstack.app/category/finance-accounting): Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations. (3 published)
 - [Utilities & Webhooks](https://syncstack.app/category/utilities-webhooks): Data transformation, triggers, webhooks, scheduling, parsing, and core workflow helpers. (3 published)
 
 ## Published Integrations
@@ -74,6 +74,8 @@ Published Integrations: 54
 - [Capsolver (n8n)](https://syncstack.app/integrations/n8n/capsolver) — `n8n-nodes-capsolver` | Data & Scraping | beginner | Connect CapSolver to n8n to automate solving reCAPTCHA, Cloudflare Turnstile, Geetest, AWS WAF, and more in your web scraping workflows.
 - [Nikolaymatrosov YC (n8n)](https://syncstack.app/integrations/n8n/nikolaymatrosov-yc) — `@nikolaymatrosov/n8n-nodes-yc` | DevOps & Cloud | intermediate | Connect Yandex Cloud services to n8n workflows. Automate YandexGPT, Object Storage, Functions, Compute, and 15+ other cloud services easily.
 - [Digital Boss Mollie (n8n)](https://syncstack.app/integrations/n8n/digital-boss-mollie) — `@digital-boss/n8n-nodes-mollie` | E-commerce & Payments | intermediate | Connect Mollie to n8n to automate online payments, handle billing workflows, and streamline your e-commerce operations using custom n8n nodes.
+- [Digital Boss Unimus (n8n)](https://syncstack.app/integrations/n8n/digital-boss-unimus) — `@digital-boss/n8n-nodes-unimus` | DevOps & Cloud | intermediate | Connect Unimus network management automation tool with n8n workflows using this community custom node. Streamline network backups and configuration tasks.
+- [Open Dsi Dolibarr (n8n)](https://syncstack.app/integrations/n8n/open-dsi-dolibarr) — `@open-dsi/n8n-nodes-dolibarr` | Finance & Accounting | intermediate | Connect Dolibarr ERP & CRM to n8n. Automate events, contacts, contracts, and products with custom workflows. Explore setup, use cases, and comparisons.
 
 ## Policies & Discovery
 

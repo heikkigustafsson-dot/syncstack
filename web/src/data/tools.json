@@ -382,6 +382,16 @@
     ]
   },
   {
+    "slug": "dolibarr",
+    "name": "Dolibarr",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "open-dsi-dolibarr"
+    ]
+  },
+  {
     "slug": "easyhook",
     "name": "Easyhook",
     "description": null,
@@ -989,6 +999,16 @@
     "integration_count": 1,
     "integration_slugs": [
       "easyhook"
+    ]
+  },
+  {
+    "slug": "unimus",
+    "name": "Unimus",
+    "description": null,
+    "website_url": null,
+    "integration_count": 1,
+    "integration_slugs": [
+      "digital-boss-unimus"
     ]
   },
   {

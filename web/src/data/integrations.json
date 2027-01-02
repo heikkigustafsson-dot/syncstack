@@ -3690,5 +3690,119 @@
     "model_name": "gemini-3.5-flash-lite",
     "fetched_at": "2026-12-31 11:46:45",
     "enriched_at": "2027-01-01 12:00:20"
+  },
+  {
+    "id": 60,
+    "source_id": "npm:@digital-boss/n8n-nodes-unimus",
+    "slug": "digital-boss-unimus",
+    "platform": "n8n",
+    "package_name": "@digital-boss/n8n-nodes-unimus",
+    "name": "Digital Boss Unimus",
+    "version": "0.9.7",
+    "description": "n8n-nodes-unimus",
+    "npm_url": "https://www.npmjs.com/package/@digital-boss/n8n-nodes-unimus",
+    "repo_url": "https://github.com/digital-boss/n8n-nodes-unimus",
+    "homepage_url": "https://n8n.io",
+    "author": "Merjema Sarajlija",
+    "license": "SEE LICENSE IN LICENSE.md",
+    "keywords": [],
+    "weekly_downloads": 75,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Unimus Integration for n8n | SyncStack",
+    "meta_description": "Connect Unimus network management automation tool with n8n workflows using this community custom node. Streamline network backups and configuration tasks.",
+    "category_slug": "devops-cloud",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-unimus package provides a custom community integration for Unimus, enabling network automation engineers to orchestrate network management tasks directly inside n8n workflows. It allows teams to connect network configuration and backup routines with other enterprise platforms.",
+    "prerequisites": [
+      "A running self-hosted n8n instance",
+      "An active Unimus account or deployment with API access",
+      "Docker or Node.js environment to install custom n8n nodes"
+    ],
+    "setup_steps": [
+      "Pull the custom n8n docker image or clone the n8n-nodes-unimus repository.",
+      "Install dependencies using npm install and build the code using npm run build.",
+      "Link or install the package into your local n8n installation directory.",
+      "Start n8n and configure your Unimus credentials within the Unimus node parameters."
+    ],
+    "use_cases": [
+      "Trigger automated network backups in Unimus based on external system events.",
+      "Sync network device configuration changes with IT service management tickets.",
+      "Alert team channels when Unimus detects unauthorized or unexpected network changes."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n allows self-hosting for secure internal network tool integrations like Unimus, with flexible custom node modules and lower costs at scale.",
+      "make": "Make offers managed cloud infrastructure, but requires custom webhook setups or community apps to reach on-premise network tools like Unimus.",
+      "zapier": "Zapier features broad SaaS integration coverage, but is less suited for internal network automation and self-hosted infrastructure management tools like Unimus."
+    },
+    "tools": [
+      {
+        "slug": "unimus",
+        "name": "Unimus"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-30 11:27:21",
+    "enriched_at": "2027-01-02 10:59:38"
+  },
+  {
+    "id": 51,
+    "source_id": "npm:@open-dsi/n8n-nodes-dolibarr",
+    "slug": "open-dsi-dolibarr",
+    "platform": "n8n",
+    "package_name": "@open-dsi/n8n-nodes-dolibarr",
+    "name": "Open Dsi Dolibarr",
+    "version": "0.1.6",
+    "description": "Dolibarr n8n nodes",
+    "npm_url": "https://www.npmjs.com/package/@open-dsi/n8n-nodes-dolibarr",
+    "repo_url": "https://git.open-dsi.fr/Easya-Solutions/n8n-nodes-dolibarr",
+    "homepage_url": "https://git.open-dsi.fr/Easya-Solutions/n8n-nodes-dolibarr",
+    "author": "Florian Charlaix",
+    "license": "MIT",
+    "keywords": [
+      "n8n-community-node-package"
+    ],
+    "weekly_downloads": 72,
+    "quality_score": 1.0,
+    "popularity_score": 1.0,
+    "seo_title": "Dolibarr Integration for n8n | SyncStack Community Nodes",
+    "meta_description": "Connect Dolibarr ERP & CRM to n8n. Automate events, contacts, contracts, and products with custom workflows. Explore setup, use cases, and comparisons.",
+    "category_slug": "finance-accounting",
+    "difficulty": "intermediate",
+    "estimated_time_minutes": 20,
+    "summary": "The n8n-nodes-dolibarr package lets you seamlessly integrate Dolibarr ERP and CRM into your n8n workflows. It supports managing events, contacts, contracts, and products with operations like list, create, update, delete, and get. This community node is ideal for businesses looking to automate their ERP operations and administrative tasks.",
+    "prerequisites": [
+      "A running self-hosted or cloud n8n instance (version 1.47.3 or higher)",
+      "A Dolibarr instance (v14+ for standard operations, v20+ for triggers)",
+      "A Dolibarr user API token"
+    ],
+    "setup_steps": [
+      "Go to your n8n instance and navigate to Settings > Community Nodes.",
+      "Click Install and enter '@open-dsi/n8n-nodes-dolibarr'.",
+      "Generate an API token in your Dolibarr user profile via the REST API module.",
+      "Add a Dolibarr node to your n8n workflow and create new credentials using your Dolibarr API URL and API key.",
+      "Configure your desired resource and operation (such as Contacts, Products, or Contracts) and start automating."
+    ],
+    "use_cases": [
+      "Automatically create new Dolibarr contacts when a lead submits a form on your website.",
+      "Sync products and inventory updates between Dolibarr and an e-commerce platform.",
+      "Manage and track business contracts and events by triggering automated alerts or logs.",
+      "Automate invoicing and ERP record maintenance by connecting Dolibarr to customer support tools."
+    ],
+    "platform_comparison": {
+      "n8n": "n8n provides powerful self-hosting capabilities, allowing organizations to securely connect internal Dolibarr ERP instances behind firewalls without paying per-execution fees.",
+      "make": "Make offers built-in scenarios for various ERP systems, but custom API calls are often required for specific Dolibarr endpoints compared to dedicated community nodes.",
+      "zapier": "Zapier has limited native support for open-source ERP systems like Dolibarr, making n8n the superior choice for deep, customizable enterprise workflow automation."
+    },
+    "tools": [
+      {
+        "slug": "dolibarr",
+        "name": "Dolibarr"
+      }
+    ],
+    "model_name": "gemini-3.5-flash-lite",
+    "fetched_at": "2026-12-24 04:41:19",
+    "enriched_at": "2027-01-02 10:59:39"
   }
 ]

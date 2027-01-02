@@ -60,16 +60,16 @@
     "name": "DevOps & Cloud",
     "description": "CI/CD, cloud infrastructure, containers, monitoring, issue trackers, and security.",
     "icon": "cloud",
-    "integration_count": 4,
-    "total_weekly_downloads": 4511
+    "integration_count": 5,
+    "total_weekly_downloads": 4586
   },
   {
     "slug": "finance-accounting",
     "name": "Finance & Accounting",
     "description": "Invoicing, bookkeeping, ERP, banking, tax, and expense management integrations.",
     "icon": "landmark",
-    "integration_count": 2,
-    "total_weekly_downloads": 598
+    "integration_count": 3,
+    "total_weekly_downloads": 670
   },
   {
     "slug": "utilities-webhooks",
